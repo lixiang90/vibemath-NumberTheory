@@ -6,6 +6,7 @@
 
 ## 研究成果
 
+- [从单侧素理想和到 ERH：Axiom Math 的证明与判别式 229 的辅助 CM 域](<axiom-erh-method-cm229.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/ERH/articles/axiom-erh-method-cm229.html>) · 2026-11-30
 - [全实域与 CM 域 ERH 在判别式 229 与 7168 两例中的推论](<real-cm-erh-consequences.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/ERH/articles/real-cm-erh-consequences.html>) · 2026-11-30
 - [判别式 229 的准黎曼边界、三阶特征的两个方向与高度 256 的零点](<cm229-qrh-boundary.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/ERH/articles/cm229-qrh-boundary.html>) · 2026-11-27
 - [判别式 229 的最优格映射在临界线上的对数渐近式](<cm229-critical-logarithm.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/ERH/articles/cm229-critical-logarithm.html>) · 2026-11-27
