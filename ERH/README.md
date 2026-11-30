@@ -8,6 +8,7 @@
 
 - [从单侧素理想和到 ERH：Axiom Math 的证明与判别式 229 的辅助 CM 域](<axiom-erh-method-cm229.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/ERH/articles/axiom-erh-method-cm229.html>) · 2026-11-30
 - [判别式 3136 的两步标记 theta 截面：同向增益、对偶转移与余体积](<tetra3136-two-marked-steps.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/ERH/articles/tetra3136-two-marked-steps.html>) · 2026-11-30
+- [判别式 3136 四次域的 Frobenius 负平面与两步 theta 提升的三列行列式](<tetra3136-frobenius-marked-kernels.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/ERH/articles/tetra3136-frobenius-marked-kernels.html>) · 2026-11-30
 - [全实域与 CM 域 ERH 在判别式 229 与 7168 两例中的推论](<real-cm-erh-consequences.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/ERH/articles/real-cm-erh-consequences.html>) · 2026-11-30
 - [全实域与 CM 域之后的 ERH：相对分裂素数与 Weil 限制的迹核](<relative-splitting-trace-kernel.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/ERH/articles/relative-splitting-trace-kernel.html>) · 2026-11-30
 - [判别式 229 的准黎曼边界、三阶特征的两个方向与高度 256 的零点](<cm229-qrh-boundary.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/ERH/articles/cm229-qrh-boundary.html>) · 2026-11-27
