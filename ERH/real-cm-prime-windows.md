@@ -16,6 +16,8 @@ $$
 
 其中 $\Lambda_F(\mathfrak p^j)=\log N\mathfrak p$，在其余理想处为零。Alpöge–Claude 的 Lean 文件在有理数域的非主特征分支使用的就是这个符号和这个主项。这里允许理想和各实位参与特征，并把估计的量词落实到一族真正的数域扩张。[原证明的 Gchi 定义](https://github.com/leanprover-community/riemann-hypothesis/blob/9c9f665ed79ce0fa8da61bd803b7a4bf1ad62ed0/src/Development/AutomorphicArithmetic/DedekindLFunctions/CharFamily.lean#L59) · [原 Lean 证明的核验范围](https://math.mit.edu/~drew/grh/)
 
+11 月 30 日更新。Axiom Math 已发布所有全实域和 CM 域的 Dedekind ERH。它在下面具体例子中给出的原始完整窗口与高度误差见后续推论。[11 月 30 日的推论](real-cm-erh-consequences.md)
+
 ## 同一窗口中的全实扩张与 CM 扩张
 
 预先指定 $F$ 的任意 CM 二次扩张 $E_0/F$，记其二次 Hecke 特征为 $\eta_0$。例如可取 $E_0=F(i)$。构造 Fisher–Friedberg 在 $F$ 上的二次 Hecke 族 $\xi_{\mathfrak q}$，在辅助集合中纳入 $\eta_0$ 的全部有限分歧处，并取辅助理想 $\mathfrak c$ 为其有限导子的倍数。素理想 $\mathfrak q\nmid\mathfrak c$ 所对应的 $\xi_{\mathfrak q}$ 在所有实位平凡，有限导子为 $\mathfrak q\mathfrak c_{\mathfrak q}$，其中 $\mathfrak c_{\mathfrak q}\mid\mathfrak c$。它对应一个全实二次扩张 $R_{\mathfrak q}/F$。乘积 $\eta_0\xi_{\mathfrak q}$ 在所有实位为奇，对应双二次扩张 $R_{\mathfrak q} E_0/F$ 中的第三个二次子域，它是 CM 域。两个新域都在 $\mathfrak q$ 分歧。以下特征乘积均取本原代表。[Goldmakher–Louvel，定义、定理 1.1 与第 2 节的导子计算](https://arxiv.org/pdf/1112.1642)

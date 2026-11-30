@@ -8,6 +8,8 @@ abstract: "在固定六次 CM 域的 ERH 下，证明沿所有完整幂次窗口
 
 设 $F=\mathbb Q(\alpha)$，$\alpha^3-4\alpha+1=0$，$E=F(i)$，$M=F^{\rm gal}(i)$，$B=\mathbb Q(\sqrt{229},i)$。写 $\zeta_M=\zeta_B L^2$，其中 $L=L_+L_-$ 是前篇给出的两个二维自对偶 Artin 因子之积。取 $W=\lceil Y^3\rceil$，$C_*(Y)$ 为从 $[Y,Y^{3/2}]$ 的整值多项式格到标准格的最小正奇异值代价，使用未除以 $[B:\mathbb Q]$ 的度数。伴篇已从混合 CM 型构造了达到此值的对角整同构。[整同构、度量与代价的定义](cm229-optimal-splitting-map.md) · [两个因子及其低零点](cm229-heights-and-zeros.md)
 
+11 月 30 日更新。Axiom Math 的 CM 域定理适用于本例，故下式的有限正极限成立。[11 月 30 日的推论](real-cm-erh-consequences.md)
+
 **定理。** 若 $E$ 满足 ERH，则存在常数 $c_{229}$，使沿全部实数 $Y\to\infty$ 有
 
 $$
@@ -121,4 +123,4 @@ $$
 
 程序用整数检验全部谐波的间隔，并将上式中间的量严格包在 $(0.61070,0.61072)$ 内。这个区间给出 $c_{229}$ 的下界，$c_{229}$ 本身的大小还取决于其余零点。[留数和 Fejér 下界的区间程序](verify_cm229_optimal_map.py)
 
-最后，若 $\operatorname{ERH}(E)$ 不成立，由函数方程和有理 Dirichlet GRH，$\beta_*=\sup_{L(\rho)=0,\,0<\Re\rho<1}\Re\rho>1/2$。完整窗口定理给出 $\log(1+C_*(Y)/W)/\log Y\to\tfrac32(\beta_*-1/2)>0$，故 $C_*(Y)/(W\log Y)\to+\infty$。于是 $WY^{o(1)}$ 在任意远窗口上可达，当且仅当 (1) 在全部充分远窗口上成立。现在仍须独立控制伴篇公式 (5) 中分裂类与惰性类的大素数带符号和，才能判定本例属于哪种情形。[完整窗口的零点判据](cm229-binomial-slopes.md) · [只含平方根以上素数的格映射](cm229-optimal-splitting-map.md)
+最后，若 $\operatorname{ERH}(E)$ 不成立，由函数方程和有理 Dirichlet GRH，$\beta_*=\sup_{L(\rho)=0,\,0<\Re\rho<1}\Re\rho>1/2$。完整窗口定理给出 $\log(1+C_*(Y)/W)/\log Y\to\tfrac32(\beta_*-1/2)>0$，故 $C_*(Y)/(W\log Y)\to+\infty$。于是 $WY^{o(1)}$ 在任意远窗口上可达，当且仅当 (1) 在全部充分远窗口上成立。11 月 29 日的 CM 域定理确定本例取 (1) 的有限极限情形。[完整窗口的零点判据](cm229-binomial-slopes.md) · [只含平方根以上素数的格映射](cm229-optimal-splitting-map.md)

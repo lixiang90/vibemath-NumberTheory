@@ -8,6 +8,8 @@ abstract: "对判别式 229 的实三次域及其 CM 扩张，证明式（10a）
 
 令 $F=\mathbb Q(\alpha)$、$\alpha^3-4\alpha+1=0$、$E=F(i)$。$M/B=F^{\rm gal}(i)/\mathbb Q(\sqrt{229},i)$ 的三阶特征给出 $L_B(s,\psi)=L_+(s)L_-(s)$。写 $a_\nu,u_\nu,b_\nu$ 为 $L_\nu,1/L_\nu,-L_\nu'/L_\nu$ 的系数。令 $\beta_*$ 为这两支的非平凡零点实部的上确界，$\alpha_*=\beta_*-1/2$，$\delta=3\alpha_*/2$。下文证明，**对每个固定 $c>0$，取 $|t|<c\log(2T)$ 就能检出 $\delta$，还可同时只用 $z<h\ll z\log^2(2T)$ 的余因子**。所有等式保留两支特征和两类余因子的原符号。[原频带与式（10a）](cm229-coprime-smoothing.md) · [两类余因子的零点系数](cm229-signed-zero-modes.md)
 
+11 月 30 日更新。全实域与 CM 域 ERH 给出本例的 $\beta_*=1/2$，故下文三个频带量在所有充分远完整窗口上的精确幂指数都等于零。[11 月 30 日的推论](real-cm-erh-consequences.md)
+
 ## 完整窗口上的频带定理
 
 取 $X=Y^{3/2}$，$T=2^jY<X$，$j\ge0$，$m_Y=\lceil\log^2(2Y)\rceil$，$r=2^{1/m_Y}$，$v=\log r$。取 $Z=T^{1/6}/\log^3(2T)$，以及原截断 $z=\max(1,\lfloor Z\rfloor)$。原和为

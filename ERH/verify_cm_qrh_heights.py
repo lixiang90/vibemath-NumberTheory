@@ -86,6 +86,10 @@ def check_field(cubic, ell_even, ell_odd):
     if cubic:
         mass += 2*(ell_even+FACTORS["real"].log_scale+(arb(1)/2).digamma())
         ordinates.extend(arb(lo).union(arb(hi))/den for lo, hi, den in read_rows()["real"])
+        full_mass = 2+2*gamma_f+arb(df).log()+4*height+2*d*two_pi
+        if not arb("4.748985906969") < full_mass < arb("4.748985906970"):
+            raise ArithmeticError("sextic spectral mass is outside the reported interval")
+        print("sextic spectral mass", full_mass.str(18))
     print("degree", 2*d, "gamma_F", gamma_f.str(18), "average height", height.str(18))
     for (x, (s_eta, s_full)), floors in zip(prime_sums(cubic).items(), ERROR_FLOORS[cubic],
                                              strict=True):

@@ -15,7 +15,7 @@ $$
  \qquad Y\le x\le Y^{3/2}. \tag{1}
 $$
 
-具体地，令 $P$ 为不超过 $z$ 的奇素数之积，$U=\exp(3z/4)$，$D=\exp(3z(\log Y)^2/4)$。先在 $(U,2U]$ 抽取 $q\equiv3\bmod8$，再在 $(D,2D]$ 抽取 $d\equiv7\bmod16,\ d\equiv-1\bmod qP$，两步都用素数的对数权归一化。原问题要求对**每个** $\delta>0$，有与 $Y$ 无关的 $C_\delta$ 及任意大的 $Y$，使 $A_Y(x)\le x/48+C_\delta x^{1/2+\delta}$ 在整个 $[Y,Y^{3/2}]$ 上成立。这个命题等价于 $\operatorname{ERH}(E)$。下文给出两个可证明的范围，以及检验原命题所需的一个较弱的算术条件。[原估计、抽样分布与等价性](winpair-inert-transfer.md) · [Dirichlet GRH 的独立核验](https://math.mit.edu/~drew/grh/)
+具体地，令 $P$ 为不超过 $z$ 的奇素数之积，$U=\exp(3z/4)$，$D=\exp(3z(\log Y)^2/4)$。先在 $(U,2U]$ 抽取 $q\equiv3\bmod8$，再在 $(D,2D]$ 抽取 $d\equiv7\bmod16,\ d\equiv-1\bmod qP$，两步都用素数的对数权归一化。原问题要求对**每个** $\delta>0$，有与 $Y$ 无关的 $C_\delta$ 及任意大的 $Y$，使 $A_Y(x)\le x/48+C_\delta x^{1/2+\delta}$ 在整个 $[Y,Y^{3/2}]$ 上成立。这个命题等价于 $\operatorname{ERH}(E)$。下文给出在当时输入下可证明的范围及正部判据。11 月 29 日的 CM 域定理适用于 $E$，在所有充分大的完整窗口上，原正部积分均渐近于正常数乘 $\log Y$。[11 月 30 日的推论](real-cm-erh-consequences.md) · [原估计、抽样分布与等价性](winpair-inert-transfer.md) · [Dirichlet GRH 的独立核验](https://math.mit.edu/~drew/grh/)
 
 ## 任意远的短区间上可以去掉误差项
 
@@ -104,7 +104,7 @@ $$
 
 令 $g(u)=T(e^u)$。它可测且在 $u\ge0$ 有 $O(e^{2u})$ 的增长。其 Laplace 变换是 $-L'(s)/(sL(s))$，在 $\Re s>0$ 的极点是 $L$ 的孤立零点，留数为 $-m/\rho$。$L$ 是两个非平凡有限阶 Hecke 特征的整 $L$ 函数之积。前述矩形计数排除了全部实非平凡零点，$\Re s\ge1$ 由 Hecke 非消失性。故 $g$ 和 $-g$ 均满足原 Lean 窗口引理的极点条件。取 $V=\log Y$，在 $[V,3V/2]$ 上取非负上界 $R(u)=[g(u)]_+$，则原引理需要的 $\int R(u)e^{-\theta u}\,du$ 恰是 $[T(x)]_+$ 的加权积分。引理即排除 $\Re\rho>\theta$。换成 $-g$ 得负部结论。[原始极点条件和积分量词](https://github.com/leanprover-community/riemann-hypothesis/blob/9c9f665ed79ce0fa8da61bd803b7a4bf1ad62ed0/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauZeroFreeCriterion.lean#L57) · [原窗口引理](https://github.com/leanprover-community/riemann-hypothesis/blob/9c9f665ed79ce0fa8da61bd803b7a4bf1ad62ed0/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L125)
 
-反向若 $L$ 在 $\Re s>\theta$ 无零，阿贝尔因子和 $\zeta_M$ 的分解给出 $\zeta_M$ 同一无零区。依 (5) 的移线证明，对任意小的 $\varepsilon>0$ 有 $\Delta_Y(x)\ll_\varepsilon x^{\theta+\varepsilon}$。选 $3\varepsilon/2<\eta$，便在每个充分远的窗口上得到两个正部积分界。对两条等价命题分别取逆否命题并取两个 $\eta$ 的较小者，即得有越线零点时的结论。已有证书把这样的零点限制在 $|\Im\rho|>64$。证明原上界所缺的正是 $\theta=1/2$ 时在任意远的幂次窗口上控制 $P_{1/2}^+(Y)$。
+反向若 $L$ 在 $\Re s>\theta$ 无零，阿贝尔因子和 $\zeta_M$ 的分解给出 $\zeta_M$ 同一无零区。依 (5) 的移线证明，对任意小的 $\varepsilon>0$ 有 $\Delta_Y(x)\ll_\varepsilon x^{\theta+\varepsilon}$。选 $3\varepsilon/2<\eta$，便在每个充分远的窗口上得到两个正部积分界。对两条等价命题分别取逆否命题并取两个 $\eta$ 的较小者，即得有越线零点时的结论。已有证书把这样的零点限制在 $|\Im\rho|>64$。因此 $\theta=1/2$ 时，只须在任意远的幂次窗口上控制 $P_{1/2}^+(Y)$。
 
 ## 有理同余上界会损失三倍
 

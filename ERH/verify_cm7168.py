@@ -167,6 +167,15 @@ def check_geometric_data(sums, counts, blocks, slopes, ell, masses, low, tail):
     height = h0+ell/2
     if not arb("-2.834176474691678") < height < arb("-2.834176474691677"):
         raise ArithmeticError("CM height differs from its published enclosure")
+    for disc, lower in ((8, "2.512905170433"), (28, "2.850219028862")):
+        name = "chi"+str(disc)
+        from_factors = masses["zeta"]+masses[name]+masses["dihedral"]
+        from_height = 2+2*(euler+slopes[name])+arb(disc).log()+4*height+4*two_pi
+        if not from_factors.overlaps(from_height):
+            raise ArithmeticError("spectral mass and CM height formula disagree")
+        if not arb(lower) < from_factors < arb(lower)+arb("1e-12"):
+            raise ArithmeticError("quartic spectral mass is outside the reported interval")
+        print("real discriminant", disc, "full spectral mass", from_factors.str(18))
     c_k = arb(7168).log()-4*(euler+two_pi)
     print("Artin log derivative", ell.str(20), "gamma_F", gamma_f.str(20),
           "CM height", height.str(20))
