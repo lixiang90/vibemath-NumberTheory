@@ -45,11 +45,11 @@ abstract: "汇总历史证明、计算证书、条件有限性与后续核验顺
 
 **五例外时的角色与四靶化约。** 只要 3∤N 且 b=5，5 和 11 的指数都模 6 余 2，故 19、31 必整除 N。令 T 为模 3 余 1 的素因子集，则 |T|≥4。若 |T|=4，当时筛出的唯一靶集是 {7,13,19,31}，欧拉素数是 13；另外两个例外中，一个是 17 或 23，另一个超过 200。[证明和分支表](https://github.com/lixiang90/vibemath-NumberTheory/blob/7888ed653da906ca6572b66e7880ed61a09044dc/OPN/exponent-congruences/five-exception-targets.md) · [已合并 PR #2](https://github.com/lixiang90/vibemath-NumberTheory/pull/2)。
 
-**四靶分支已排除。** 设 T 为模 3 余 1 的素因子集。若 3∤N 且 b=5，则 |T| 只能是 5 或 6。Bang–Zsigmondy 定理使每个非例外指数加一等于某个靶素数模下的乘法阶；原四靶集只允许 3、9、15。两轮精确丰度筛后只剩三种组合，均含 17，但没有分量的约数和能被 17 整除，故矛盾。[证明与复核](https://github.com/lixiang90/vibemath-NumberTheory/blob/ea05d27f3cb930acac1df5a16f629837d3641790/OPN/exponent-congruences/five-exception-four-target-closure.md) · [草稿 PR #3](https://github.com/lixiang90/vibemath-NumberTheory/pull/3)。
+**四靶分支已排除。** 设 T 为模 3 余 1 的素因子集。若 3∤N 且 b=5，则 |T| 只能是 5 或 6。Bang–Zsigmondy 定理使每个非例外指数加一等于某个靶素数模下的乘法阶；原四靶集只允许 3、9、15。两轮精确丰度筛后只剩三种组合，均含 17，但没有分量的约数和能被 17 整除，故矛盾。[证明与复核](https://github.com/lixiang90/vibemath-NumberTheory/blob/ea05d27f3cb930acac1df5a16f629837d3641790/OPN/exponent-congruences/five-exception-four-target-closure.md) · [PR #3](https://github.com/lixiang90/vibemath-NumberTheory/pull/3)。
 
 **当 b=5 时的反证化约。** 假设 3∤N 且只有五个非欧拉例外，先推出 13∣N、v₇(N)≥22，靶集 T 含 {7,13,19,31}。固定靶集后用乘法阶约束非例外长度，用精确丰度区间覆盖各例外指数；无界素因子以光滑尾覆盖，未定位靶只在其正指数项出现时计入对应尾界。
 
-**主结论：3∤N ⇒ b≥6。** 五靶的 73 个显式集已全部排除。六靶的 369 个显式集及未定位前缀 67、307 也已排除；最后的前缀 79 经 4,803 个末靶候选、7,178 种欧拉选择只剩 118 种区间。将光滑预像枚举延至 10²⁴，并用 360/10¹² 控制界外的对数丰度，118 种区间全部落空。因此不含 3 的奇完全数，至少有六个非欧拉指数 a 满足 3∤(a+1)。这没有上截断 N 或例外指数；b≥6 的分支依然开放。[完整证明](https://github.com/lixiang90/vibemath-NumberTheory/blob/9a9e5af85e957a4ed004bddf6e1b070953ea8df5/OPN/exponent-congruences/five-exception-fixed-core.md) · [六靶复核脚本](https://github.com/lixiang90/vibemath-NumberTheory/blob/9a9e5af85e957a4ed004bddf6e1b070953ea8df5/OPN/exponent-congruences/verify_five_exception_six_target.js) · [草稿 PR #4](https://github.com/lixiang90/vibemath-NumberTheory/pull/4)
+**主结论：3∤N ⇒ b≥6。** 五靶的 73 个显式集已全部排除。六靶的 369 个显式集及未定位前缀 67、307 也已排除；最后的前缀 79 经 4,803 个末靶候选、7,178 种欧拉选择只剩 118 种区间。将光滑预像枚举延至 10²⁴，并用 360/10¹² 控制界外的对数丰度，118 种区间全部落空。因此不含 3 的奇完全数，至少有六个非欧拉指数 a 满足 3∤(a+1)。这没有上截断 N 或例外指数；b≥6 的分支依然开放。[完整证明](../exponent-congruences/five-exception-fixed-core.md) · [六靶复核脚本](../exponent-congruences/verify_five_exception_six_target.js) · [PR #4](https://github.com/lixiang90/vibemath-NumberTheory/pull/4)
 
 [完整证明与十行比较表](https://github.com/lixiang90/vibemath-NumberTheory/blob/0bf2d4cd9cbb731260db6781d9d312b45a45b643/OPN/exponent-congruences/three-free-forbidden.md) · [可复核 Python 脚本](https://github.com/lixiang90/vibemath-NumberTheory/blob/97a5d0d2934cf86cb10eb8eb7a60858394272e4d/OPN/exponent-congruences/verify_three_free_forbidden.py)
 
