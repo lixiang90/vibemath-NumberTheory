@@ -1630,3 +1630,19 @@ console.log(JSON.stringify({X,scanned,cycles}));
 设 aₚ=log(1+1/p+1/p²)。由[等差数列素数定理](https://pub.math.leidenuniv.nl/~evertsejh/ant20-6.pdf)，在每个充分大的二进区间 [2ʲ,2^{j+1}) 预留八个该剩余类素数。每项 aₚ<2^{1−j}，而后续区间的项之和 >2^{1−j}（逐项用 aₚ≥1/(2p)），故每项小于其后的预留尾。预留点以外，该剩余类的素数倒数和仍发散，可先取有限个把正的对数丰度缺口压到预留总和以内。随后依次取严格小于当前缺口的预留项，剩余缺口一直为正且不大于剩余尾，因此趋于零，所取点无限。每块至多八个预留点，给出两条稀疏界。
 
 因此，提高尾估计本身不足以封住「固定靶吸收无限来源」的分支；需要把这些来源各自另外强制的分圆因子也纳入支撑。这个模型不声称满足原筛的每个显式截断常数。
+
+### 由真短阶靶数控制 3 与 5 覆盖支撑
+
+12 月 8 日的归约：令 $m_p=v_p(N)+1$，假设至多 $e$ 个支撑素数的 $m_p$ 既不被 3、也不被 5 整除。设 $t_\ell$ 为真因子和边 $q\mid\sigma(p^{v_p(N)})$ 上满足 $\operatorname{ord}_q(p)=\ell$ 的不同靶素数 $q\ne\ell$ 的个数，$\ell\in\{3,5\}$。则
+$
+\omega(N)\le e+2^{9t_3+16}+2^{10t_5+24}\le e+2^{10C_5+25},
+$
+其中 $C_5$ 按 [Goldbach.tech 奇完全数蓝队的定义](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/research/problems/odd-perfect/routes/blue-factor-chains/tasks/L-odd-perfect-short-order-coverage.json) 统计所有阶不超过 5 的不同边靶。本归约实际只需控制 $\lvert T_3(N)\cup T_5(N)\rvert$，不用控制其他短阶类型。
+
+证明：固定奇素数 $\ell$ 与靶集合 $T_\ell(N)$。若 $\ell\mid m_p$，则 $\Phi_\ell(p)\mid\sigma(p^{m_p-1})$，因为 Φℓ(p) 为奇数且 σ(N)=2N，每个非分歧素因子都在 $T_\ell(N)$。在 $K=\mathbf Q(\zeta_\ell)$ 中取 $\delta=\zeta_\ell^{-1}-\zeta_\ell$、$x=(p-\zeta_\ell)/\delta$。有 $x+\bar x=1$，且 $\lvert N_{K/\mathbf Q}(\delta)\rvert=\ell$。
+
+每个 $q\ne\ell$ 满足 $q\equiv1\bmod\ell$，在 $K$ 中完全分裂；除 $q$ 上方满足 $\zeta_\ell\equiv p$ 的那一个素理想外，其他素理想都不整除 $p-\zeta_\ell$。因此对每个 $q$ 预选一个素理想，至多有 $(\ell-1)^{t_\ell}$ 种方案。固定方案后，$x$ 属于至多 $t_\ell+1$ 个有限素位上的 $S$-单位群（额外允许 $\ell$ 上方的分歧素位），秩至多 $t_\ell+(\ell-1)/2$。映射 $x\mapsto(x,\bar x)$ 的图子群仍是同一个秩；由 [Beukers–Schlickewei 定理 1.1](https://matwbn.icm.edu.pl/ksiazki/aa/aa78/aa7826.pdf#page=1)，每个秩为 $r$ 的方案至多给出 $2^{8(r+1)}$ 个解，而 $x$ 唯一确定 $p$。计上选择方案，再把覆盖来源分配给 3 或 5，即得上界。无需唯一分解元素，也没有使用 RH 或 GRH。
+
+在「至多一个普通双重例外」的模型中，可以取 $e\le2$，不必假定 $3,5\nmid N$、单一 X 靶，或预先固定 $r,b$。因此在这个模型里，只要统一界住阶 3、5 的不同靶数，就能由 [Dickson 的固定支撑数有限性定理](https://doi.org/10.2307/2370405) 推出该类奇完全数只有有限个，无需先证明蓝队提出的普适线性覆盖界。反过来，这些靶都在 $N$ 的支撑内，所以在此模型中，支撑数的一致有界性与这些靶的总数一致有界等价。**目前未得出该靶数上界，也未覆盖所有奇完全数。** 这是一份纸笔归约；467,020 组局部算术检查只复核分歧、分裂和乘法阶边的机制，不是 Lean 证明。
+
+本节算术复核：`node verify-short-order-coverage.mjs`。
