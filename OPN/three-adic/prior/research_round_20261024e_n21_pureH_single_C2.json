@@ -1,0 +1,59 @@
+{
+  "model": "nA21,H=B^v,R(A)=3P^i,Ctotal2",
+  "nonsquare_dependency": "research_round_20261024e_nonsquare.json",
+  "B_residue_mod8": 1,
+  "B_if_divides_RP": [
+    2437,
+    2731,
+    5419,
+    6930379
+  ],
+  "forced_low_relations": [
+    "R(A)=3P",
+    "R(P)=3Q"
+  ],
+  "Q_return_A_constant": 17486,
+  "Q_return_A_constant_factors": {
+    "2": 1,
+    "7": 1,
+    "1249": 1
+  },
+  "remaining_A": 1249,
+  "R_A_over3_factors": {
+    "73": 1,
+    "7129": 1
+  },
+  "K_coefficients": [
+    1249,
+    265,
+    343,
+    166,
+    109,
+    34,
+    16,
+    4,
+    1
+  ],
+  "K_resultant": 20562810371943655312601990959646378107,
+  "K_resultant_factors": {
+    "127": 1,
+    "36071888637504133": 1,
+    "4488589281242376577": 1
+  },
+  "only_B_mod8_one": 4488589281242376577,
+  "Q_inverse_cases": [
+    {
+      "e": 1,
+      "D": 53863071374908518921,
+      "root": 7339146501
+    },
+    {
+      "e": 2,
+      "D": 241769204828207457264409064148938843145,
+      "root": 15548929378841729669
+    }
+  ],
+  "entire_single_low_ordinary_C2_case_excluded": true,
+  "entire_nA21_excluded": false,
+  "high_exponent_ceiling": null
+}

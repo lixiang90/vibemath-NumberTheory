@@ -1,0 +1,114 @@
+{
+  "scope": "odd A>=1000,Phi21(A) and Phi33(A) nonsquare",
+  "rows": [
+    {
+      "ell": 7,
+      "denominator": 1024,
+      "Phi_coefficients": [
+        1,
+        -1,
+        0,
+        1,
+        -1,
+        0,
+        1,
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        1
+      ],
+      "sqrt_numerator": [
+        331,
+        -92,
+        -296,
+        448,
+        -128,
+        -512,
+        1024
+      ],
+      "analytic_start": 1000,
+      "minimum_next_distance": 1,
+      "scaled_remainder": [
+        939015,
+        -987672,
+        187488,
+        697536,
+        -969024,
+        580608
+      ],
+      "odd_residue_count": 128,
+      "finite_odd_values_checked": 0,
+      "Phi_mod8_odd_classes": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "ell": 11,
+      "denominator": 262144,
+      "Phi_coefficients": [
+        1,
+        -1,
+        0,
+        1,
+        -1,
+        0,
+        1,
+        -1,
+        0,
+        1,
+        -1,
+        1,
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        1
+      ],
+      "sqrt_numerator": [
+        -49343,
+        70228,
+        -19304,
+        -58496,
+        84736,
+        -23552,
+        -75776,
+        114688,
+        -32768,
+        -131072,
+        262144
+      ],
+      "analytic_start": 50000,
+      "minimum_next_distance": 3,
+      "scaled_remainder": [
+        66284745087,
+        -61788956328,
+        -6837006528,
+        65658103104,
+        -52513750080,
+        -16484345856,
+        64399171584,
+        -37754044416,
+        -32203505664,
+        59941060608
+      ],
+      "odd_residue_count": 32768,
+      "finite_odd_values_checked": 24500,
+      "Phi_mod8_odd_classes": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "entire_short_classes_excluded": false
+}

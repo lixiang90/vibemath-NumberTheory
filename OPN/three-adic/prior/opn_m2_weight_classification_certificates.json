@@ -1,0 +1,28 @@
+{
+  "model": "t=4,q^alpha=5,K=5,m=2",
+  "notation": "wA=v3(a_A+1),wB=v3(a_B+1),W=wA+wB",
+  "prior_weight_upper": 2,
+  "prior_pairs": [[0,0],[0,1],[0,2],[1,0],[1,1],[2,0]],
+  "closed_pairs": [
+    {"pair":[0,2],"rule":"W20_with_sources_interchanged"},
+    {"pair":[1,1],"rule":"three_target_W11_structure"},
+    {"pair":[2,0],"rule":"W20_integer_Bezout"}
+  ],
+  "remaining_pairs": [[0,0],[0,1],[1,0]],
+  "remaining_W_upper": 1,
+  "ordinary_1mod3_lower": 2,
+  "W1_shape_cases": [
+    {"distinguished_source":"P","index_shape":"3*ell","ell_prime":true,
+     "ell_not":3,"ordinary_targets_used_at_least":1,"omega_upper":73,
+     "nonmixed_ordinary_upper":7},
+    {"distinguished_source":"P","index_shape":"3*ell^2","ell_prime":true,
+     "ell_not":3,"ordinary_targets_used_at_least":2,"omega_upper":72,
+     "nonmixed_ordinary_upper":6}
+  ],
+  "A313_high_source_index3_forbidden": true,
+  "entire_W2_excluded": true,
+  "entire_W1_excluded": false,
+  "entire_m2_excluded": false,
+  "unknown_exponent_ceiling": null,
+  "finite_checks_do_not_prove_external_theorems": true
+}

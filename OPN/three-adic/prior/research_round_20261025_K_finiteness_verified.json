@@ -1,0 +1,45 @@
+{
+  "verified": true,
+  "rank_constant_rows": 13,
+  "universal_linear_capacity_identity_checked": true,
+  "L_is_same_as_C0": true,
+  "toy_Euler_form_K1_examples": 6,
+  "same_pure_target_discriminants_checked": [
+    24,
+    105
+  ],
+  "K_only_finiteness_proved": false,
+  "entire_OPN_finiteness_proved": false,
+  "external_unit_equation_theorem_reproved": false,
+  "arithmetic_samples_are_not_infinite_theorem_proofs": true,
+  "negative_checks": [
+    {
+      "case": "wrong_terminal_rank",
+      "rejected": true
+    },
+    {
+      "case": "wrong_G1",
+      "rejected": true
+    },
+    {
+      "case": "omit_internal_capacity",
+      "rejected": true
+    },
+    {
+      "case": "wrong_thin_row_coefficient",
+      "rejected": true
+    },
+    {
+      "case": "false_K_only_finiteness",
+      "rejected": true
+    },
+    {
+      "case": "wrong_toy_3_valuation",
+      "rejected": true
+    },
+    {
+      "case": "finite_samples_called_theorem_proof",
+      "rejected": true
+    }
+  ]
+}

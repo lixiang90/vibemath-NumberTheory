@@ -1,0 +1,35 @@
+{
+  "negative_checks_passed": true,
+  "rejected_count": 7,
+  "cases": [
+    {
+      "case": "missing_ordinary_start",
+      "rejected": true
+    },
+    {
+      "case": "missing_recorded_break_integer",
+      "rejected": true
+    },
+    {
+      "case": "missing_prime_factor",
+      "rejected": true
+    },
+    {
+      "case": "unfactored_block_not_closed",
+      "rejected": true
+    },
+    {
+      "case": "missing_large_prime_proof",
+      "rejected": true
+    },
+    {
+      "case": "forged_quota",
+      "rejected": true
+    },
+    {
+      "case": "false_entire_W1_closed",
+      "rejected": true
+    }
+  ],
+  "scope": "cover-only mutation checks; inverse branch mutations have their own independent file"
+}

@@ -1,0 +1,1214 @@
+{
+  "model": "t=4,q^alpha=5,K=5,m=2,W=1",
+  "occupation_three_required_for_all_short_indices": true,
+  "profiles": [
+    {
+      "ell": 5,
+      "n_A": 15,
+      "a_A": 14,
+      "omega_upper": 24,
+      "n_B_unit_mod3": 1,
+      "index_upper_B_T": 23456248059221,
+      "plain_index_v11_upper": 12,
+      "tau_upper": 22,
+      "modes": {
+        "B_order1": {
+          "k_upper": 12,
+          "viable": [
+            {
+              "k": 0,
+              "minimum_index": 1,
+              "minimum_tau": 1
+            },
+            {
+              "k": 1,
+              "minimum_index": 55,
+              "minimum_tau": 4
+            },
+            {
+              "k": 2,
+              "minimum_index": 121,
+              "minimum_tau": 3
+            },
+            {
+              "k": 3,
+              "minimum_index": 6655,
+              "minimum_tau": 8
+            },
+            {
+              "k": 4,
+              "minimum_index": 14641,
+              "minimum_tau": 5
+            },
+            {
+              "k": 5,
+              "minimum_index": 805255,
+              "minimum_tau": 12
+            },
+            {
+              "k": 6,
+              "minimum_index": 1771561,
+              "minimum_tau": 7
+            },
+            {
+              "k": 7,
+              "minimum_index": 97435855,
+              "minimum_tau": 16
+            },
+            {
+              "k": 8,
+              "minimum_index": 214358881,
+              "minimum_tau": 9
+            },
+            {
+              "k": 9,
+              "minimum_index": 11789738455,
+              "minimum_tau": 20
+            },
+            {
+              "k": 10,
+              "minimum_index": 25937424601,
+              "minimum_tau": 11
+            },
+            {
+              "k": 12,
+              "minimum_index": 3138428376721,
+              "minimum_tau": 13
+            }
+          ],
+          "rejected": [
+            {
+              "k": 11,
+              "minimum_index": 1426558353055,
+              "minimum_tau": 24
+            }
+          ]
+        },
+        "B_order5": {
+          "k_upper": 7,
+          "viable": [
+            {
+              "k": 0,
+              "minimum_index": 25,
+              "minimum_tau": 3
+            },
+            {
+              "k": 1,
+              "minimum_index": 55,
+              "minimum_tau": 4
+            },
+            {
+              "k": 2,
+              "minimum_index": 3025,
+              "minimum_tau": 9
+            },
+            {
+              "k": 3,
+              "minimum_index": 6655,
+              "minimum_tau": 8
+            },
+            {
+              "k": 4,
+              "minimum_index": 366025,
+              "minimum_tau": 15
+            },
+            {
+              "k": 5,
+              "minimum_index": 805255,
+              "minimum_tau": 12
+            },
+            {
+              "k": 6,
+              "minimum_index": 44289025,
+              "minimum_tau": 21
+            },
+            {
+              "k": 7,
+              "minimum_index": 97435855,
+              "minimum_tau": 16
+            }
+          ],
+          "rejected": [
+            {
+              "k": 8,
+              "minimum_index": 5358972025,
+              "minimum_tau": 27
+            },
+            {
+              "k": 9,
+              "minimum_index": 11789738455,
+              "minimum_tau": 20
+            },
+            {
+              "k": 10,
+              "minimum_index": 648435615025,
+              "minimum_tau": 33
+            },
+            {
+              "k": 11,
+              "minimum_index": 1426558353055,
+              "minimum_tau": 24
+            },
+            {
+              "k": 12,
+              "minimum_index": 78460709418025,
+              "minimum_tau": 39
+            }
+          ]
+        },
+        "T_order1": {
+          "k_upper": 12,
+          "viable": [
+            {
+              "k": 0,
+              "minimum_index": 1,
+              "minimum_tau": 1
+            },
+            {
+              "k": 1,
+              "minimum_index": 11,
+              "minimum_tau": 2
+            },
+            {
+              "k": 2,
+              "minimum_index": 121,
+              "minimum_tau": 3
+            },
+            {
+              "k": 3,
+              "minimum_index": 1331,
+              "minimum_tau": 4
+            },
+            {
+              "k": 4,
+              "minimum_index": 14641,
+              "minimum_tau": 5
+            },
+            {
+              "k": 5,
+              "minimum_index": 161051,
+              "minimum_tau": 6
+            },
+            {
+              "k": 6,
+              "minimum_index": 1771561,
+              "minimum_tau": 7
+            },
+            {
+              "k": 7,
+              "minimum_index": 19487171,
+              "minimum_tau": 8
+            },
+            {
+              "k": 8,
+              "minimum_index": 214358881,
+              "minimum_tau": 9
+            },
+            {
+              "k": 9,
+              "minimum_index": 2357947691,
+              "minimum_tau": 10
+            },
+            {
+              "k": 10,
+              "minimum_index": 25937424601,
+              "minimum_tau": 11
+            },
+            {
+              "k": 11,
+              "minimum_index": 285311670611,
+              "minimum_tau": 12
+            },
+            {
+              "k": 12,
+              "minimum_index": 3138428376721,
+              "minimum_tau": 13
+            }
+          ],
+          "rejected": []
+        },
+        "T_order5": {
+          "k_upper": 10,
+          "viable": [
+            {
+              "k": 0,
+              "minimum_index": 5,
+              "minimum_tau": 2
+            },
+            {
+              "k": 1,
+              "minimum_index": 55,
+              "minimum_tau": 4
+            },
+            {
+              "k": 2,
+              "minimum_index": 605,
+              "minimum_tau": 6
+            },
+            {
+              "k": 3,
+              "minimum_index": 6655,
+              "minimum_tau": 8
+            },
+            {
+              "k": 4,
+              "minimum_index": 73205,
+              "minimum_tau": 10
+            },
+            {
+              "k": 5,
+              "minimum_index": 805255,
+              "minimum_tau": 12
+            },
+            {
+              "k": 6,
+              "minimum_index": 8857805,
+              "minimum_tau": 14
+            },
+            {
+              "k": 7,
+              "minimum_index": 97435855,
+              "minimum_tau": 16
+            },
+            {
+              "k": 8,
+              "minimum_index": 1071794405,
+              "minimum_tau": 18
+            },
+            {
+              "k": 9,
+              "minimum_index": 11789738455,
+              "minimum_tau": 20
+            },
+            {
+              "k": 10,
+              "minimum_index": 129687123005,
+              "minimum_tau": 22
+            }
+          ],
+          "rejected": [
+            {
+              "k": 11,
+              "minimum_index": 1426558353055,
+              "minimum_tau": 24
+            },
+            {
+              "k": 12,
+              "minimum_index": 15692141883605,
+              "minimum_tau": 26
+            }
+          ]
+        }
+      }
+    },
+    {
+      "ell": 7,
+      "n_A": 21,
+      "a_A": 20,
+      "omega_upper": 30,
+      "n_B_unit_mod3": 2,
+      "index_upper_B_T": 96076792050570581,
+      "plain_index_v11_upper": 16,
+      "tau_upper": 28,
+      "modes": {
+        "B_order1": {
+          "k_upper": 15,
+          "viable": [
+            {
+              "k": 0,
+              "minimum_index": 5,
+              "minimum_tau": 2
+            },
+            {
+              "k": 1,
+              "minimum_index": 11,
+              "minimum_tau": 2
+            },
+            {
+              "k": 2,
+              "minimum_index": 605,
+              "minimum_tau": 6
+            },
+            {
+              "k": 3,
+              "minimum_index": 1331,
+              "minimum_tau": 4
+            },
+            {
+              "k": 4,
+              "minimum_index": 73205,
+              "minimum_tau": 10
+            },
+            {
+              "k": 5,
+              "minimum_index": 161051,
+              "minimum_tau": 6
+            },
+            {
+              "k": 6,
+              "minimum_index": 8857805,
+              "minimum_tau": 14
+            },
+            {
+              "k": 7,
+              "minimum_index": 19487171,
+              "minimum_tau": 8
+            },
+            {
+              "k": 8,
+              "minimum_index": 1071794405,
+              "minimum_tau": 18
+            },
+            {
+              "k": 9,
+              "minimum_index": 2357947691,
+              "minimum_tau": 10
+            },
+            {
+              "k": 10,
+              "minimum_index": 129687123005,
+              "minimum_tau": 22
+            },
+            {
+              "k": 11,
+              "minimum_index": 285311670611,
+              "minimum_tau": 12
+            },
+            {
+              "k": 12,
+              "minimum_index": 15692141883605,
+              "minimum_tau": 26
+            },
+            {
+              "k": 13,
+              "minimum_index": 34522712143931,
+              "minimum_tau": 14
+            },
+            {
+              "k": 15,
+              "minimum_index": 4177248169415651,
+              "minimum_tau": 16
+            }
+          ],
+          "rejected": [
+            {
+              "k": 14,
+              "minimum_index": 1898749167916205,
+              "minimum_tau": 30
+            },
+            {
+              "k": 16,
+              "minimum_index": 229748649317860805,
+              "minimum_tau": 34
+            }
+          ]
+        },
+        "B_order5": {
+          "k_upper": 10,
+          "viable": [
+            {
+              "k": 0,
+              "minimum_index": 5,
+              "minimum_tau": 2
+            },
+            {
+              "k": 1,
+              "minimum_index": 275,
+              "minimum_tau": 6
+            },
+            {
+              "k": 2,
+              "minimum_index": 605,
+              "minimum_tau": 6
+            },
+            {
+              "k": 3,
+              "minimum_index": 33275,
+              "minimum_tau": 12
+            },
+            {
+              "k": 4,
+              "minimum_index": 73205,
+              "minimum_tau": 10
+            },
+            {
+              "k": 5,
+              "minimum_index": 4026275,
+              "minimum_tau": 18
+            },
+            {
+              "k": 6,
+              "minimum_index": 8857805,
+              "minimum_tau": 14
+            },
+            {
+              "k": 7,
+              "minimum_index": 487179275,
+              "minimum_tau": 24
+            },
+            {
+              "k": 8,
+              "minimum_index": 1071794405,
+              "minimum_tau": 18
+            },
+            {
+              "k": 10,
+              "minimum_index": 129687123005,
+              "minimum_tau": 22
+            }
+          ],
+          "rejected": [
+            {
+              "k": 9,
+              "minimum_index": 58948692275,
+              "minimum_tau": 30
+            },
+            {
+              "k": 11,
+              "minimum_index": 7132791765275,
+              "minimum_tau": 36
+            },
+            {
+              "k": 12,
+              "minimum_index": 15692141883605,
+              "minimum_tau": 26
+            },
+            {
+              "k": 13,
+              "minimum_index": 863067803598275,
+              "minimum_tau": 42
+            },
+            {
+              "k": 14,
+              "minimum_index": 1898749167916205,
+              "minimum_tau": 30
+            },
+            {
+              "k": 15,
+              "minimum_index": 104431204235391275,
+              "minimum_tau": 48
+            },
+            {
+              "k": 16,
+              "minimum_index": 229748649317860805,
+              "minimum_tau": 34
+            }
+          ]
+        },
+        "T_order1": {
+          "k_upper": 16,
+          "viable": [
+            {
+              "k": 0,
+              "minimum_index": 1,
+              "minimum_tau": 1
+            },
+            {
+              "k": 1,
+              "minimum_index": 11,
+              "minimum_tau": 2
+            },
+            {
+              "k": 2,
+              "minimum_index": 121,
+              "minimum_tau": 3
+            },
+            {
+              "k": 3,
+              "minimum_index": 1331,
+              "minimum_tau": 4
+            },
+            {
+              "k": 4,
+              "minimum_index": 14641,
+              "minimum_tau": 5
+            },
+            {
+              "k": 5,
+              "minimum_index": 161051,
+              "minimum_tau": 6
+            },
+            {
+              "k": 6,
+              "minimum_index": 1771561,
+              "minimum_tau": 7
+            },
+            {
+              "k": 7,
+              "minimum_index": 19487171,
+              "minimum_tau": 8
+            },
+            {
+              "k": 8,
+              "minimum_index": 214358881,
+              "minimum_tau": 9
+            },
+            {
+              "k": 9,
+              "minimum_index": 2357947691,
+              "minimum_tau": 10
+            },
+            {
+              "k": 10,
+              "minimum_index": 25937424601,
+              "minimum_tau": 11
+            },
+            {
+              "k": 11,
+              "minimum_index": 285311670611,
+              "minimum_tau": 12
+            },
+            {
+              "k": 12,
+              "minimum_index": 3138428376721,
+              "minimum_tau": 13
+            },
+            {
+              "k": 13,
+              "minimum_index": 34522712143931,
+              "minimum_tau": 14
+            },
+            {
+              "k": 14,
+              "minimum_index": 379749833583241,
+              "minimum_tau": 15
+            },
+            {
+              "k": 15,
+              "minimum_index": 4177248169415651,
+              "minimum_tau": 16
+            },
+            {
+              "k": 16,
+              "minimum_index": 45949729863572161,
+              "minimum_tau": 17
+            }
+          ],
+          "rejected": []
+        },
+        "T_order5": {
+          "k_upper": 13,
+          "viable": [
+            {
+              "k": 0,
+              "minimum_index": 5,
+              "minimum_tau": 2
+            },
+            {
+              "k": 1,
+              "minimum_index": 55,
+              "minimum_tau": 4
+            },
+            {
+              "k": 2,
+              "minimum_index": 605,
+              "minimum_tau": 6
+            },
+            {
+              "k": 3,
+              "minimum_index": 6655,
+              "minimum_tau": 8
+            },
+            {
+              "k": 4,
+              "minimum_index": 73205,
+              "minimum_tau": 10
+            },
+            {
+              "k": 5,
+              "minimum_index": 805255,
+              "minimum_tau": 12
+            },
+            {
+              "k": 6,
+              "minimum_index": 8857805,
+              "minimum_tau": 14
+            },
+            {
+              "k": 7,
+              "minimum_index": 97435855,
+              "minimum_tau": 16
+            },
+            {
+              "k": 8,
+              "minimum_index": 1071794405,
+              "minimum_tau": 18
+            },
+            {
+              "k": 9,
+              "minimum_index": 11789738455,
+              "minimum_tau": 20
+            },
+            {
+              "k": 10,
+              "minimum_index": 129687123005,
+              "minimum_tau": 22
+            },
+            {
+              "k": 11,
+              "minimum_index": 1426558353055,
+              "minimum_tau": 24
+            },
+            {
+              "k": 12,
+              "minimum_index": 15692141883605,
+              "minimum_tau": 26
+            },
+            {
+              "k": 13,
+              "minimum_index": 172613560719655,
+              "minimum_tau": 28
+            }
+          ],
+          "rejected": [
+            {
+              "k": 14,
+              "minimum_index": 1898749167916205,
+              "minimum_tau": 30
+            },
+            {
+              "k": 15,
+              "minimum_index": 20886240847078255,
+              "minimum_tau": 32
+            },
+            {
+              "k": 16,
+              "minimum_index": 229748649317860805,
+              "minimum_tau": 34
+            }
+          ]
+        }
+      }
+    },
+    {
+      "ell": 11,
+      "n_A": 33,
+      "a_A": 32,
+      "omega_upper": 42,
+      "n_B_unit_mod3": 1,
+      "index_upper_B_T": 1611901092819505566274901,
+      "plain_index_v11_upper": 23,
+      "tau_upper": 40,
+      "modes": {
+        "B_order1": {
+          "k_upper": 22,
+          "viable": [
+            {
+              "k": 0,
+              "minimum_index": 1,
+              "minimum_tau": 1
+            },
+            {
+              "k": 1,
+              "minimum_index": 55,
+              "minimum_tau": 4
+            },
+            {
+              "k": 2,
+              "minimum_index": 121,
+              "minimum_tau": 3
+            },
+            {
+              "k": 3,
+              "minimum_index": 6655,
+              "minimum_tau": 8
+            },
+            {
+              "k": 4,
+              "minimum_index": 14641,
+              "minimum_tau": 5
+            },
+            {
+              "k": 5,
+              "minimum_index": 805255,
+              "minimum_tau": 12
+            },
+            {
+              "k": 6,
+              "minimum_index": 1771561,
+              "minimum_tau": 7
+            },
+            {
+              "k": 7,
+              "minimum_index": 97435855,
+              "minimum_tau": 16
+            },
+            {
+              "k": 8,
+              "minimum_index": 214358881,
+              "minimum_tau": 9
+            },
+            {
+              "k": 9,
+              "minimum_index": 11789738455,
+              "minimum_tau": 20
+            },
+            {
+              "k": 10,
+              "minimum_index": 25937424601,
+              "minimum_tau": 11
+            },
+            {
+              "k": 11,
+              "minimum_index": 1426558353055,
+              "minimum_tau": 24
+            },
+            {
+              "k": 12,
+              "minimum_index": 3138428376721,
+              "minimum_tau": 13
+            },
+            {
+              "k": 13,
+              "minimum_index": 172613560719655,
+              "minimum_tau": 28
+            },
+            {
+              "k": 14,
+              "minimum_index": 379749833583241,
+              "minimum_tau": 15
+            },
+            {
+              "k": 15,
+              "minimum_index": 20886240847078255,
+              "minimum_tau": 32
+            },
+            {
+              "k": 16,
+              "minimum_index": 45949729863572161,
+              "minimum_tau": 17
+            },
+            {
+              "k": 17,
+              "minimum_index": 2527235142496468855,
+              "minimum_tau": 36
+            },
+            {
+              "k": 18,
+              "minimum_index": 5559917313492231481,
+              "minimum_tau": 19
+            },
+            {
+              "k": 19,
+              "minimum_index": 305795452242072731455,
+              "minimum_tau": 40
+            },
+            {
+              "k": 20,
+              "minimum_index": 672749994932560009201,
+              "minimum_tau": 21
+            },
+            {
+              "k": 22,
+              "minimum_index": 81402749386839761113321,
+              "minimum_tau": 23
+            }
+          ],
+          "rejected": [
+            {
+              "k": 21,
+              "minimum_index": 37001249721290800506055,
+              "minimum_tau": 44
+            },
+            {
+              "k": 23,
+              "minimum_index": 4477151216276186861232655,
+              "minimum_tau": 48
+            }
+          ]
+        },
+        "B_order5": {
+          "k_upper": 17,
+          "viable": [
+            {
+              "k": 0,
+              "minimum_index": 25,
+              "minimum_tau": 3
+            },
+            {
+              "k": 1,
+              "minimum_index": 55,
+              "minimum_tau": 4
+            },
+            {
+              "k": 2,
+              "minimum_index": 3025,
+              "minimum_tau": 9
+            },
+            {
+              "k": 3,
+              "minimum_index": 6655,
+              "minimum_tau": 8
+            },
+            {
+              "k": 4,
+              "minimum_index": 366025,
+              "minimum_tau": 15
+            },
+            {
+              "k": 5,
+              "minimum_index": 805255,
+              "minimum_tau": 12
+            },
+            {
+              "k": 6,
+              "minimum_index": 44289025,
+              "minimum_tau": 21
+            },
+            {
+              "k": 7,
+              "minimum_index": 97435855,
+              "minimum_tau": 16
+            },
+            {
+              "k": 8,
+              "minimum_index": 5358972025,
+              "minimum_tau": 27
+            },
+            {
+              "k": 9,
+              "minimum_index": 11789738455,
+              "minimum_tau": 20
+            },
+            {
+              "k": 10,
+              "minimum_index": 648435615025,
+              "minimum_tau": 33
+            },
+            {
+              "k": 11,
+              "minimum_index": 1426558353055,
+              "minimum_tau": 24
+            },
+            {
+              "k": 12,
+              "minimum_index": 78460709418025,
+              "minimum_tau": 39
+            },
+            {
+              "k": 13,
+              "minimum_index": 172613560719655,
+              "minimum_tau": 28
+            },
+            {
+              "k": 15,
+              "minimum_index": 20886240847078255,
+              "minimum_tau": 32
+            },
+            {
+              "k": 17,
+              "minimum_index": 2527235142496468855,
+              "minimum_tau": 36
+            }
+          ],
+          "rejected": [
+            {
+              "k": 14,
+              "minimum_index": 9493745839581025,
+              "minimum_tau": 45
+            },
+            {
+              "k": 16,
+              "minimum_index": 1148743246589304025,
+              "minimum_tau": 51
+            },
+            {
+              "k": 18,
+              "minimum_index": 138997932837305787025,
+              "minimum_tau": 57
+            },
+            {
+              "k": 19,
+              "minimum_index": 305795452242072731455,
+              "minimum_tau": 40
+            },
+            {
+              "k": 20,
+              "minimum_index": 16818749873314000230025,
+              "minimum_tau": 63
+            },
+            {
+              "k": 21,
+              "minimum_index": 37001249721290800506055,
+              "minimum_tau": 44
+            },
+            {
+              "k": 22,
+              "minimum_index": 2035068734670994027833025,
+              "minimum_tau": 69
+            },
+            {
+              "k": 23,
+              "minimum_index": 4477151216276186861232655,
+              "minimum_tau": 48
+            }
+          ]
+        },
+        "T_order1": {
+          "k_upper": 23,
+          "viable": [
+            {
+              "k": 0,
+              "minimum_index": 1,
+              "minimum_tau": 1
+            },
+            {
+              "k": 1,
+              "minimum_index": 11,
+              "minimum_tau": 2
+            },
+            {
+              "k": 2,
+              "minimum_index": 121,
+              "minimum_tau": 3
+            },
+            {
+              "k": 3,
+              "minimum_index": 1331,
+              "minimum_tau": 4
+            },
+            {
+              "k": 4,
+              "minimum_index": 14641,
+              "minimum_tau": 5
+            },
+            {
+              "k": 5,
+              "minimum_index": 161051,
+              "minimum_tau": 6
+            },
+            {
+              "k": 6,
+              "minimum_index": 1771561,
+              "minimum_tau": 7
+            },
+            {
+              "k": 7,
+              "minimum_index": 19487171,
+              "minimum_tau": 8
+            },
+            {
+              "k": 8,
+              "minimum_index": 214358881,
+              "minimum_tau": 9
+            },
+            {
+              "k": 9,
+              "minimum_index": 2357947691,
+              "minimum_tau": 10
+            },
+            {
+              "k": 10,
+              "minimum_index": 25937424601,
+              "minimum_tau": 11
+            },
+            {
+              "k": 11,
+              "minimum_index": 285311670611,
+              "minimum_tau": 12
+            },
+            {
+              "k": 12,
+              "minimum_index": 3138428376721,
+              "minimum_tau": 13
+            },
+            {
+              "k": 13,
+              "minimum_index": 34522712143931,
+              "minimum_tau": 14
+            },
+            {
+              "k": 14,
+              "minimum_index": 379749833583241,
+              "minimum_tau": 15
+            },
+            {
+              "k": 15,
+              "minimum_index": 4177248169415651,
+              "minimum_tau": 16
+            },
+            {
+              "k": 16,
+              "minimum_index": 45949729863572161,
+              "minimum_tau": 17
+            },
+            {
+              "k": 17,
+              "minimum_index": 505447028499293771,
+              "minimum_tau": 18
+            },
+            {
+              "k": 18,
+              "minimum_index": 5559917313492231481,
+              "minimum_tau": 19
+            },
+            {
+              "k": 19,
+              "minimum_index": 61159090448414546291,
+              "minimum_tau": 20
+            },
+            {
+              "k": 20,
+              "minimum_index": 672749994932560009201,
+              "minimum_tau": 21
+            },
+            {
+              "k": 21,
+              "minimum_index": 7400249944258160101211,
+              "minimum_tau": 22
+            },
+            {
+              "k": 22,
+              "minimum_index": 81402749386839761113321,
+              "minimum_tau": 23
+            },
+            {
+              "k": 23,
+              "minimum_index": 895430243255237372246531,
+              "minimum_tau": 24
+            }
+          ],
+          "rejected": []
+        },
+        "T_order5": {
+          "k_upper": 19,
+          "viable": [
+            {
+              "k": 0,
+              "minimum_index": 5,
+              "minimum_tau": 2
+            },
+            {
+              "k": 1,
+              "minimum_index": 55,
+              "minimum_tau": 4
+            },
+            {
+              "k": 2,
+              "minimum_index": 605,
+              "minimum_tau": 6
+            },
+            {
+              "k": 3,
+              "minimum_index": 6655,
+              "minimum_tau": 8
+            },
+            {
+              "k": 4,
+              "minimum_index": 73205,
+              "minimum_tau": 10
+            },
+            {
+              "k": 5,
+              "minimum_index": 805255,
+              "minimum_tau": 12
+            },
+            {
+              "k": 6,
+              "minimum_index": 8857805,
+              "minimum_tau": 14
+            },
+            {
+              "k": 7,
+              "minimum_index": 97435855,
+              "minimum_tau": 16
+            },
+            {
+              "k": 8,
+              "minimum_index": 1071794405,
+              "minimum_tau": 18
+            },
+            {
+              "k": 9,
+              "minimum_index": 11789738455,
+              "minimum_tau": 20
+            },
+            {
+              "k": 10,
+              "minimum_index": 129687123005,
+              "minimum_tau": 22
+            },
+            {
+              "k": 11,
+              "minimum_index": 1426558353055,
+              "minimum_tau": 24
+            },
+            {
+              "k": 12,
+              "minimum_index": 15692141883605,
+              "minimum_tau": 26
+            },
+            {
+              "k": 13,
+              "minimum_index": 172613560719655,
+              "minimum_tau": 28
+            },
+            {
+              "k": 14,
+              "minimum_index": 1898749167916205,
+              "minimum_tau": 30
+            },
+            {
+              "k": 15,
+              "minimum_index": 20886240847078255,
+              "minimum_tau": 32
+            },
+            {
+              "k": 16,
+              "minimum_index": 229748649317860805,
+              "minimum_tau": 34
+            },
+            {
+              "k": 17,
+              "minimum_index": 2527235142496468855,
+              "minimum_tau": 36
+            },
+            {
+              "k": 18,
+              "minimum_index": 27799586567461157405,
+              "minimum_tau": 38
+            },
+            {
+              "k": 19,
+              "minimum_index": 305795452242072731455,
+              "minimum_tau": 40
+            }
+          ],
+          "rejected": [
+            {
+              "k": 20,
+              "minimum_index": 3363749974662800046005,
+              "minimum_tau": 42
+            },
+            {
+              "k": 21,
+              "minimum_index": 37001249721290800506055,
+              "minimum_tau": 44
+            },
+            {
+              "k": 22,
+              "minimum_index": 407013746934198805566605,
+              "minimum_tau": 46
+            },
+            {
+              "k": 23,
+              "minimum_index": 4477151216276186861232655,
+              "minimum_tau": 48
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "A_supply": {
+    "15": "v11(Phi5(A)) if ord11(A)=5, else 0",
+    "21": "0",
+    "33": "1 if A=1mod11, else 0"
+  },
+  "B_active_order5_additive_unit": "v11(Phi5(B))",
+  "T_active_order5_additive_unit": "v11(Phi5(T))",
+  "ordinary_sources_eleven_supply": 0,
+  "fixed_three_source_eleven_supply": 2,
+  "entire_short_classes_excluded": false,
+  "unknown_exponent_ceiling": null
+}

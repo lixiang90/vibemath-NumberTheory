@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "ordinary_start_rows": 410,
+  "complete_high_break_integers": 691,
+  "certified_receiver_primes": 796,
+  "large_prime_certificates": 7,
+  "unfactored_blocks": 0,
+  "quota_upper_decimal": 1.9994323454420726,
+  "inverse_replay": {
+    "records": 718,
+    "e_branches": 1436,
+    "sha256": "8e9772ab8e8d84a706a2fd9a3d90e0352259366b93b8e2262917682520d3bae1"
+  },
+  "lower_source_dependency_sha256": "ee292735e00187a17d46c5ae671a77c51e108e14e499a2888384e61b3993e0fe",
+  "entire_exceptional_pure_chain_excluded": true,
+  "entire_W1_excluded": false,
+  "unknown_exponent_ceiling_imposed": null
+}

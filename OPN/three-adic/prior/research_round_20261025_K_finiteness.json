@@ -1,0 +1,366 @@
+{
+  "model": "general_OPN_K_conditional_finiteness",
+  "K_only_finiteness_proved": false,
+  "external_S_unit_theorem_reproved": false,
+  "rank_rows": [
+    {
+      "j": 0,
+      "terminal_rank": 0,
+      "orientations": 1,
+      "BS_log2_bound": 8,
+      "uniform_G_log2": 8,
+      "F": 0,
+      "G": 0
+    },
+    {
+      "j": 1,
+      "terminal_rank": 1,
+      "orientations": 2,
+      "BS_log2_bound": 16,
+      "uniform_G_log2": 17,
+      "F": 1,
+      "G": 1
+    },
+    {
+      "j": 2,
+      "terminal_rank": 2,
+      "orientations": 4,
+      "BS_log2_bound": 24,
+      "uniform_G_log2": 26,
+      "F": 62,
+      "G": 67108864
+    },
+    {
+      "j": 3,
+      "terminal_rank": 3,
+      "orientations": 8,
+      "BS_log2_bound": 32,
+      "uniform_G_log2": 35,
+      "F": 8796093022208,
+      "G": 34359738368
+    },
+    {
+      "j": 4,
+      "terminal_rank": 4,
+      "orientations": 16,
+      "BS_log2_bound": 40,
+      "uniform_G_log2": 44,
+      "F": 4503599627370496,
+      "G": 17592186044416
+    },
+    {
+      "j": 5,
+      "terminal_rank": 5,
+      "orientations": 32,
+      "BS_log2_bound": 48,
+      "uniform_G_log2": 53,
+      "F": 2305843009213693952,
+      "G": 9007199254740992
+    },
+    {
+      "j": 6,
+      "terminal_rank": 6,
+      "orientations": 64,
+      "BS_log2_bound": 56,
+      "uniform_G_log2": 62,
+      "F": 1180591620717411303424,
+      "G": 4611686018427387904
+    },
+    {
+      "j": 7,
+      "terminal_rank": 7,
+      "orientations": 128,
+      "BS_log2_bound": 64,
+      "uniform_G_log2": 71,
+      "F": 604462909807314587353088,
+      "G": 2361183241434822606848
+    },
+    {
+      "j": 8,
+      "terminal_rank": 8,
+      "orientations": 256,
+      "BS_log2_bound": 72,
+      "uniform_G_log2": 80,
+      "F": 309485009821345068724781056,
+      "G": 1208925819614629174706176
+    },
+    {
+      "j": 9,
+      "terminal_rank": 9,
+      "orientations": 512,
+      "BS_log2_bound": 80,
+      "uniform_G_log2": 89,
+      "F": 158456325028528675187087900672,
+      "G": 618970019642690137449562112
+    },
+    {
+      "j": 10,
+      "terminal_rank": 10,
+      "orientations": 1024,
+      "BS_log2_bound": 88,
+      "uniform_G_log2": 98,
+      "F": 81129638414606681695789005144064,
+      "G": 316912650057057350374175801344
+    },
+    {
+      "j": 11,
+      "terminal_rank": 11,
+      "orientations": 2048,
+      "BS_log2_bound": 96,
+      "uniform_G_log2": 107,
+      "F": 41538374868278621028243970633760768,
+      "G": 162259276829213363391578010288128
+    },
+    {
+      "j": 12,
+      "terminal_rank": 12,
+      "orientations": 4096,
+      "BS_log2_bound": 104,
+      "uniform_G_log2": 116,
+      "F": 21267647932558653966460912964485513216,
+      "G": 83076749736557242056487941267521536
+    }
+  ],
+  "internal_L_equals_global_C0": true,
+  "r_internal_coefficients": [
+    1,
+    1,
+    3,
+    -1,
+    1,
+    0
+  ],
+  "r_terminal_coefficients": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    1
+  ],
+  "thin_capacity_slack_coefficients_b0_b1_b2_h": [
+    2,
+    1,
+    0,
+    -1
+  ],
+  "thin_bound_coefficients_b0_b1_b2": [
+    3,
+    2,
+    1
+  ],
+  "explicit_conditional_R_coefficients_K0_G_B_F_constant": [
+    1,
+    7,
+    4,
+    1,
+    2
+  ],
+  "same_pure_target_discriminants": [
+    24,
+    105
+  ],
+  "height_rows": [
+    {
+      "D": 0,
+      "reverse_ball_upper": 1
+    },
+    {
+      "D": 1,
+      "reverse_ball_upper": 3
+    },
+    {
+      "D": 2,
+      "reverse_ball_upper": 7
+    },
+    {
+      "D": 3,
+      "reverse_ball_upper": 15
+    },
+    {
+      "D": 4,
+      "reverse_ball_upper": 31
+    },
+    {
+      "D": 5,
+      "reverse_ball_upper": 63
+    },
+    {
+      "D": 6,
+      "reverse_ball_upper": 127
+    },
+    {
+      "D": 7,
+      "reverse_ball_upper": 255
+    },
+    {
+      "D": 8,
+      "reverse_ball_upper": 511
+    },
+    {
+      "D": 9,
+      "reverse_ball_upper": 1023
+    },
+    {
+      "D": 10,
+      "reverse_ball_upper": 2047
+    },
+    {
+      "D": 11,
+      "reverse_ball_upper": 4095
+    },
+    {
+      "D": 12,
+      "reverse_ball_upper": 8191
+    }
+  ],
+  "toy_examples": [
+    {
+      "M": 4,
+      "ordinary_primes": [
+        409,
+        421,
+        433,
+        439
+      ],
+      "K": 1,
+      "u": 4,
+      "t": 4,
+      "is_perfect": false
+    },
+    {
+      "M": 6,
+      "ordinary_primes": [
+        601,
+        607,
+        613,
+        619,
+        631,
+        643
+      ],
+      "K": 1,
+      "u": 6,
+      "t": 6,
+      "is_perfect": false
+    },
+    {
+      "M": 8,
+      "ordinary_primes": [
+        811,
+        823,
+        829,
+        853,
+        859,
+        877,
+        883,
+        907
+      ],
+      "K": 1,
+      "u": 8,
+      "t": 8,
+      "is_perfect": false
+    },
+    {
+      "M": 10,
+      "ordinary_primes": [
+        1009,
+        1021,
+        1033,
+        1039,
+        1051,
+        1063,
+        1069,
+        1087,
+        1093,
+        1117
+      ],
+      "K": 1,
+      "u": 10,
+      "t": 10,
+      "is_perfect": false
+    },
+    {
+      "M": 20,
+      "ordinary_primes": [
+        2011,
+        2017,
+        2029,
+        2053,
+        2083,
+        2089,
+        2113,
+        2131,
+        2137,
+        2143,
+        2161,
+        2179,
+        2203,
+        2221,
+        2239,
+        2251,
+        2269,
+        2281,
+        2287,
+        2293
+      ],
+      "K": 1,
+      "u": 20,
+      "t": 20,
+      "is_perfect": false
+    },
+    {
+      "M": 40,
+      "ordinary_primes": [
+        4003,
+        4021,
+        4027,
+        4051,
+        4057,
+        4093,
+        4099,
+        4111,
+        4129,
+        4153,
+        4159,
+        4177,
+        4201,
+        4219,
+        4231,
+        4243,
+        4261,
+        4273,
+        4297,
+        4327,
+        4339,
+        4357,
+        4363,
+        4423,
+        4441,
+        4447,
+        4483,
+        4507,
+        4513,
+        4519,
+        4549,
+        4561,
+        4567,
+        4591,
+        4597,
+        4603,
+        4621,
+        4639,
+        4651,
+        4657
+      ],
+      "K": 1,
+      "u": 40,
+      "t": 40,
+      "is_perfect": false
+    }
+  ],
+  "toy_uniform_abundancy_upper": [
+    2100,
+    1287
+  ],
+  "entire_OPN_finiteness_proved": false
+}

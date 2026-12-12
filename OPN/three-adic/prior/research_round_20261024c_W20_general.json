@@ -1,0 +1,57 @@
+{
+  "model": "arbitrary odd perfect N with exactly three 1mod3 prime divisors",
+  "source": {"nonEuler": true, "residue_mod3": 1, "v3_index_lower": 2},
+  "additional_requirement": "at least one of the other two 1mod3 components is an exact ordinary square",
+  "other_target_may_be_Euler_or_ordinary": true,
+  "imposed_K_bound": null,
+  "imposed_v3_N_bound": null,
+  "imposed_unknown_exponent_ceiling": null,
+  "derived_source_index": 9,
+  "polynomials_high_to_low": {
+    "R": [1, 1, 1],
+    "S": [1, 0, 0, 1, 0, 0, 1],
+    "U1": [-1, 1, 0, -3, 3, 0, -9, 9, 0, -14, 14],
+    "U2": [365, -318, -2217, -5029],
+    "V2": [-365, 1048, 2311, -4421, -5201, 13966]
+  },
+  "bezout_constants": [27, 176529],
+  "second_constant_factors": {"3": 1, "19": 2, "163": 1},
+  "general_source_prime_lower": 7,
+  "S_at_source_prime_lower": 117993,
+  "remaining_prime_cases": [
+    {
+      "B": 19,
+      "valuation_of_constant": 2,
+      "i_lower": 3,
+      "e_upper": 2,
+      "e_cases": [
+        {"e": 1, "discriminant": 225, "floor_sqrt": 15, "C": 7},
+        {"e": 2, "discriminant": 4329, "floor_sqrt": 65, "C": null}
+      ],
+      "C7_source_cases": [
+        {"j": 1, "R_value": 21, "discriminant": 81, "floor_sqrt": 9, "A": 4},
+        {"j": 2, "R_value": 147, "discriminant": 585, "floor_sqrt": 24, "A": null}
+      ]
+    },
+    {
+      "B": 163,
+      "valuation_of_constant": 1,
+      "i_lower": 2,
+      "e_upper": 1,
+      "e_cases": [
+        {"e": 1, "discriminant": 1953, "floor_sqrt": 44, "C": null}
+      ]
+    }
+  ],
+  "exceptional_source_A13": {
+    "R": 183,
+    "S": 4829007,
+    "target_primes": [61, 1609669],
+    "ordinary_target_cases": [
+      {"C": 61, "forced_new_prime": 97},
+      {"C": 1609669, "forced_new_prime": 31}
+    ]
+  },
+  "new_external_classification_used": false,
+  "entire_OPN_excluded": false
+}

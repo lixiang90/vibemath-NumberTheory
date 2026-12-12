@@ -1,0 +1,121 @@
+{
+  "verified": true,
+  "ordinary_start_rows": 763,
+  "complete_high_break_integers": 923,
+  "certified_receiver_pool_size": 937,
+  "unfactored_receiver_blocks": 0,
+  "role_cases_checked": 3284,
+  "middle_layer_no_1mod3_dependencies_reverified": [
+    5,
+    7,
+    11
+  ],
+  "rows": [
+    {
+      "ell": 5,
+      "n_A": 15,
+      "candidate_pairs_checked": 147,
+      "open_pairs": [
+        {
+          "A": 2677,
+          "B": 2389669,
+          "i": 1
+        },
+        {
+          "A": 5347,
+          "B": 9531919,
+          "i": 1
+        },
+        {
+          "A": 5839,
+          "B": 11366587,
+          "i": 1
+        },
+        {
+          "A": 16453,
+          "B": 90239221,
+          "i": 1
+        },
+        {
+          "A": 51787,
+          "B": 893981719,
+          "i": 1
+        },
+        {
+          "A": 1187383,
+          "B": 469959858691,
+          "i": 1
+        },
+        {
+          "A": 3785251,
+          "B": 4776042972751,
+          "i": 1
+        }
+      ],
+      "open_A": [
+        2677,
+        5347,
+        5839,
+        16453,
+        51787,
+        1187383,
+        3785251
+      ],
+      "entire_pure_low_layer_excluded": false,
+      "entire_short_class_excluded": false
+    },
+    {
+      "ell": 7,
+      "n_A": 21,
+      "candidate_pairs_checked": 147,
+      "open_pairs": [],
+      "open_A": [],
+      "entire_pure_low_layer_excluded": true,
+      "entire_short_class_excluded": false
+    },
+    {
+      "ell": 11,
+      "n_A": 33,
+      "candidate_pairs_checked": 147,
+      "open_pairs": [
+        {
+          "A": 13999,
+          "B": 65328667,
+          "i": 1
+        },
+        {
+          "A": 51787,
+          "B": 893981719,
+          "i": 1
+        },
+        {
+          "A": 68743,
+          "B": 1575222931,
+          "i": 1
+        },
+        {
+          "A": 698419,
+          "B": 162596599327,
+          "i": 1
+        },
+        {
+          "A": 2792809,
+          "B": 2599928301097,
+          "i": 1
+        }
+      ],
+      "open_A": [
+        13999,
+        51787,
+        68743,
+        698419,
+        2792809
+      ],
+      "entire_pure_low_layer_excluded": false,
+      "entire_short_class_excluded": false
+    }
+  ],
+  "entire_W1_excluded": false,
+  "unknown_exponent_ceiling": null,
+  "negative_checks_passed": 4
+}

@@ -1,0 +1,78 @@
+{
+  "model": "t=4,q^alpha=5,K=5,m=2,W=1,n_A=21",
+  "A_lower": 1000,
+  "split_types": [
+    "low_B_mixed",
+    "high_B_mixed"
+  ],
+  "split_low_constant": 342,
+  "split_high_Q_candidates": [
+    2437,
+    2731,
+    5419,
+    6930379
+  ],
+  "Q_forbidden_outputs": [
+    [
+      2731,
+      61
+    ],
+    [
+      5419,
+      31
+    ],
+    [
+      6930379,
+      61
+    ]
+  ],
+  "remaining_Q": 2437,
+  "remaining_Q_output": 1980469,
+  "D_as_A_order_power": 810,
+  "D_as_P_cases": [
+    {
+      "i": 1,
+      "D": 23765625,
+      "root": 4875,
+      "A": 2437,
+      "rule": "A_equals_Q"
+    },
+    {
+      "i": 2,
+      "D": 47067089519529,
+      "root": 6860545,
+      "rule": "A_discriminant_nonsquare"
+    }
+  ],
+  "D_as_B_gaps": [
+    {
+      "i": 1,
+      "e_multiplier": 3,
+      "K": 116896726827,
+      "lower": [
+        116779830100173000000000000000000000000000000000,
+        1012066220495792924792495220066012001
+      ],
+      "lower_B_power": 1,
+      "upper_B_power": 2
+    },
+    {
+      "i": 2,
+      "e_multiplier": 6,
+      "K": 45680694977181178664037,
+      "lower": [
+        45635014282203997485372963000000000000000000000000000000000,
+        1036599980288131331356029159360295441
+      ],
+      "lower_B_power": 3,
+      "upper_B_power": 4
+    }
+  ],
+  "B_is_entire_Phi3_over3_or_entire_Phi21": true,
+  "remaining_pure_B_layer_cases": [
+    "Phi3(A)=3*B^i",
+    "Phi21(A)=B^v"
+  ],
+  "entire_nA21_excluded": false,
+  "high_exponent_ceiling": null
+}

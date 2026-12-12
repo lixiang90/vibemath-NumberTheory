@@ -1,0 +1,103 @@
+{
+  "target_cases": [
+    {
+      "Phi3_A_target": "B",
+      "Phi3_B_target": "A",
+      "mixed_primitive_A": "C",
+      "mixed_primitive_B": "C",
+      "high_target_exponents": "arbitrary_positive_integers",
+      "closed_by": "cycle_ij_lt4"
+    },
+    {
+      "Phi3_A_target": "B",
+      "Phi3_B_target": "C",
+      "mixed_primitive_A": "C",
+      "mixed_primitive_B": "A",
+      "high_target_exponents": "arbitrary_positive_integers",
+      "closed_by": "single_C_capacity_then_size"
+    },
+    {
+      "Phi3_A_target": "C",
+      "Phi3_B_target": "A",
+      "mixed_primitive_A": "B",
+      "mixed_primitive_B": "C",
+      "high_target_exponents": "arbitrary_positive_integers",
+      "closed_by": "single_C_capacity_then_size"
+    },
+    {
+      "Phi3_A_target": "C",
+      "Phi3_B_target": "C",
+      "mixed_primitive_A": "B",
+      "mixed_primitive_B": "A",
+      "high_target_exponents": "arbitrary_positive_integers",
+      "closed_by": "both_C_capacity_then_monotonicity"
+    }
+  ],
+  "cycle_exponents": [
+    {
+      "i": 1,
+      "j": 1
+    },
+    {
+      "i": 1,
+      "j": 2
+    },
+    {
+      "i": 2,
+      "j": 1
+    },
+    {
+      "i": 1,
+      "j": 3
+    },
+    {
+      "i": 3,
+      "j": 1
+    }
+  ],
+  "small_cubic_cycle_checks": [
+    {
+      "B": 7,
+      "A": 19,
+      "Phi3_A": 381,
+      "3B_cubed": 1029
+    },
+    {
+      "B": 13,
+      "A": 61,
+      "Phi3_A": 3783,
+      "3B_cubed": 6591
+    },
+    {
+      "B": 19,
+      "A": 127,
+      "Phi3_A": 16257,
+      "3B_cubed": 20577
+    }
+  ],
+  "dependencies": [
+    "primitive cyclotomic divisor theorem"
+  ],
+  "no_Nagell_dependency": true,
+  "imposed_unknown_exponent_ceiling": null,
+  "high_target_exponents_restricted_to_1_or_2": false,
+  "entire_W11_case_excluded": true,
+  "entire_m2_excluded": false,
+  "negative_checks_passed": [
+    "missing_target_type",
+    "missing_cycle_type",
+    "missing_small_base",
+    "artificial_high_exponent_bound",
+    "fake_small_cycle"
+  ],
+  "verification": {
+    "verified": true,
+    "target_types": 4,
+    "cycle_exponent_types": 5,
+    "small_cubic_cycle_checks": 3,
+    "no_Nagell_dependency": true,
+    "high_target_exponents": "arbitrary_positive_integers",
+    "entire_W11_case_excluded": true,
+    "entire_m2_excluded": false
+  }
+}

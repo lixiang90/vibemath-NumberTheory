@@ -1,0 +1,6607 @@
+{
+  "scope": "R(A)=3P, R(P)=3B^e, Phi_(3ell)(A)=B^v, prime A,P,B",
+  "A_min": 73,
+  "ell_cases": [
+    5,
+    11
+  ],
+  "e_cases": [
+    1,
+    2
+  ],
+  "v_imposed_ceiling": null,
+  "new_power_classification_used": false,
+  "cases": [
+    {
+      "ell": 5,
+      "e": 1,
+      "fourth_power_bound": 19683,
+      "infinite_gap_from_A": 12,
+      "rows": []
+    },
+    {
+      "ell": 5,
+      "e": 2,
+      "fourth_power_bound": 14348907,
+      "infinite_gap_from_A": 62,
+      "rows": []
+    },
+    {
+      "ell": 11,
+      "e": 1,
+      "fourth_power_bound": 387420489,
+      "infinite_gap_from_A": 141,
+      "rows": [
+        {
+          "A": 73,
+          "P": 1801,
+          "M": 1081801,
+          "B": 1081801,
+          "rule": "B_composite"
+        },
+        {
+          "A": 79,
+          "P": 2107,
+          "rule": "P_composite"
+        },
+        {
+          "A": 85,
+          "rule": "A_composite"
+        },
+        {
+          "A": 91,
+          "rule": "A_composite"
+        },
+        {
+          "A": 97,
+          "P": 3169,
+          "M": 3348577,
+          "B": 3348577,
+          "rule": "H_not_B_power",
+          "H": 5381888053642331908433279016820868380609,
+          "B_valuation": 0,
+          "stripped_remainder": 5381888053642331908433279016820868380609
+        },
+        {
+          "A": 103,
+          "P": 3571,
+          "M": 4251871,
+          "B": 4251871,
+          "rule": "B_composite"
+        },
+        {
+          "A": 109,
+          "P": 3997,
+          "rule": "P_composite"
+        },
+        {
+          "A": 115,
+          "rule": "A_composite"
+        },
+        {
+          "A": 121,
+          "rule": "A_composite"
+        },
+        {
+          "A": 127,
+          "P": 5419,
+          "M": 9790327,
+          "B": 9790327,
+          "rule": "B_composite"
+        },
+        {
+          "A": 133,
+          "rule": "A_composite"
+        },
+        {
+          "A": 139,
+          "P": 6487,
+          "rule": "P_composite"
+        }
+      ]
+    },
+    {
+      "ell": 11,
+      "e": 2,
+      "fourth_power_bound": 5559060566555523,
+      "infinite_gap_from_A": 8635,
+      "rows": [
+        {
+          "A": 73,
+          "P": 1801,
+          "M": 1081801,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 1040
+        },
+        {
+          "A": 79,
+          "P": 2107,
+          "rule": "P_composite"
+        },
+        {
+          "A": 85,
+          "rule": "A_composite"
+        },
+        {
+          "A": 91,
+          "rule": "A_composite"
+        },
+        {
+          "A": 97,
+          "P": 3169,
+          "M": 3348577,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 1829
+        },
+        {
+          "A": 103,
+          "P": 3571,
+          "M": 4251871,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 2062
+        },
+        {
+          "A": 109,
+          "P": 3997,
+          "rule": "P_composite"
+        },
+        {
+          "A": 115,
+          "rule": "A_composite"
+        },
+        {
+          "A": 121,
+          "rule": "A_composite"
+        },
+        {
+          "A": 127,
+          "P": 5419,
+          "M": 9790327,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 3128
+        },
+        {
+          "A": 133,
+          "rule": "A_composite"
+        },
+        {
+          "A": 139,
+          "P": 6487,
+          "rule": "P_composite"
+        },
+        {
+          "A": 145,
+          "rule": "A_composite"
+        },
+        {
+          "A": 151,
+          "P": 7651,
+          "rule": "P_composite"
+        },
+        {
+          "A": 157,
+          "P": 8269,
+          "M": 22794877,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 4774
+        },
+        {
+          "A": 163,
+          "P": 8911,
+          "rule": "P_composite"
+        },
+        {
+          "A": 169,
+          "rule": "A_composite"
+        },
+        {
+          "A": 175,
+          "rule": "A_composite"
+        },
+        {
+          "A": 181,
+          "P": 10981,
+          "rule": "P_composite"
+        },
+        {
+          "A": 187,
+          "rule": "A_composite"
+        },
+        {
+          "A": 193,
+          "P": 12481,
+          "rule": "P_composite"
+        },
+        {
+          "A": 199,
+          "P": 13267,
+          "M": 58675519,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 7659
+        },
+        {
+          "A": 205,
+          "rule": "A_composite"
+        },
+        {
+          "A": 211,
+          "P": 14911,
+          "rule": "P_composite"
+        },
+        {
+          "A": 217,
+          "rule": "A_composite"
+        },
+        {
+          "A": 223,
+          "P": 16651,
+          "M": 92424151,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 9613
+        },
+        {
+          "A": 229,
+          "P": 17557,
+          "rule": "P_composite"
+        },
+        {
+          "A": 235,
+          "rule": "A_composite"
+        },
+        {
+          "A": 241,
+          "P": 19441,
+          "M": 125990641,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 11224
+        },
+        {
+          "A": 247,
+          "rule": "A_composite"
+        },
+        {
+          "A": 253,
+          "rule": "A_composite"
+        },
+        {
+          "A": 259,
+          "rule": "A_composite"
+        },
+        {
+          "A": 265,
+          "rule": "A_composite"
+        },
+        {
+          "A": 271,
+          "P": 24571,
+          "M": 201252871,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 14186
+        },
+        {
+          "A": 277,
+          "P": 25669,
+          "rule": "P_composite"
+        },
+        {
+          "A": 283,
+          "P": 26791,
+          "rule": "P_composite"
+        },
+        {
+          "A": 289,
+          "rule": "A_composite"
+        },
+        {
+          "A": 295,
+          "rule": "A_composite"
+        },
+        {
+          "A": 301,
+          "rule": "A_composite"
+        },
+        {
+          "A": 307,
+          "P": 31519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 313,
+          "P": 32761,
+          "rule": "P_composite"
+        },
+        {
+          "A": 319,
+          "rule": "A_composite"
+        },
+        {
+          "A": 325,
+          "rule": "A_composite"
+        },
+        {
+          "A": 331,
+          "P": 36631,
+          "rule": "P_composite"
+        },
+        {
+          "A": 337,
+          "P": 37969,
+          "rule": "P_composite"
+        },
+        {
+          "A": 343,
+          "rule": "A_composite"
+        },
+        {
+          "A": 349,
+          "P": 40717,
+          "rule": "P_composite"
+        },
+        {
+          "A": 355,
+          "rule": "A_composite"
+        },
+        {
+          "A": 361,
+          "rule": "A_composite"
+        },
+        {
+          "A": 367,
+          "P": 45019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 373,
+          "P": 46501,
+          "rule": "P_composite"
+        },
+        {
+          "A": 379,
+          "P": 48007,
+          "rule": "P_composite"
+        },
+        {
+          "A": 385,
+          "rule": "A_composite"
+        },
+        {
+          "A": 391,
+          "rule": "A_composite"
+        },
+        {
+          "A": 397,
+          "P": 52669,
+          "rule": "P_composite"
+        },
+        {
+          "A": 403,
+          "rule": "A_composite"
+        },
+        {
+          "A": 409,
+          "P": 55897,
+          "M": 1041510169,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 32272
+        },
+        {
+          "A": 415,
+          "rule": "A_composite"
+        },
+        {
+          "A": 421,
+          "P": 59221,
+          "M": 1169062021,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 34191
+        },
+        {
+          "A": 427,
+          "rule": "A_composite"
+        },
+        {
+          "A": 433,
+          "P": 62641,
+          "rule": "P_composite"
+        },
+        {
+          "A": 439,
+          "P": 64387,
+          "rule": "P_composite"
+        },
+        {
+          "A": 445,
+          "rule": "A_composite"
+        },
+        {
+          "A": 451,
+          "rule": "A_composite"
+        },
+        {
+          "A": 457,
+          "P": 69769,
+          "rule": "P_composite"
+        },
+        {
+          "A": 463,
+          "P": 71611,
+          "rule": "P_composite"
+        },
+        {
+          "A": 469,
+          "rule": "A_composite"
+        },
+        {
+          "A": 475,
+          "rule": "A_composite"
+        },
+        {
+          "A": 481,
+          "rule": "A_composite"
+        },
+        {
+          "A": 487,
+          "P": 79219,
+          "rule": "P_composite"
+        },
+        {
+          "A": 493,
+          "rule": "A_composite"
+        },
+        {
+          "A": 499,
+          "P": 83167,
+          "rule": "P_composite"
+        },
+        {
+          "A": 505,
+          "rule": "A_composite"
+        },
+        {
+          "A": 511,
+          "rule": "A_composite"
+        },
+        {
+          "A": 517,
+          "rule": "A_composite"
+        },
+        {
+          "A": 523,
+          "P": 91351,
+          "rule": "P_composite"
+        },
+        {
+          "A": 529,
+          "rule": "A_composite"
+        },
+        {
+          "A": 535,
+          "rule": "A_composite"
+        },
+        {
+          "A": 541,
+          "P": 97741,
+          "rule": "P_composite"
+        },
+        {
+          "A": 547,
+          "P": 99919,
+          "rule": "P_composite"
+        },
+        {
+          "A": 553,
+          "rule": "A_composite"
+        },
+        {
+          "A": 559,
+          "rule": "A_composite"
+        },
+        {
+          "A": 565,
+          "rule": "A_composite"
+        },
+        {
+          "A": 571,
+          "P": 108871,
+          "rule": "P_composite"
+        },
+        {
+          "A": 577,
+          "P": 111169,
+          "rule": "P_composite"
+        },
+        {
+          "A": 583,
+          "rule": "A_composite"
+        },
+        {
+          "A": 589,
+          "rule": "A_composite"
+        },
+        {
+          "A": 595,
+          "rule": "A_composite"
+        },
+        {
+          "A": 601,
+          "P": 120601,
+          "rule": "P_composite"
+        },
+        {
+          "A": 607,
+          "P": 123019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 613,
+          "P": 125461,
+          "rule": "P_composite"
+        },
+        {
+          "A": 619,
+          "P": 127927,
+          "rule": "P_composite"
+        },
+        {
+          "A": 625,
+          "rule": "A_composite"
+        },
+        {
+          "A": 631,
+          "P": 132931,
+          "rule": "P_composite"
+        },
+        {
+          "A": 637,
+          "rule": "A_composite"
+        },
+        {
+          "A": 643,
+          "P": 138031,
+          "rule": "P_composite"
+        },
+        {
+          "A": 649,
+          "rule": "A_composite"
+        },
+        {
+          "A": 655,
+          "rule": "A_composite"
+        },
+        {
+          "A": 661,
+          "P": 145861,
+          "M": 7091859061,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 84213
+        },
+        {
+          "A": 667,
+          "rule": "A_composite"
+        },
+        {
+          "A": 673,
+          "P": 151201,
+          "M": 7620631201,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 87296
+        },
+        {
+          "A": 679,
+          "rule": "A_composite"
+        },
+        {
+          "A": 685,
+          "rule": "A_composite"
+        },
+        {
+          "A": 691,
+          "P": 159391,
+          "rule": "P_composite"
+        },
+        {
+          "A": 697,
+          "rule": "A_composite"
+        },
+        {
+          "A": 703,
+          "rule": "A_composite"
+        },
+        {
+          "A": 709,
+          "P": 167797,
+          "rule": "P_composite"
+        },
+        {
+          "A": 715,
+          "rule": "A_composite"
+        },
+        {
+          "A": 721,
+          "rule": "A_composite"
+        },
+        {
+          "A": 727,
+          "P": 176419,
+          "M": 10374613327,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 101855
+        },
+        {
+          "A": 733,
+          "P": 179341,
+          "rule": "P_composite"
+        },
+        {
+          "A": 739,
+          "P": 182287,
+          "rule": "P_composite"
+        },
+        {
+          "A": 745,
+          "rule": "A_composite"
+        },
+        {
+          "A": 751,
+          "P": 188251,
+          "rule": "P_composite"
+        },
+        {
+          "A": 757,
+          "P": 191269,
+          "rule": "P_composite"
+        },
+        {
+          "A": 763,
+          "rule": "A_composite"
+        },
+        {
+          "A": 769,
+          "P": 197377,
+          "rule": "P_composite"
+        },
+        {
+          "A": 775,
+          "rule": "A_composite"
+        },
+        {
+          "A": 781,
+          "rule": "A_composite"
+        },
+        {
+          "A": 787,
+          "P": 206719,
+          "rule": "P_composite"
+        },
+        {
+          "A": 793,
+          "rule": "A_composite"
+        },
+        {
+          "A": 799,
+          "rule": "A_composite"
+        },
+        {
+          "A": 805,
+          "rule": "A_composite"
+        },
+        {
+          "A": 811,
+          "P": 219511,
+          "rule": "P_composite"
+        },
+        {
+          "A": 817,
+          "rule": "A_composite"
+        },
+        {
+          "A": 823,
+          "P": 226051,
+          "rule": "P_composite"
+        },
+        {
+          "A": 829,
+          "P": 229357,
+          "rule": "P_composite"
+        },
+        {
+          "A": 835,
+          "rule": "A_composite"
+        },
+        {
+          "A": 841,
+          "rule": "A_composite"
+        },
+        {
+          "A": 847,
+          "rule": "A_composite"
+        },
+        {
+          "A": 853,
+          "P": 242821,
+          "rule": "P_composite"
+        },
+        {
+          "A": 859,
+          "P": 246247,
+          "M": 20212610419,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 142171
+        },
+        {
+          "A": 865,
+          "rule": "A_composite"
+        },
+        {
+          "A": 871,
+          "rule": "A_composite"
+        },
+        {
+          "A": 877,
+          "P": 256669,
+          "rule": "P_composite"
+        },
+        {
+          "A": 883,
+          "P": 260191,
+          "M": 22566538891,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 150221
+        },
+        {
+          "A": 889,
+          "rule": "A_composite"
+        },
+        {
+          "A": 895,
+          "rule": "A_composite"
+        },
+        {
+          "A": 901,
+          "rule": "A_composite"
+        },
+        {
+          "A": 907,
+          "P": 274519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 913,
+          "rule": "A_composite"
+        },
+        {
+          "A": 919,
+          "P": 281827,
+          "rule": "P_composite"
+        },
+        {
+          "A": 925,
+          "rule": "A_composite"
+        },
+        {
+          "A": 931,
+          "rule": "A_composite"
+        },
+        {
+          "A": 937,
+          "P": 292969,
+          "M": 28610375977,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 169146
+        },
+        {
+          "A": 943,
+          "rule": "A_composite"
+        },
+        {
+          "A": 949,
+          "rule": "A_composite"
+        },
+        {
+          "A": 955,
+          "rule": "A_composite"
+        },
+        {
+          "A": 961,
+          "rule": "A_composite"
+        },
+        {
+          "A": 967,
+          "P": 312019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 973,
+          "rule": "A_composite"
+        },
+        {
+          "A": 979,
+          "rule": "A_composite"
+        },
+        {
+          "A": 985,
+          "rule": "A_composite"
+        },
+        {
+          "A": 991,
+          "P": 327691,
+          "rule": "P_composite"
+        },
+        {
+          "A": 997,
+          "P": 331669,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1003,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1009,
+          "P": 339697,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1015,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1021,
+          "P": 347821,
+          "M": 40326598621,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 200814
+        },
+        {
+          "A": 1027,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1033,
+          "P": 356041,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1039,
+          "P": 360187,
+          "M": 43245011719,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 207954
+        },
+        {
+          "A": 1045,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1051,
+          "P": 368551,
+          "M": 45276736051,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 212783
+        },
+        {
+          "A": 1057,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1063,
+          "P": 377011,
+          "M": 47379223711,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 217667
+        },
+        {
+          "A": 1069,
+          "P": 381277,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1075,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1081,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1087,
+          "P": 394219,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1093,
+          "P": 398581,
+          "M": 52955737381,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 230121
+        },
+        {
+          "A": 1099,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1105,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1111,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1117,
+          "P": 416269,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1123,
+          "P": 420751,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1129,
+          "P": 425257,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1135,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1141,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1147,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1153,
+          "P": 443521,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1159,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1165,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1171,
+          "P": 457471,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1177,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1183,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1189,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1195,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1201,
+          "P": 481201,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1207,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1213,
+          "P": 490861,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1219,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1225,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1231,
+          "P": 505531,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1237,
+          "P": 510469,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1243,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1249,
+          "P": 520417,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1255,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1261,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1267,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1273,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1279,
+          "P": 545707,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1285,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1291,
+          "P": 555991,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1297,
+          "P": 561169,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1303,
+          "P": 566371,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1309,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1315,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1321,
+          "P": 582121,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1327,
+          "P": 587419,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1333,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1339,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1345,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1351,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1357,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1363,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1369,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1375,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1381,
+          "P": 636181,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1387,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1393,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1399,
+          "P": 652867,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1405,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1411,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1417,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1423,
+          "P": 675451,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1429,
+          "P": 681157,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1435,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1441,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1447,
+          "P": 698419,
+          "M": 162596599327,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 403232
+        },
+        {
+          "A": 1453,
+          "P": 704221,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1459,
+          "P": 710047,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1465,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1471,
+          "P": 721771,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1477,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1483,
+          "P": 733591,
+          "M": 179385496291,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 423539
+        },
+        {
+          "A": 1489,
+          "P": 739537,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1495,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1501,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1507,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1513,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1519,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1525,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1531,
+          "P": 781831,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1537,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1543,
+          "P": 794131,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1549,
+          "P": 800317,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1555,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1561,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1567,
+          "P": 819019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1573,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1579,
+          "P": 831607,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1585,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1591,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1597,
+          "P": 850669,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1603,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1609,
+          "P": 863497,
+          "M": 248542644169,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 498540
+        },
+        {
+          "A": 1615,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1621,
+          "P": 876421,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1627,
+          "P": 882919,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1633,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1639,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1645,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1651,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1657,
+          "P": 915769,
+          "M": 279544592377,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 528719
+        },
+        {
+          "A": 1663,
+          "P": 922411,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1669,
+          "P": 929077,
+          "M": 287728333669,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 536403
+        },
+        {
+          "A": 1675,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1681,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1687,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1693,
+          "P": 955981,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1699,
+          "P": 962767,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1705,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1711,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1717,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1723,
+          "P": 990151,
+          "M": 326799997651,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 571664
+        },
+        {
+          "A": 1729,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1735,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1741,
+          "P": 1010941,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1747,
+          "P": 1017919,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1753,
+          "P": 1024921,
+          "M": 350154693721,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 591738
+        },
+        {
+          "A": 1759,
+          "P": 1031947,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1765,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1771,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1777,
+          "P": 1053169,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1783,
+          "P": 1060291,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1789,
+          "P": 1067437,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1795,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1801,
+          "P": 1081801,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1807,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1813,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1819,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1825,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1831,
+          "P": 1118131,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1837,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1843,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1849,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1855,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1861,
+          "P": 1155061,
+          "M": 444722356261,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 666875
+        },
+        {
+          "A": 1867,
+          "P": 1162519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1873,
+          "P": 1170001,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1879,
+          "P": 1177507,
+          "M": 462174637519,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 679834
+        },
+        {
+          "A": 1885,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1891,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1897,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1903,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1909,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1915,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1921,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1927,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1933,
+          "P": 1246141,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1939,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1945,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1951,
+          "P": 1269451,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1957,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1963,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1969,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1975,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1981,
+          "rule": "A_composite"
+        },
+        {
+          "A": 1987,
+          "P": 1316719,
+          "rule": "P_composite"
+        },
+        {
+          "A": 1993,
+          "P": 1324681,
+          "M": 584927025481,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 764805
+        },
+        {
+          "A": 1999,
+          "P": 1332667,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2005,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2011,
+          "P": 1348711,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2017,
+          "P": 1356769,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2023,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2029,
+          "P": 1372957,
+          "M": 628337432269,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 792677
+        },
+        {
+          "A": 2035,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2041,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2047,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2053,
+          "P": 1405621,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2059,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2065,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2071,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2077,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2083,
+          "P": 1446991,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2089,
+          "P": 1455337,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2095,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2101,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2107,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2113,
+          "P": 1488961,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2119,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2125,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2131,
+          "P": 1514431,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2137,
+          "P": 1522969,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2143,
+          "P": 1531531,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2149,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2155,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2161,
+          "P": 1557361,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2167,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2173,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2179,
+          "P": 1583407,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2185,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2191,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2197,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2203,
+          "P": 1618471,
+          "M": 873149998771,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 934424
+        },
+        {
+          "A": 2209,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2215,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2221,
+          "P": 1645021,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2227,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2233,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2239,
+          "P": 1671787,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2245,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2251,
+          "P": 1689751,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2257,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2263,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2269,
+          "P": 1716877,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2275,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2281,
+          "P": 1735081,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2287,
+          "P": 1744219,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2293,
+          "P": 1753381,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2299,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2305,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2311,
+          "P": 1781011,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2317,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2323,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2329,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2335,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2341,
+          "P": 1827541,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2347,
+          "P": 1836919,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2353,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2359,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2365,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2371,
+          "P": 1874671,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2377,
+          "P": 1884169,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2383,
+          "P": 1893691,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2389,
+          "P": 1903237,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2395,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2401,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2407,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2413,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2419,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2425,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2431,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2437,
+          "P": 1980469,
+          "M": 1307419813477,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 1143424
+        },
+        {
+          "A": 2443,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2449,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2455,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2461,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2467,
+          "P": 2029519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2473,
+          "P": 2039401,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2479,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2485,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2491,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2497,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2503,
+          "P": 2089171,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2509,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2515,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2521,
+          "P": 2119321,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2527,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2533,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2539,
+          "P": 2149687,
+          "M": 1540385449219,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 1241122
+        },
+        {
+          "A": 2545,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2551,
+          "P": 2170051,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2557,
+          "P": 2180269,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2563,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2569,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2575,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2581,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2587,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2593,
+          "P": 2242081,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2599,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2605,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2611,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2617,
+          "P": 2283769,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2623,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2629,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2635,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2641,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2647,
+          "P": 2336419,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2653,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2659,
+          "P": 2357647,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2665,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2671,
+          "P": 2378971,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2677,
+          "P": 2389669,
+          "M": 1903506773077,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 1379676
+        },
+        {
+          "A": 2683,
+          "P": 2400391,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2689,
+          "P": 2411137,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2695,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2701,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2707,
+          "P": 2443519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2713,
+          "P": 2454361,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2719,
+          "P": 2465227,
+          "M": 2025782208919,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 1423299
+        },
+        {
+          "A": 2725,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2731,
+          "P": 2487031,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2737,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2743,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2749,
+          "P": 2519917,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2755,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2761,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2767,
+          "P": 2553019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2773,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2779,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2785,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2791,
+          "P": 2597491,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2797,
+          "P": 2608669,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2803,
+          "P": 2619871,
+          "M": 2287908892171,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 1512583
+        },
+        {
+          "A": 2809,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2815,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2821,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2827,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2833,
+          "P": 2676241,
+          "M": 2387422855441,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 1545128
+        },
+        {
+          "A": 2839,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2845,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2851,
+          "P": 2710351,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2857,
+          "P": 2721769,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2863,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2869,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2875,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2881,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2887,
+          "P": 2779219,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2893,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2899,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2905,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2911,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2917,
+          "P": 2837269,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2923,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2929,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2935,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2941,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2947,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2953,
+          "P": 2907721,
+          "M": 2818281440521,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 1678773
+        },
+        {
+          "A": 2959,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2965,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2971,
+          "P": 2943271,
+          "rule": "P_composite"
+        },
+        {
+          "A": 2977,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2983,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2989,
+          "rule": "A_composite"
+        },
+        {
+          "A": 2995,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3001,
+          "P": 3003001,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3007,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3013,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3019,
+          "P": 3039127,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3025,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3031,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3037,
+          "P": 3075469,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3043,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3049,
+          "P": 3099817,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3055,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3061,
+          "P": 3124261,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3067,
+          "P": 3136519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3073,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3079,
+          "P": 3161107,
+          "M": 3330866875519,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 1825066
+        },
+        {
+          "A": 3085,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3091,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3097,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3103,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3109,
+          "P": 3222997,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3115,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3121,
+          "P": 3247921,
+          "M": 3516331356721,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 1875188
+        },
+        {
+          "A": 3127,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3133,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3139,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3145,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3151,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3157,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3163,
+          "P": 3335911,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3169,
+          "P": 3348577,
+          "M": 3737657091169,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 1933302
+        },
+        {
+          "A": 3175,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3181,
+          "P": 3373981,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3187,
+          "P": 3386719,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3193,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3199,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3205,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3211,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3217,
+          "P": 3450769,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3223,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3229,
+          "P": 3476557,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3235,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3241,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3247,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3253,
+          "P": 3528421,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3259,
+          "P": 3541447,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3265,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3271,
+          "P": 3567571,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3277,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3283,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3289,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3295,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3301,
+          "P": 3633301,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3307,
+          "P": 3646519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3313,
+          "P": 3659761,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3319,
+          "P": 3673027,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3325,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3331,
+          "P": 3699631,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3337,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3343,
+          "P": 3726331,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3349,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3355,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3361,
+          "P": 3766561,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3367,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3373,
+          "P": 3793501,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3379,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3385,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3391,
+          "P": 3834091,
+          "M": 4900085876791,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 2213613
+        },
+        {
+          "A": 3397,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3403,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3409,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3415,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3421,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3427,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3433,
+          "P": 3929641,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3439,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3445,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3451,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3457,
+          "P": 3984769,
+          "M": 5292795989377,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 2300607
+        },
+        {
+          "A": 3463,
+          "P": 3998611,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3469,
+          "P": 4012477,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3475,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3481,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3487,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3493,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3499,
+          "P": 4082167,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3505,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3511,
+          "P": 4110211,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3517,
+          "P": 4124269,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3523,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3529,
+          "P": 4152457,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3535,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3541,
+          "P": 4180741,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3547,
+          "P": 4194919,
+          "M": 5865783203827,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 2421937
+        },
+        {
+          "A": 3553,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3559,
+          "P": 4223347,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3565,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3571,
+          "P": 4251871,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3577,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3583,
+          "P": 4280491,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3589,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3595,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3601,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3607,
+          "P": 4338019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3613,
+          "P": 4352461,
+          "M": 6314640369661,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 2512894
+        },
+        {
+          "A": 3619,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3625,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3631,
+          "P": 4395931,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3637,
+          "P": 4410469,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3643,
+          "P": 4425031,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3649,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3655,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3661,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3667,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3673,
+          "P": 4498201,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3679,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3685,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3691,
+          "P": 4542391,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3697,
+          "P": 4557169,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3703,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3709,
+          "P": 4586797,
+          "M": 7012903768669,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 2648188
+        },
+        {
+          "A": 3715,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3721,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3727,
+          "P": 4631419,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3733,
+          "P": 4646341,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3739,
+          "P": 4661287,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3745,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3751,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3757,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3763,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3769,
+          "P": 4736377,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3775,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3781,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3787,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3793,
+          "P": 4796881,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3799,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3805,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3811,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3817,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3823,
+          "P": 4873051,
+          "M": 7915543640551,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 2813457
+        },
+        {
+          "A": 3829,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3835,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3841,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3847,
+          "P": 4934419,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3853,
+          "P": 4949821,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3859,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3865,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3871,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3877,
+          "P": 5011669,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3883,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3889,
+          "P": 5042737,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3895,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3901,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3907,
+          "P": 5089519,
+          "M": 8634402913627,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 2938435
+        },
+        {
+          "A": 3913,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3919,
+          "P": 5120827,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3925,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3931,
+          "P": 5152231,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3937,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3943,
+          "P": 5183731,
+          "rule": "P_composite"
+        },
+        {
+          "A": 3949,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3955,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3961,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3967,
+          "P": 5247019,
+          "M": 9177071211127,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 3029368
+        },
+        {
+          "A": 3973,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3979,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3985,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3991,
+          "rule": "A_composite"
+        },
+        {
+          "A": 3997,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4003,
+          "P": 5342671,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4009,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4015,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4021,
+          "P": 5390821,
+          "M": 9686985481621,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 3112392
+        },
+        {
+          "A": 4027,
+          "P": 5406919,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4033,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4039,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4045,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4051,
+          "P": 5471551,
+          "M": 9979291939051,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 3159001
+        },
+        {
+          "A": 4057,
+          "P": 5487769,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4063,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4069,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4075,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4081,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4087,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4093,
+          "P": 5585581,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4099,
+          "P": 5601967,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4105,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4111,
+          "P": 5634811,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4117,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4123,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4129,
+          "P": 5684257,
+          "M": 10770261108769,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 3281807
+        },
+        {
+          "A": 4135,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4141,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4147,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4153,
+          "P": 5750521,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4159,
+          "P": 5767147,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4165,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4171,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4177,
+          "P": 5817169,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4183,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4189,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4195,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4201,
+          "P": 5884201,
+          "M": 11541275764201,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 3397245
+        },
+        {
+          "A": 4207,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4213,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4219,
+          "P": 5934727,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4225,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4231,
+          "P": 5968531,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4237,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4243,
+          "P": 6002431,
+          "M": 12009727970731,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 3465505
+        },
+        {
+          "A": 4249,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4255,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4261,
+          "P": 6053461,
+          "M": 12214798710661,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 3494967
+        },
+        {
+          "A": 4267,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4273,
+          "P": 6087601,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4279,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4285,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4291,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4297,
+          "P": 6156169,
+          "M": 12632807637577,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 3554266
+        },
+        {
+          "A": 4303,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4309,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4315,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4321,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4327,
+          "P": 6242419,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4333,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4339,
+          "P": 6277087,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4345,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4351,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4357,
+          "P": 6329269,
+          "M": 13353217467877,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 3654205
+        },
+        {
+          "A": 4363,
+          "P": 6346711,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4369,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4375,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4381,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4387,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4393,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4399,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4405,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4411,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4417,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4423,
+          "P": 6522451,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4429,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4435,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4441,
+          "P": 6575641,
+          "M": 14413020378841,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 3796448
+        },
+        {
+          "A": 4447,
+          "P": 6593419,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4453,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4459,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4465,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4471,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4477,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4483,
+          "P": 6700591,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4489,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4495,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4501,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4507,
+          "P": 6772519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4513,
+          "P": 6790561,
+          "M": 15370575161761,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 3920532
+        },
+        {
+          "A": 4519,
+          "P": 6808627,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4525,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4531,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4537,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4543,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4549,
+          "P": 6899317,
+          "M": 15866860655269,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 3983322
+        },
+        {
+          "A": 4555,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4561,
+          "P": 6935761,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4567,
+          "P": 6954019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4573,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4579,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4585,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4591,
+          "P": 7027291,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4597,
+          "P": 7045669,
+          "M": 16547152901077,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 4067819
+        },
+        {
+          "A": 4603,
+          "P": 7064071,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4609,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4615,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4621,
+          "P": 7119421,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4627,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4633,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4639,
+          "P": 7174987,
+          "M": 17160148541719,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 4142480
+        },
+        {
+          "A": 4645,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4651,
+          "P": 7212151,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4657,
+          "P": 7230769,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4663,
+          "P": 7249411,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4669,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4675,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4681,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4687,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4693,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4699,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4705,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4711,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4717,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4723,
+          "P": 7437151,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4729,
+          "P": 7456057,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4735,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4741,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4747,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4753,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4759,
+          "P": 7550947,
+          "M": 19005602715919,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 4359541
+        },
+        {
+          "A": 4765,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4771,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4777,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4783,
+          "P": 7627291,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4789,
+          "P": 7646437,
+          "M": 19489335480469,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 4414672
+        },
+        {
+          "A": 4795,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4801,
+          "P": 7684801,
+          "M": 19685391364801,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 4436822
+        },
+        {
+          "A": 4807,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4813,
+          "P": 7723261,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4819,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4825,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4831,
+          "P": 7781131,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4837,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4843,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4849,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4855,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4861,
+          "P": 7878061,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4867,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4873,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4879,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4885,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4891,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4897,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4903,
+          "P": 8014771,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4909,
+          "P": 8034397,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4915,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4921,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4927,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4933,
+          "P": 8113141,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4939,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4945,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4951,
+          "P": 8172451,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4957,
+          "P": 8192269,
+          "M": 22371093186877,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 4729809
+        },
+        {
+          "A": 4963,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4969,
+          "P": 8231977,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4975,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4981,
+          "rule": "A_composite"
+        },
+        {
+          "A": 4987,
+          "P": 8291719,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4993,
+          "P": 8311681,
+          "rule": "P_composite"
+        },
+        {
+          "A": 4999,
+          "P": 8331667,
+          "M": 23138894443519,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 4810290
+        },
+        {
+          "A": 5005,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5011,
+          "P": 8371711,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5017,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5023,
+          "P": 8411851,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5029,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5035,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5041,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5047,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5053,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5059,
+          "P": 8532847,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5065,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5071,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5077,
+          "P": 8593669,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5083,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5089,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5095,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5101,
+          "P": 8675101,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5107,
+          "P": 8695519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5113,
+          "P": 8715961,
+          "M": 25322661623161,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 5032162
+        },
+        {
+          "A": 5119,
+          "P": 8736427,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5125,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5131,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5137,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5143,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5149,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5155,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5161,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5167,
+          "P": 8901019,
+          "M": 26409382713127,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 5139006
+        },
+        {
+          "A": 5173,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5179,
+          "P": 8942407,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5185,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5191,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5197,
+          "P": 9004669,
+          "M": 27028024268077,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 5198848
+        },
+        {
+          "A": 5203,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5209,
+          "P": 9046297,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5215,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5221,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5227,
+          "P": 9108919,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5233,
+          "P": 9129841,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5239,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5245,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5251,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5257,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5263,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5269,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5275,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5281,
+          "P": 9298081,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5287,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5293,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5299,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5305,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5311,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5317,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5323,
+          "P": 9446551,
+          "M": 29745778414051,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 5453969
+        },
+        {
+          "A": 5329,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5335,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5341,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5347,
+          "P": 9531919,
+          "M": 30285829784827,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 5503256
+        },
+        {
+          "A": 5353,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5359,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5365,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5371,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5377,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5383,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5389,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5395,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5401,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5407,
+          "P": 9747019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5413,
+          "P": 9768661,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5419,
+          "P": 9790327,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5425,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5431,
+          "P": 9833731,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5437,
+          "P": 9855469,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5443,
+          "P": 9877231,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5449,
+          "P": 9899017,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5455,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5461,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5467,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5473,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5479,
+          "P": 10008307,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5485,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5491,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5497,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5503,
+          "P": 10096171,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5509,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5515,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5521,
+          "P": 10162321,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5527,
+          "P": 10184419,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5533,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5539,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5545,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5551,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5557,
+          "P": 10295269,
+          "M": 35330858025877,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 5943976
+        },
+        {
+          "A": 5563,
+          "P": 10317511,
+          "M": 35483681184211,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 5956818
+        },
+        {
+          "A": 5569,
+          "P": 10339777,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5575,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5581,
+          "P": 10384381,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5587,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5593,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5599,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5605,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5611,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5617,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5623,
+          "P": 10541251,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5629,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5635,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5641,
+          "P": 10608841,
+          "M": 37515839324041,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 6125017
+        },
+        {
+          "A": 5647,
+          "P": 10631419,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5653,
+          "P": 10654021,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5659,
+          "P": 10676647,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5665,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5671,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5677,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5683,
+          "P": 10767391,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5689,
+          "P": 10790137,
+          "M": 38809022422969,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 6229688
+        },
+        {
+          "A": 5695,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5701,
+          "P": 10835701,
+          "M": 39137475665701,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 6255995
+        },
+        {
+          "A": 5707,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5713,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5719,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5725,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5731,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5737,
+          "P": 10972969,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5743,
+          "P": 10995931,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5749,
+          "P": 11018917,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5755,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5761,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5767,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5773,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5779,
+          "P": 11134207,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5785,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5791,
+          "P": 11180491,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5797,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5803,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5809,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5815,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5821,
+          "P": 11296621,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5827,
+          "P": 11319919,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5833,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5839,
+          "P": 11366587,
+          "M": 43066437131719,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 6562502
+        },
+        {
+          "A": 5845,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5851,
+          "P": 11413351,
+          "M": 43421530820851,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 6589501
+        },
+        {
+          "A": 5857,
+          "P": 11436769,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5863,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5869,
+          "P": 11483677,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5875,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5881,
+          "P": 11530681,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5887,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5893,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5899,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5905,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5911,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5917,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5923,
+          "P": 11695951,
+          "M": 45598427163451,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 6752660
+        },
+        {
+          "A": 5929,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5935,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5941,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5947,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5953,
+          "P": 11814721,
+          "rule": "P_composite"
+        },
+        {
+          "A": 5959,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5965,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5971,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5977,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5983,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5989,
+          "rule": "A_composite"
+        },
+        {
+          "A": 5995,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6001,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6007,
+          "P": 12030019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6013,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6019,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6025,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6031,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6037,
+          "P": 12150469,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6043,
+          "P": 12174631,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6049,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6055,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6061,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6067,
+          "P": 12271519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6073,
+          "P": 12295801,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6079,
+          "P": 12320107,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6085,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6091,
+          "P": 12368791,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6097,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6103,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6109,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6115,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6121,
+          "P": 12490921,
+          "M": 52007706639721,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 7211636
+        },
+        {
+          "A": 6127,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6133,
+          "P": 12539941,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6139,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6145,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6151,
+          "P": 12613651,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6157,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6163,
+          "P": 12662911,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6169,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6175,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6181,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6187,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6193,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6199,
+          "P": 12811267,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6205,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6211,
+          "P": 12860911,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6217,
+          "P": 12885769,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6223,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6229,
+          "P": 12935557,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6235,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6241,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6247,
+          "P": 13010419,
+          "M": 56423671855327,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 7511569
+        },
+        {
+          "A": 6253,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6259,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6265,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6271,
+          "P": 13110571,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6277,
+          "P": 13135669,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6283,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6289,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6295,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6301,
+          "P": 13236301,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6307,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6313,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6319,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6325,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6331,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6337,
+          "P": 13387969,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6343,
+          "P": 13413331,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6349,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6355,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6361,
+          "P": 13489561,
+          "M": 60656089820761,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 7788201
+        },
+        {
+          "A": 6367,
+          "P": 13515019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6373,
+          "P": 13540501,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6379,
+          "P": 13566007,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6385,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6391,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6397,
+          "P": 13642669,
+          "M": 62040810362077,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 7876598
+        },
+        {
+          "A": 6403,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6409,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6415,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6421,
+          "P": 13745221,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6427,
+          "P": 13770919,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6433,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6439,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6445,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6451,
+          "P": 13873951,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6457,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6463,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6469,
+          "P": 13951477,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6475,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6481,
+          "P": 14003281,
+          "M": 65363964256081,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 8084798
+        },
+        {
+          "A": 6487,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6493,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6499,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6505,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6511,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6517,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6523,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6529,
+          "P": 14211457,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6535,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6541,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6547,
+          "P": 14289919,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6553,
+          "P": 14316121,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6559,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6565,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6571,
+          "P": 14394871,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6577,
+          "P": 14421169,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6583,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6589,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6595,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6601,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6607,
+          "P": 14553019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6613,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6619,
+          "P": 14605927,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6625,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6631,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6637,
+          "P": 14685469,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6643,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6649,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6655,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6661,
+          "P": 14791861,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6667,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6673,
+          "P": 14845201,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6679,
+          "P": 14871907,
+          "M": 73724544229519,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 8586299
+        },
+        {
+          "A": 6685,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6691,
+          "P": 14925391,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6697,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6703,
+          "P": 14978971,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6709,
+          "P": 15005797,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6715,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6721,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6727,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6733,
+          "P": 15113341,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6739,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6745,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6751,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6757,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6763,
+          "P": 15248311,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6769,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6775,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6781,
+          "P": 15329581,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6787,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6793,
+          "P": 15383881,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6799,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6805,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6811,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6817,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6823,
+          "P": 15520051,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6829,
+          "P": 15547357,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6835,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6841,
+          "P": 15602041,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6847,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6853,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6859,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6865,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6871,
+          "P": 15739171,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6877,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6883,
+          "P": 15794191,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6889,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6895,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6901,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6907,
+          "P": 15904519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6913,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6919,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6925,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6931,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6937,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6943,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6949,
+          "P": 16098517,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6955,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6961,
+          "P": 16154161,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6967,
+          "P": 16182019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 6973,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6979,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6985,
+          "rule": "A_composite"
+        },
+        {
+          "A": 6991,
+          "P": 16293691,
+          "M": 88494794232391,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 9407167
+        },
+        {
+          "A": 6997,
+          "P": 16321669,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7003,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7009,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7015,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7021,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7027,
+          "P": 16461919,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7033,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7039,
+          "P": 16518187,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7045,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7051,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7057,
+          "P": 16602769,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7063,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7069,
+          "P": 16659277,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7075,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7081,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7087,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7093,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7099,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7105,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7111,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7117,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7123,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7129,
+          "P": 16943257,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7135,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7141,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7147,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7153,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7159,
+          "P": 17086147,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7165,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7171,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7177,
+          "P": 17172169,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7183,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7189,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7195,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7201,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7207,
+          "P": 17316019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7213,
+          "P": 17344861,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7219,
+          "P": 17373727,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7225,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7231,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7237,
+          "P": 17460469,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7243,
+          "P": 17489431,
+          "M": 101960071397731,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 10097527
+        },
+        {
+          "A": 7249,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7255,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7261,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7267,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7273,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7279,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7285,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7291,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7297,
+          "P": 17751169,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7303,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7309,
+          "P": 17809597,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7315,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7321,
+          "P": 17868121,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7327,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7333,
+          "P": 17926741,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7339,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7345,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7351,
+          "P": 18014851,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7357,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7363,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7369,
+          "P": 18103177,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7375,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7381,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7387,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7393,
+          "P": 18221281,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7399,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7405,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7411,
+          "P": 18310111,
+          "M": 111753394380811,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 10571347
+        },
+        {
+          "A": 7417,
+          "P": 18339769,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7423,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7429,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7435,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7441,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7447,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7453,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7459,
+          "P": 18548047,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7465,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7471,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7477,
+          "P": 18637669,
+          "M": 115787574797077,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 10760463
+        },
+        {
+          "A": 7483,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7489,
+          "P": 18697537,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7495,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7501,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7507,
+          "P": 18787519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7513,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7519,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7525,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7531,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7537,
+          "P": 18937969,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7543,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7549,
+          "P": 18998317,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7555,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7561,
+          "P": 19058761,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7567,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7573,
+          "P": 19119301,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7579,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7585,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7591,
+          "P": 19210291,
+          "M": 123011766504991,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 11091066
+        },
+        {
+          "A": 7597,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7603,
+          "P": 19271071,
+          "M": 123791398919371,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 11126158
+        },
+        {
+          "A": 7609,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7615,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7621,
+          "P": 19362421,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7627,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7633,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7639,
+          "P": 19453987,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7645,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7651,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7657,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7663,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7669,
+          "P": 19607077,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7675,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7681,
+          "P": 19668481,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7687,
+          "P": 19699219,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7693,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7699,
+          "P": 19760767,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7705,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7711,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7717,
+          "P": 19853269,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7723,
+          "P": 19884151,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7729,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7735,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7741,
+          "P": 19976941,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7747,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7753,
+          "P": 20038921,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7759,
+          "P": 20069947,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7765,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7771,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7777,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7783,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7789,
+          "P": 20225437,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7795,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7801,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7807,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7813,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7819,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7825,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7831,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7837,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7843,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7849,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7855,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7861,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7867,
+          "P": 20632519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7873,
+          "P": 20664001,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7879,
+          "P": 20695507,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7885,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7891,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7897,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7903,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7909,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7915,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7921,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7927,
+          "P": 20948419,
+          "M": 146278759849327,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 12094575
+        },
+        {
+          "A": 7933,
+          "P": 20980141,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7939,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7945,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7951,
+          "P": 21075451,
+          "M": 148058218642951,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 12167917
+        },
+        {
+          "A": 7957,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7963,
+          "P": 21139111,
+          "rule": "P_composite"
+        },
+        {
+          "A": 7969,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7975,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7981,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7987,
+          "rule": "A_composite"
+        },
+        {
+          "A": 7993,
+          "P": 21298681,
+          "M": 151211277879481,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 12296799
+        },
+        {
+          "A": 7999,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8005,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8011,
+          "P": 21394711,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8017,
+          "P": 21426769,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8023,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8029,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8035,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8041,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8047,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8053,
+          "P": 21619621,
+          "M": 155802677934421,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 12482094
+        },
+        {
+          "A": 8059,
+          "P": 21651847,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8065,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8071,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8077,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8083,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8089,
+          "P": 21813337,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8095,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8101,
+          "P": 21878101,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8107,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8113,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8119,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8125,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8131,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8137,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8143,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8149,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8155,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8161,
+          "P": 22203361,
+          "M": 164329753966561,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 12819116
+        },
+        {
+          "A": 8167,
+          "P": 22236019,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8173,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8179,
+          "P": 22301407,
+          "M": 165784258827019,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 12875723
+        },
+        {
+          "A": 8185,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8191,
+          "P": 22366891,
+          "M": 166759278457591,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 12913530
+        },
+        {
+          "A": 8197,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8203,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8209,
+          "P": 22465297,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8215,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8221,
+          "P": 22531021,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8227,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8233,
+          "P": 22596841,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8239,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8245,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8251,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8257,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8263,
+          "P": 22761811,
+          "M": 172700020920511,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 13141537
+        },
+        {
+          "A": 8269,
+          "P": 22794877,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8275,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8281,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8287,
+          "P": 22894219,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8293,
+          "P": 22927381,
+          "M": 175221607482181,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 13237129
+        },
+        {
+          "A": 8299,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8305,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8311,
+          "P": 23027011,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8317,
+          "P": 23060269,
+          "M": 177258676470877,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 13313852
+        },
+        {
+          "A": 8323,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8329,
+          "P": 23126857,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8335,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8341,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8347,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8353,
+          "P": 23260321,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8359,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8365,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8371,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8377,
+          "P": 23394169,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8383,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8389,
+          "P": 23461237,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8395,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8401,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8407,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8413,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8419,
+          "P": 23629327,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8425,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8431,
+          "P": 23696731,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8437,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8443,
+          "P": 23764231,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8449,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8455,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8461,
+          "P": 23865661,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8467,
+          "P": 23899519,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8473,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8479,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8485,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8491,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8497,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8503,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8509,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8515,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8521,
+          "P": 24205321,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8527,
+          "P": 24239419,
+          "M": 195849819232327,
+          "rule": "M_not_square",
+          "floor_sqrt_M": 13994635
+        },
+        {
+          "A": 8533,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8539,
+          "P": 24307687,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8545,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8551,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8557,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8563,
+          "P": 24444511,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8569,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8575,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8581,
+          "P": 24547381,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8587,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8593,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8599,
+          "P": 24650467,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8605,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8611,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8617,
+          "rule": "A_composite"
+        },
+        {
+          "A": 8623,
+          "P": 24788251,
+          "rule": "P_composite"
+        },
+        {
+          "A": 8629,
+          "P": 24822757,
+          "rule": "P_composite"
+        }
+      ]
+    }
+  ],
+  "entire_ell5_ell11_exception_excluded": true,
+  "entire_linear_shape_excluded": false,
+  "verification": {
+    "verified": true,
+    "finite_source_rows": 1439,
+    "derived_thresholds": [
+      {
+        "ell": 5,
+        "e": 1,
+        "A": 12
+      },
+      {
+        "ell": 5,
+        "e": 2,
+        "A": 62
+      },
+      {
+        "ell": 11,
+        "e": 1,
+        "A": 141
+      },
+      {
+        "ell": 11,
+        "e": 2,
+        "A": 8635
+      }
+    ],
+    "rule_counts": {
+      "ell11_e1:B_composite": 3,
+      "ell11_e1:P_composite": 3,
+      "ell11_e1:A_composite": 5,
+      "ell11_e1:H_not_B_power": 1,
+      "ell11_e2:M_not_square": 106,
+      "ell11_e2:P_composite": 417,
+      "ell11_e2:A_composite": 904
+    },
+    "prime_chain_cases": [
+      {
+        "ell": 11,
+        "e": 1,
+        "A": 97,
+        "P": 3169,
+        "B": 3348577,
+        "B_valuation_in_H": 0
+      }
+    ],
+    "entire_ell5_ell11_exception_excluded": true,
+    "entire_linear_shape_excluded": false,
+    "new_power_classification_used": false,
+    "v_imposed_ceiling": null
+  },
+  "negative_checks_passed": 4
+}

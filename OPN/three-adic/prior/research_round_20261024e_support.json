@@ -1,0 +1,165 @@
+{
+  "scope": "W1,n_A=15,21,33,A>=1000",
+  "nonprimitive_shared_ell_possible": false,
+  "support_allocations": [
+    {
+      "low": [
+        "B"
+      ],
+      "high": [
+        "P"
+      ],
+      "rule": "one_layer_is_pure_B"
+    },
+    {
+      "low": [
+        "B"
+      ],
+      "high": [
+        "Q"
+      ],
+      "rule": "one_layer_is_pure_B"
+    },
+    {
+      "low": [
+        "B"
+      ],
+      "high": [
+        "P",
+        "Q"
+      ],
+      "rule": "one_layer_is_pure_B"
+    },
+    {
+      "low": [
+        "P"
+      ],
+      "high": [
+        "B"
+      ],
+      "rule": "one_layer_is_pure_B"
+    },
+    {
+      "low": [
+        "P"
+      ],
+      "high": [
+        "Q"
+      ],
+      "rule": "B_absent_cubic_constant"
+    },
+    {
+      "low": [
+        "P"
+      ],
+      "high": [
+        "B",
+        "Q"
+      ],
+      "rule": "split_high_finite_bridge"
+    },
+    {
+      "low": [
+        "Q"
+      ],
+      "high": [
+        "B"
+      ],
+      "rule": "one_layer_is_pure_B"
+    },
+    {
+      "low": [
+        "Q"
+      ],
+      "high": [
+        "P"
+      ],
+      "rule": "B_absent_cubic_constant"
+    },
+    {
+      "low": [
+        "Q"
+      ],
+      "high": [
+        "B",
+        "P"
+      ],
+      "rule": "split_high_finite_bridge"
+    },
+    {
+      "low": [
+        "B",
+        "P"
+      ],
+      "high": [
+        "Q"
+      ],
+      "rule": "split_low_cubic_constant"
+    },
+    {
+      "low": [
+        "B",
+        "Q"
+      ],
+      "high": [
+        "P"
+      ],
+      "rule": "split_low_cubic_constant"
+    },
+    {
+      "low": [
+        "P",
+        "Q"
+      ],
+      "high": [
+        "B"
+      ],
+      "rule": "one_layer_is_pure_B"
+    }
+  ],
+  "cubic_constants": [
+    {
+      "ell": 5,
+      "epsilon": -1,
+      "constant": 126,
+      "factors": {
+        "2": 1,
+        "3": 2,
+        "7": 1
+      }
+    },
+    {
+      "ell": 7,
+      "epsilon": 1,
+      "constant": 342,
+      "factors": {
+        "2": 1,
+        "3": 2,
+        "19": 1
+      }
+    },
+    {
+      "ell": 11,
+      "epsilon": -1,
+      "constant": 1332,
+      "factors": {
+        "2": 2,
+        "3": 2,
+        "37": 1
+      }
+    }
+  ],
+  "ordinary_minimum": 73,
+  "A_minimum": 1000,
+  "split_high_external_modules": [
+    15,
+    21,
+    33
+  ],
+  "remaining_direction_shapes": [
+    "R(A)=3B^i,i1or2",
+    "Phi_(3ell)(A)=B^v"
+  ],
+  "entire_short_classes_excluded": false,
+  "unknown_exponent_ceiling": null
+}

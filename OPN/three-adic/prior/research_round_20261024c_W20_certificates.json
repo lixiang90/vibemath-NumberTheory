@@ -1,0 +1,28 @@
+{
+  "model": "t=4,q^alpha=5,K=5,m=2",
+  "claim": "No high 1mod3 source has v3(a_p+1)=2",
+  "imposed_unknown_exponent_ceiling": null,
+  "scope": {"wA": 2, "wB": 0, "nA": 9, "ordinary_1mod3_count": 1, "all_1mod3_count": 3},
+  "polynomials_high_to_low": {
+    "R": [1, 1, 1],
+    "S": [1, 0, 0, 1, 0, 0, 1],
+    "U1": [-1, 1, 0, -3, 3, 0, -9, 9, 0, -14, 14],
+    "U2": [365, -318, -2217, -5029],
+    "V2": [-365, 1048, 2311, -4421, -5201, 13966]
+  },
+  "identities": [
+    {"left": "U1*R+Q(S)", "right": 27},
+    {"left": "U2*S+V2*Q(R)", "right": 176529}
+  ],
+  "Q_coefficients": [1, 3, 9],
+  "second_constant_factors": {"3": 1, "19": 2, "163": 1},
+  "prime_lower": 73,
+  "remaining_prime_after_B_divides_constant": 163,
+  "first_powers_impossible": {
+    "S_at_prime_lower": 151334615307,
+    "Phi3_at_prime_lower": 5403,
+    "3_times_remaining_prime": 489
+  },
+  "external_new_classification_used": false,
+  "entire_m2_excluded": false
+}

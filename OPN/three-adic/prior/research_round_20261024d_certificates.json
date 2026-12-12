@@ -1,0 +1,58 @@
+{
+  "model": "t=4,q^alpha=5,K=5,m=2",
+  "focused_weight": 1,
+  "weighted_source_A_is_size_ordered": false,
+  "prior_entire_W2_excluded": true,
+  "entire_square_shape_excluded": true,
+  "remaining_W1_shapes": [
+    "3*ell"
+  ],
+  "weighted_A_lower": 1000,
+  "minimum_high_upper_exclusive": 198175286777408591467412701,
+  "weighted_A_has_uniform_upper": false,
+  "general_W1_bounds": {
+    "omega_upper": 72,
+    "nonmixed_upper": 6
+  },
+  "entire_seven_component_pure_chain_exception_excluded": true,
+  "remaining_general_affine_omega_bound": "3*ell+10",
+  "A_active_eleven_bounds": {
+    "omega_upper": 72,
+    "nonmixed_upper": 6
+  },
+  "smaller_high_Phi5_unit_upper": 26,
+  "short_index_omega_upper": {
+    "15": 25,
+    "21": 31,
+    "33": 43
+  },
+  "old_Nagell_exponent_two_used": true,
+  "new_Brauer_dependency": false,
+  "unknown_exponent_ceiling": null,
+  "mixed_index_truncation": null,
+  "entire_W1_excluded": false,
+  "entire_m2_excluded": false,
+  "global_OPN_nonexistence_proved": false,
+  "source_sha256": {
+    "opn_m2_weight_classification_certificates.json": "47f12f09165712fcbe381091332a78ec1585c1107e5ca507aeecac2ed0c1be19",
+    "research_round_20261024d_square.json": "0bc2916adf9bd27bd7c3a2e24e20ef4249ab3c65f2e830da357e0cd8088dd9d7",
+    "research_round_20261024d_square_general.json": "037d69495325b8ddd51bbab187606f5921cc0c4315cd87a51616d4da498ebabb",
+    "research_round_20261024d_coverage_certificates.json": "a9648a24996ac2a1a7d302ec886b78ee90615b0e6a7c2c7352c993d46c20f1df",
+    "research_round_20261024d_linear.json": "ee292735e00187a17d46c5ae671a77c51e108e14e499a2888384e61b3993e0fe",
+    "research_round_20261024d_power_gap.json": "34012c6213dcaab75b1afb732a01edb1ceea30ad5d09f8aea99d845bfa0c5678",
+    "research_round_20261024d_quota.json": "712f9827c7c5e8cec1e4092abc85c640aaeeea0a383cc80a9d817b121590b35e",
+    "research_round_20261024d_exception_cover_certificates.json": "8bf273269db0658b8ab0f2bb20a786cbeee51b09a1e4305d881384e9e281cd34",
+    "research_round_20261024d_exception_inverse_pool.json": "8e9772ab8e8d84a706a2fd9a3d90e0352259366b93b8e2262917682520d3bae1",
+    "research_round_20261024d_growth.json": "51da0b01895498451ba2b352083f7b5abebda173e3c70b58f4e6a18e5c998d95",
+    "verify_research_round_20261024d.py": "3143b77c7d64ea1d63b16cac0451aa8fb9474491c724e3b8e01efbfc19ede613",
+    "research_round_20261024d_square.py": "66b324432fa8bbba1f0e16e82ba2c3df3a9d1d7705f4b94bfc529ac39a348b05",
+    "research_round_20261024d_square_general.py": "aced057518034495a2cd4e0b14c2bbf89f8a523e9119a545c07e0c47d7f7f8b6",
+    "verify_research_round_20261024d_coverage.py": "1a9b93fb6e9a220331d5350e6e91ad67beaf42383101b798482928adbeed371c",
+    "research_round_20261024d_linear.py": "ba716eaa74e5bef40a706e8481e6bb93bcd5d46d306b720a3be08e2c5b0b0b6d",
+    "research_round_20261024d_power_gap.py": "367bdaef9a3f6e10b78700826035a427176ff65fbb267bf194cb34841c3efc25",
+    "research_round_20261024d_quota.py": "4bbef2b5c93e38463f9038dd2528fb456a3e2fb2ba01a2e95d55b6ca3461b7fe",
+    "verify_research_round_20261024d_exception_cover.py": "b0df95a98e02426a42d3a48dd939f417d8d8e94e080c8877a823f2f6f31dc441",
+    "verify_opn_exception_inverse.py": "26e4fbdb3b0a5b6a870b21f6e6d6d86d3a3bef70a59a4e2c2df1eaba08315fbb",
+    "research_round_20261024d_growth.py": "589e0c734b655c341a195b01850c3515fcea3e03863ee29b5e8581fbf07ce719"
+  }
+}

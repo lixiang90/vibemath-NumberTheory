@@ -1,0 +1,1295 @@
+{
+  "scope": "W1,nA33,R(A)=3B^i,C_total=2",
+  "H_initial_coefficients": [
+    1,
+    -1
+  ],
+  "single_ordinary_B_candidates": [
+    73,
+    1693
+  ],
+  "single_ordinary_inverse_cases": [
+    {
+      "B": 73,
+      "i": 1,
+      "discriminant": 873,
+      "floor_sqrt": 29
+    },
+    {
+      "B": 73,
+      "i": 2,
+      "discriminant": 63945,
+      "floor_sqrt": 252
+    },
+    {
+      "B": 1693,
+      "i": 1,
+      "discriminant": 20313,
+      "floor_sqrt": 142
+    },
+    {
+      "B": 1693,
+      "i": 2,
+      "discriminant": 34394985,
+      "floor_sqrt": 5864
+    }
+  ],
+  "rows": [
+    {
+      "A": 1021,
+      "B": 347821,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [
+        [
+          0,
+          9
+        ]
+      ],
+      "rule": "absent_sigma_factor",
+      "q": 23
+    },
+    {
+      "A": 1039,
+      "B": 360187,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1051,
+      "B": 368551,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [
+        [
+          3,
+          15
+        ]
+      ],
+      "rule": "absent_sigma_factor",
+      "q": 23
+    },
+    {
+      "A": 1063,
+      "B": 377011,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1093,
+      "B": 398581,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          15
+        ]
+      ],
+      "rule": "absent_sigma_factor",
+      "q": 23
+    },
+    {
+      "A": 1447,
+      "B": 698419,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1483,
+      "B": 733591,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1609,
+      "B": 863497,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1657,
+      "B": 915769,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1669,
+      "B": 929077,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1723,
+      "B": 990151,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1753,
+      "B": 1024921,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1861,
+      "B": 1155061,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1879,
+      "B": 1177507,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1993,
+      "B": 1324681,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [
+        [
+          4,
+          11
+        ]
+      ],
+      "rule": "forced_H_ordinary_rejected",
+      "q": 152791,
+      "ordinary_row": {
+        "p": 152791,
+        "trace": [
+          {
+            "source": 152791,
+            "sigma": 23345242473,
+            "outputs": {
+              "3": 1,
+              "7781747491": 1
+            },
+            "conditional_prime_power": {
+              "base": 7781747491,
+              "exponent": 1
+            }
+          },
+          {
+            "source": 7781747491,
+            "sigma": 60555594021466542573,
+            "outputs": {
+              "3": 1
+            },
+            "unallocated_cofactor": 20185198007155514191
+          }
+        ]
+      }
+    },
+    {
+      "A": 2029,
+      "B": 1372957,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 2203,
+      "B": 1618471,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [
+        [
+          5,
+          10
+        ]
+      ],
+      "rule": "absent_sigma_factor",
+      "q": 23
+    },
+    {
+      "A": 2437,
+      "B": 1980469,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 2539,
+      "B": 2149687,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 2677,
+      "B": 2389669,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [
+        [
+          3,
+          9
+        ]
+      ],
+      "rule": "absent_sigma_factor",
+      "q": 23
+    },
+    {
+      "A": 2719,
+      "B": 2465227,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 2803,
+      "B": 2619871,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 2833,
+      "B": 2676241,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 2953,
+      "B": 2907721,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3079,
+      "B": 3161107,
+      "i": 1,
+      "one_leading_survivors": [
+        10
+      ],
+      "both_leading_survivors": [],
+      "rule": "absent_sigma_factor",
+      "q": 67
+    },
+    {
+      "A": 3121,
+      "B": 3247921,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3169,
+      "B": 3348577,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3391,
+      "B": 3834091,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3457,
+      "B": 3984769,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3547,
+      "B": 4194919,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3613,
+      "B": 4352461,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3709,
+      "B": 4586797,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3823,
+      "B": 4873051,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3907,
+      "B": 5089519,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3967,
+      "B": 5247019,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4021,
+      "B": 5390821,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4051,
+      "B": 5471551,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4129,
+      "B": 5684257,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4201,
+      "B": 5884201,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4243,
+      "B": 6002431,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4261,
+      "B": 6053461,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4297,
+      "B": 6156169,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4357,
+      "B": 6329269,
+      "i": 1,
+      "one_leading_survivors": [
+        17
+      ],
+      "both_leading_survivors": [],
+      "rule": "middle_one_mod3_witness",
+      "q": 18217
+    },
+    {
+      "A": 4441,
+      "B": 6575641,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4513,
+      "B": 6790561,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4549,
+      "B": 6899317,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4597,
+      "B": 7045669,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4639,
+      "B": 7174987,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4759,
+      "B": 7550947,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4789,
+      "B": 7646437,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4801,
+      "B": 7684801,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4957,
+      "B": 8192269,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 4999,
+      "B": 8331667,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5113,
+      "B": 8715961,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5167,
+      "B": 8901019,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5197,
+      "B": 9004669,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5323,
+      "B": 9446551,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5347,
+      "B": 9531919,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5557,
+      "B": 10295269,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5563,
+      "B": 10317511,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5641,
+      "B": 10608841,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5689,
+      "B": 10790137,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5701,
+      "B": 10835701,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5839,
+      "B": 11366587,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5851,
+      "B": 11413351,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5923,
+      "B": 11695951,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 6991,
+      "B": 16293691,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 8161,
+      "B": 22203361,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 8923,
+      "B": 26542951,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 9199,
+      "B": 28210267,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 9439,
+      "B": 29701387,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 10099,
+      "B": 33999967,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 11299,
+      "B": 42559567,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 11317,
+      "B": 42695269,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 11941,
+      "B": 47533141,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 12043,
+      "B": 48348631,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 12967,
+      "B": 56052019,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 13093,
+      "B": 57146581,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 13963,
+      "B": 64993111,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 13999,
+      "B": 65328667,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 15139,
+      "B": 76401487,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 16453,
+      "B": 90239221,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 17029,
+      "B": 96667957,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 19531,
+      "B": 127159831,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 20611,
+      "B": 141611311,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 21673,
+      "B": 156580201,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 23029,
+      "B": 176785957,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 24571,
+      "B": 201252871,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [
+        [
+          5,
+          7
+        ]
+      ],
+      "rule": "absent_sigma_factor",
+      "q": 67
+    },
+    {
+      "A": 31081,
+      "B": 322019881,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 33937,
+      "B": 383917969,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 40897,
+      "B": 557535169,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 41149,
+      "B": 564427117,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 42307,
+      "B": 596641519,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 48823,
+      "B": 794578051,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 51343,
+      "B": 878718331,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 51673,
+      "B": 890050201,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 51787,
+      "B": 893981719,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 54829,
+      "B": 1002091357,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 56911,
+      "B": 1079639611,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 68743,
+      "B": 1575222931,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 70423,
+      "B": 1653156451,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 76837,
+      "B": 1968000469,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 84871,
+      "B": 2401057171,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 93901,
+      "B": 2939163901,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 108541,
+      "B": 3927085741,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 125539,
+      "B": 5253388687,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 129757,
+      "B": 5612336269,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 147073,
+      "B": 7210204801,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 179833,
+      "B": 10780029241,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 199807,
+      "B": 13307679019,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 208687,
+      "B": 14516824219,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 225289,
+      "B": 16918452937,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 248821,
+      "B": 20637379621,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 273313,
+      "B": 24900089761,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 364717,
+      "B": 44339618269,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 503593,
+      "B": 84535471081,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 684757,
+      "B": 156297611269,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 698419,
+      "B": 162596599327,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 706207,
+      "B": 166243011019,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 863497,
+      "B": 248542644169,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 908881,
+      "B": 275355193681,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1008901,
+      "B": 339294078901,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1187383,
+      "B": 469959858691,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1482307,
+      "B": 732411841519,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 1976383,
+      "B": 1302030579691,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 2792809,
+      "B": 2599928301097,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3348577,
+      "B": 3737657091169,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3730693,
+      "B": 4639357996981,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3778897,
+      "B": 4760022105169,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 3785251,
+      "B": 4776042972751,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 5684257,
+      "B": 10770261108769,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 6156169,
+      "B": 12632807637577,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 7174987,
+      "B": 17160148541719,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 7450171,
+      "B": 18501685126471,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 7646437,
+      "B": 19489335480469,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 8817931,
+      "B": 25918638646231,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 10790137,
+      "B": 38809022422969,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 12190573,
+      "B": 49536694086301,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 13479913,
+      "B": 60569355989161,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 16720243,
+      "B": 93188847566431,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 17081833,
+      "B": 97263011907241,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 22576753,
+      "B": 169903266199921,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 25201567,
+      "B": 211706334819019,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 25396561,
+      "B": 214995112007761,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 173187577,
+      "B": 9997979000106169,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 19705316011,
+      "B": 129433159704359422711,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    },
+    {
+      "A": 38809022422969,
+      "B": 502046740475516480187065977,
+      "i": 1,
+      "one_leading_survivors": [],
+      "both_leading_survivors": [],
+      "rule": "leading_congruence"
+    }
+  ],
+  "entire_low_pure_B_C2_excluded": true,
+  "entire_nA33_excluded": false,
+  "unknown_exponent_ceiling": null
+}

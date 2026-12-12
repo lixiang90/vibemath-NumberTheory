@@ -1,0 +1,3 @@
+# Keep archived sources byte-for-byte for SHA-256 replay. Some have a final blank line.
+*.py -text whitespace=cr-at-eol,-blank-at-eof
+*.json -text whitespace=cr-at-eol

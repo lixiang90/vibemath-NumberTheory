@@ -1,0 +1,82 @@
+{
+  "model": "nA21,H=B^v,R(A)=3PQ,Ctotal2",
+  "B_candidates": [
+    2437,
+    2731,
+    5419,
+    6930379
+  ],
+  "inverse_cases": [
+    {
+      "B": 2437,
+      "e": 1,
+      "Q": 85,
+      "rule": "Q_composite",
+      "factor": 5
+    },
+    {
+      "B": 2437,
+      "e": 2,
+      "rule": "Q_discriminant_nonsquare",
+      "D": 71267625,
+      "root": 8442
+    },
+    {
+      "B": 2731,
+      "e": 1,
+      "rule": "Q_discriminant_nonsquare",
+      "D": 32769,
+      "root": 181
+    },
+    {
+      "B": 2731,
+      "e": 2,
+      "rule": "Q_discriminant_nonsquare",
+      "D": 89500329,
+      "root": 9460
+    },
+    {
+      "B": 5419,
+      "e": 1,
+      "Q": 127,
+      "rule": "remaining_pair"
+    },
+    {
+      "B": 5419,
+      "e": 2,
+      "rule": "Q_discriminant_nonsquare",
+      "D": 352386729,
+      "root": 18771
+    },
+    {
+      "B": 6930379,
+      "e": 1,
+      "rule": "Q_discriminant_nonsquare",
+      "D": 83164545,
+      "root": 9119
+    },
+    {
+      "B": 6930379,
+      "e": 2,
+      "rule": "Q_discriminant_nonsquare",
+      "D": 576361837003689,
+      "root": 24007537
+    }
+  ],
+  "pure_R3_uniqueness_discriminants": [
+    24,
+    105
+  ],
+  "remaining_pair": {
+    "B": 5419,
+    "Q": 127
+  },
+  "A_divides_constant": 145543,
+  "A_constant_prime": true,
+  "remaining_A": 145543,
+  "low_layer_denominator": 381,
+  "R_A_remainder": 3,
+  "entire_double_ordinary_C2_case_excluded": true,
+  "entire_nA21_excluded": false,
+  "high_exponent_ceiling": null
+}

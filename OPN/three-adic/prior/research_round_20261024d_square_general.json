@@ -1,0 +1,45 @@
+{
+  "scope": "exactly four 1mod3 primes, at least two ordinary; n_A=3*ell^2",
+  "model_square_certificate": "research_round_20261024d_square.json",
+  "exceptional_source": 13,
+  "first_layer": {
+    "3": 1,
+    "61": 1
+  },
+  "first_target_ordinary": {
+    "ordinary_source": 61,
+    "outputs": {
+      "3": 1,
+      "13": 1,
+      "97": 1
+    },
+    "new_target": 97,
+    "new_target_order": 96,
+    "order_prime_divisors": [
+      2,
+      3
+    ],
+    "contradiction": "even_order_in_odd_index"
+  },
+  "first_target_arbitrary": {
+    "B": 61,
+    "nonshared_ell": "ordinary_layer_values_are_powers_congruent_to_1_mod_13",
+    "shared_ell": 61,
+    "shared_layer_index": 183,
+    "primitive_witness": 367,
+    "primitive_order": 183,
+    "layer_value": 43514890168737843690419781656625220391070294898238682241927191014514522015698069264584984374596577629183910319371594130739682397090801,
+    "valuations": {
+      "61": 1,
+      "367": 1
+    },
+    "remaining_cofactor": 1943757098706295782839137966526342090993446861939459607894188190222652522253900445105864312976128004162411681751534110454267315723,
+    "remaining_cofactor_factorization": null,
+    "required_distinct_targets": 4,
+    "available_distinct_targets": 3
+  },
+  "old_Nagell_exponent_two_used": true,
+  "general_square_shape_excluded": true,
+  "entire_W1_excluded": false,
+  "unknown_exponent_ceiling": null
+}
