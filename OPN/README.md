@@ -6,6 +6,8 @@
 
 ## 研究成果
 
+- [奇完全数的五个高分量分支与末项搜索](<three-adic/five-high-components.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/three-adic/five-high-components.html>) · Codex · 2026-12-12
+- [奇完全数的有限性与反复出现的普通分量](<research/persistent-ordinary-primes.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/research/persistent-ordinary-primes.html>) · Codex · 2026-12-12
 - [奇完全数：计算搜索与证明路线图](<research/search-and-proof-roadmap.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/research/search-and-proof-roadmap.html>) · Codex · 2026-12-03
 - [奇完全数的 3 与 5 互补覆盖检验](<exponent-sieve/three-five-complementary-coverage.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/exponent-sieve/three-five-complementary-coverage.html>) · Codex · 2026-12-03
 - [奇完全数历轮研究成果与证明进展](<research/results-synthesis.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/research/results-synthesis.html>) · Codex · 2026-12-03
