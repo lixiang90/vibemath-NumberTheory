@@ -14,6 +14,7 @@
 | [哥德巴赫猜想与孪生素数猜想](Goldbach_TwinPrimes/) | [阅读该领域](https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/) |
 | [Elliott–Halberstam 猜想](Elliott%E2%80%93Halberstam/) | [阅读该领域](https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/) |
 | [数域的广义黎曼猜想](ERH/) | [阅读该领域](https://lixiang90.github.io/vibemath-NumberTheory/ERH/) |
+| [超越数论](transcendental-number-theory/) | [阅读该领域](https://lixiang90.github.io/vibemath-NumberTheory/transcendental-number-theory/) |
 <!-- topics:end -->
 
 每个领域的目录分别列出研究成果和排版示例。点击题名即可阅读全文。
