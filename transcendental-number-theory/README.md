@@ -7,4 +7,5 @@
 ## 研究成果
 
 - [奇数 ζ 值、偶数 β 值与有理点 Γ 值的联合代数关系](<odd-zeta-even-beta-and-gamma.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/transcendental-number-theory/articles/odd-zeta-even-beta-and-gamma.html>) · 2026-12-13
+- [如何同时选取所有分母的 Γ 值？四类特殊值的联合代数无关性](<compatible-gamma-basis.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/transcendental-number-theory/articles/compatible-gamma-basis.html>) · 2026-12-13
 - [有理点 Γ 值的秩与互素分子的模幂判据](<gamma-rank-and-conductors.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/transcendental-number-theory/articles/gamma-rank-and-conductors.html>) · 2026-12-13
