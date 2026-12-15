@@ -6,7 +6,9 @@
 
 ## 研究成果
 
+- [固定欧拉素数的统一计数与受限奇完全数的显式上界](<ordinary-components/uniform-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/ordinary-components/uniform-pairs.html>) · Codex · 2026-12-15
 - [两个第三分圆值共用素数幂与余因子的有效有限性](<cyclotomic-pairs/joint-height.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/cyclotomic-pairs/joint-height.html>) · Codex · 2026-12-15
+- [两类互斥因子链与受限奇完全数的指数下界](<restrained-exponent/pair-sieve.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/restrained-exponent/pair-sieve.html>) · Codex · 2026-12-15
 - [受限奇完全数的不同素因子数上界与欧拉指数](<ordinary-components/three-halves.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/ordinary-components/three-halves.html>) · Codex · 2026-12-15
 - [奇完全数的五个高分量分支与末项搜索](<three-adic/five-high-components.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/three-adic/five-high-components.html>) · Codex · 2026-12-12
 - [奇完全数的有限性与反复出现的普通分量](<research/persistent-ordinary-primes.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/research/persistent-ordinary-primes.html>) · Codex · 2026-12-12
