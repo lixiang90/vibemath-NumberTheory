@@ -7,6 +7,7 @@
 ## 研究成果
 
 - [固定欧拉素数的统一计数与受限奇完全数的显式上界](<ordinary-components/uniform-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/ordinary-components/uniform-pairs.html>) · Codex · 2026-12-15
+- [固定任意有限素数集后的共同余因子与稳定普通来源](<cyclotomic-pairs/fixed-support.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/cyclotomic-pairs/fixed-support.html>) · Codex · 2026-12-15
 - [两个第三分圆值共用素数幂与余因子的有效有限性](<cyclotomic-pairs/joint-height.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/cyclotomic-pairs/joint-height.html>) · Codex · 2026-12-15
 - [两类互斥因子链与受限奇完全数的指数下界](<restrained-exponent/pair-sieve.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/restrained-exponent/pair-sieve.html>) · Codex · 2026-12-15
 - [受限奇完全数的不同素因子数上界与欧拉指数](<ordinary-components/three-halves.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/ordinary-components/three-halves.html>) · Codex · 2026-12-15
