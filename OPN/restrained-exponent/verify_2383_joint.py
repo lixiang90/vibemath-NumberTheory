@@ -3,6 +3,7 @@
 The entire input is in this file. No primality oracle, search log, or previous
 sieve is used. All checks remain active under python -O.
 """
+from argparse import ArgumentParser
 from functools import lru_cache
 from math import gcd, isqrt, prod
 
@@ -106,10 +107,33 @@ def order_witness(t, level, k, lower, lift):
     require((P**14) % d == 0 and gcd(P, t) == 1, ("index", t))
 
 
-def orders():
+def short_check():
+    """A hand proof for K>=3, independent of Lucas tables and role trees."""
+    for x in (7, 13, 19, 31, 43, 61, 79, 331, 5233):
+        prime(x)
+        if x in (7, 19, 31, 43, 79, 331):
+            require(x % 4 == 3, ("role", x))
+    require(len({3, Q, R, 7, 13, 19, 31, 43, 61, 79, 331, 5233}) == 12, "distinct")
+    require(F(Q) % (31*79) == 0 and F(R) % (7*61) == 0, "joint start")
+    require(F(31) == 3*331 and F(331) == 3*7*5233, "31 chain")
+    require(F(79) == 3*7*7*43 and F(5233) == 7*31*126219, "7 and 31")
+    require(F(7) == 3*19 and F(61) % 13 == 0 and 61+1 == 2*31, "61 cases")
+    for terms, u, v in [({3: 6, 7: 2, 19: 2, 13: 1, 61: 1}, 17212564, 8542989),
+                        ({3: 6, 7: 1, 13: 1, 31: 1, 43: 1, 61: 1, 79: 1},
+                         3939696640, 1963795509)]:
+        x = prod((s**(e+1)-1)//(s-1) for s, e in terms.items())
+        y = prod(s**e for s, e in terms.items())
+        require(x*v == y*u and u > 2*v, "short abundancy")
+    print("short proof: both order witnesses, local divisibilities and abundancy OK")
+
+
+def orders(short):
     order_witness(Q, 4, 7460607329, 17766998319560482103190, 280468420513100575546028)
     order_witness(R, 12, 7298359205, 179833883307588759920955167738812503956162141997025,
                   87506758645100227045491539088386519436512257130405)
+    short_check()
+    if short:
+        return
     require(F(Q) == 31*79*A*B and F(R) == 7*61*U*V*Z, "two full factorizations")
     require({31, 79, A, B} <= SQ and {7, 61, U, V, Z} <= SR, "roots")
     require({31, 79, A, B, 7, 61, U, V, Z} <= SQR, "joint roots")
@@ -207,7 +231,12 @@ def euler_bounds(blocked):
 
 
 def main():
-    orders()
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--short", action="store_true", help="only the hand proof of K >= 3")
+    args = parser.parse_args()
+    orders(args.short)
+    if args.short:
+        return
     print("orders, first lifts, factorizations and primality certificates OK")
     for pool, roots, cap in ((SQ, (Q,), 3), (SR, (R,), 3), (SQR, (Q, R), 7)):
         initial = targets(prod(F(x) for x in roots), pool)
