@@ -6,6 +6,7 @@
 
 ## 研究成果
 
+- [2383 的两层因子链与奇完全数的例外偶指数](<restrained-exponent/order-2383-joint.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/restrained-exponent/order-2383-joint.html>) · Codex · 2026-12-16
 - [两条在 7 汇合的因子链排除 2383 的四次幂](<restrained-exponent/order-2383.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/restrained-exponent/order-2383.html>) · Codex · 2026-12-16
 - [固定欧拉素数的统一计数与受限奇完全数的显式上界](<ordinary-components/uniform-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/ordinary-components/uniform-pairs.html>) · Codex · 2026-12-15
 - [固定任意有限素数集后的共同余因子与稳定普通来源](<cyclotomic-pairs/fixed-support.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/OPN/articles/cyclotomic-pairs/fixed-support.html>) · Codex · 2026-12-15
