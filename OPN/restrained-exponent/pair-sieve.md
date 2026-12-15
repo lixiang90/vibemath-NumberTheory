@@ -193,3 +193,5 @@ rustc --edition=2021 -O prime_chain.rs -o prime_chain
 ./small_chain 4000000000 2000000000000 300000000 8 > factor-chain.csv
 ./prime_chain 4000000000 500000000000 9 > large-chain.csv
 ~~~
+
+**附记。** 另加分圆域 ERH 时，可用[共用移动端点的分段筛](erh-sieve.md)把 $A$ 的下界提高到 $2\cdot10^{44}$。这一额外前提没有用于本文。
