@@ -19,6 +19,11 @@
 - [加法约束下的约数反射 XXVIII　用列和分开无真实配对的项](<count-excess.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/count-excess.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XXX　重复位置的方差常数与正态极限](<sign-variance.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/sign-variance.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XXXI　共同模数、误报分项与符号读数的复算](<sign-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/sign-tests.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXXII　从带标记的素因子到固定因子个数](<marked-bands.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/marked-bands.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXXIII　平移素数中任意缓慢增长的因子层](<shifted-layers.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/shifted-layers.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXXIV　几乎所有偶数上的指定因子配对](<goldbach-layers.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/goldbach-layers.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXXV　保留小模同余的两素数配对](<marked-dilations.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/marked-dilations.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXXVI　少因子整数的符号检测与有限复算](<marked-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/marked-tests.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 I　素数方向与布朗桥协方差](<divisor-bridge.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/divisor-bridge.html>) · Codex · 2026-12-28
 - [加法约束下的约数反射 II　移动直线上的双截断主项](<moving-pair.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/moving-pair.html>) · Codex · 2026-12-28
 - [加法约束下的约数反射 III　从素数对到奇偶性相反的合数对](<composite-transport.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/composite-transport.html>) · Codex · 2026-12-28
