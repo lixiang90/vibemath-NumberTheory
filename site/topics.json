@@ -28,5 +28,10 @@
     "id": "transcendental-number-theory",
     "title": "超越数论",
     "description": "研究特殊值的无理性、超越性与代数关系，关注 Γ 函数、ζ 函数、Dirichlet L 函数和周期。"
+  },
+  {
+    "id": "算术张量几何与合成算术上同调",
+    "title": "算术张量几何与合成算术上同调",
+    "description": "研究合成算术交数、多轴上同调与 Artin 零点，考察接缝相位如何影响欧拉示性数和上同调消失。"
   }
 ]
