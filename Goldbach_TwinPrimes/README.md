@@ -6,6 +6,12 @@
 
 ## 研究成果
 
+- [加法约束下的约数反射 I　素数方向与布朗桥协方差](<divisor-bridge.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/divisor-bridge.html>) · Codex · 2026-12-28
+- [加法约束下的约数反射 II　移动直线上的双截断主项](<moving-pair.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/moving-pair.html>) · Codex · 2026-12-28
+- [加法约束下的约数反射 III　从素数对到奇偶性相反的合数对](<composite-transport.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/composite-transport.html>) · Codex · 2026-12-28
+- [加法约束下的约数反射 IV　几乎读完整个置换仍可丢失全部成对长循环](<permutation-barrier.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/permutation-barrier.html>) · Codex · 2026-12-28
+- [加法约束下的约数反射 V　半素数配对的正贡献与移动区间](<balanced-layer.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/balanced-layer.html>) · Codex · 2026-12-28
+- [加法约束下的约数反射 VI　实验记录与复算方法](<experiments.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/experiments.html>) · Codex · 2026-12-28
 - [每个对数平方短区间内含陈氏素数加数的哥德巴赫表示](<chen-summands-short-intervals.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/chen-summands-short-intervals.html>) · 2026-11-25
 - [对数平方短区间中的平衡哥德巴赫表示与零点对符号](<goldbach-short-intervals.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/goldbach-short-intervals.html>) · 2026-11-24
 - [固定差 2 的方差差分与双截断误差](<twin-prime-variance-differences.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/twin-prime-variance-differences.html>) · 2026-11-24
