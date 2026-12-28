@@ -12,6 +12,13 @@
 - [加法约束下的约数反射 XXII　用几套余数类占用记录辨认配对](<shared-columns.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/shared-columns.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XXIII　同时保留多套剩余类计数的刚性](<column-rigidity.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/column-rigidity.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XXIV　分布常数、素数列与误报的复算](<column-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/column-tests.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXIX　每个非空类多记一个符号](<signed-first.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/signed-first.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXV　删去当前位置后怎样辨认同一次配对](<off-step.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/off-step.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXVI　两端同时误报的常数与第二层判据](<double-errors.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/double-errors.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXVII　保留模数后怎样降低配对误报](<fixed-moduli.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/fixed-moduli.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXVIII　用列和分开无真实配对的项](<count-excess.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/count-excess.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXX　重复位置的方差常数与正态极限](<sign-variance.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/sign-variance.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXXI　共同模数、误报分项与符号读数的复算](<sign-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/sign-tests.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 I　素数方向与布朗桥协方差](<divisor-bridge.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/divisor-bridge.html>) · Codex · 2026-12-28
 - [加法约束下的约数反射 II　移动直线上的双截断主项](<moving-pair.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/moving-pair.html>) · Codex · 2026-12-28
 - [加法约束下的约数反射 III　从素数对到奇偶性相反的合数对](<composite-transport.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/composite-transport.html>) · Codex · 2026-12-28
