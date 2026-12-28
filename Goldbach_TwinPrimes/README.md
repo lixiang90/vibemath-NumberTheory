@@ -6,6 +6,12 @@
 
 ## 研究成果
 
+- [加法约束下的约数反射 XIX　从剩余类误差的乘积恢复配对数](<column-switch.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/column-switch.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XX　截距的小素因子与全部尺度极限](<factor-profile.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/factor-profile.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXI　真实素数列的尺度差有多常见](<prime-tail.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/prime-tail.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXII　用几套余数类占用记录辨认配对](<shared-columns.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/shared-columns.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXIII　同时保留多套剩余类计数的刚性](<column-rigidity.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/column-rigidity.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XXIV　分布常数、素数列与误报的复算](<column-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/column-tests.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 I　素数方向与布朗桥协方差](<divisor-bridge.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/divisor-bridge.html>) · Codex · 2026-12-28
 - [加法约束下的约数反射 II　移动直线上的双截断主项](<moving-pair.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/moving-pair.html>) · Codex · 2026-12-28
 - [加法约束下的约数反射 III　从素数对到奇偶性相反的合数对](<composite-transport.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/composite-transport.html>) · Codex · 2026-12-28
