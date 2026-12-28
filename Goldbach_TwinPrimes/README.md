@@ -19,6 +19,11 @@
 - [加法约束下的约数反射 XI　固定余因子后的抵消与负项的总贡献](<profile-transfer.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/profile-transfer.html>) · Codex · 2026-12-28
 - [加法约束下的约数反射 XII　指定一端为素数与剩余的带符号相关](<prime-switch.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/prime-switch.html>) · Codex · 2026-12-28
 - [加法约束下的约数反射 XIII　换元常数、符号临界点与整数检验](<switch-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/switch-tests.html>) · Codex · 2026-12-28
+- [加法约束下的约数反射 XIV　从两端的粗合数计数估计素数对](<rough-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/rough-pairs.html>) · Codex · 2026-12-28
+- [加法约束下的约数反射 XV　只计二至四因子的判据与任意精度的比较](<finite-detector.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/finite-detector.html>) · Codex · 2026-12-28
+- [加法约束下的约数反射 XVI　同时排除半素数与小素因子](<rough-reflection.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/rough-reflection.html>) · Codex · 2026-12-28
+- [加法约束下的约数反射 XVII　固定目标上的短等差数列与配对偏差](<short-columns.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/short-columns.html>) · Codex · 2026-12-28
+- [加法约束下的约数反射 XVIII　因子体积的区间计算与组内配对实验](<rough-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/rough-tests.html>) · Codex · 2026-12-28
 - [每个对数平方短区间内含陈氏素数加数的哥德巴赫表示](<chen-summands-short-intervals.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/chen-summands-short-intervals.html>) · 2026-11-25
 - [对数平方短区间中的平衡哥德巴赫表示与零点对符号](<goldbach-short-intervals.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/goldbach-short-intervals.html>) · 2026-11-24
 - [固定差 2 的方差差分与双截断误差](<twin-prime-variance-differences.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/twin-prime-variance-differences.html>) · 2026-11-24
