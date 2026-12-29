@@ -6,6 +6,15 @@
 
 ## 研究成果
 
+- [近邻 ζ 零点的中点相位 I　乘积与比值的两种读法](<twisted-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/twisted-pairs.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 II　只用纵坐标的有符号统计](<ordinates-only.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/ordinates-only.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 III　哪些实频率有非零极限](<midpoint-spectrum.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/midpoint-spectrum.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 IV　有限高度下的相邻频率干扰](<midpoint-trials.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/midpoint-trials.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 IX　中心矩与更短的共同窗口](<centered-sieve.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/centered-sieve.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 V　用小素数和一个短窗恢复整段权重](<interpolation.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/interpolation.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 VI　每条等差数列上的例外与窗口宽度下界](<short-windows.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/short-windows.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 VII　把插值权化成有限个正态矩](<gaussian-weights.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/gaussian-weights.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 VIII　一个窗口内的 4096 个位置](<matrix-window.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/matrix-window.html>) · Codex · 2026-12-29
 - [陈氏半素数的因子比例与固定差二的三阶零点阈值](<gap-two-chen-factor-ratios.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/gap-two-chen-factor-ratios.html>) · 2026-11-25
 - [从同一导子高度 3 以内的零点恢复哥德巴赫与孪生素数计数](<shared-low-zeros-prime-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/shared-low-zeros-prime-pairs.html>) · 2026-11-25
 - [分端点的三段零点与陈氏候选的显式下界](<gap-two-explicit-chen-zero-lower-bound.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/gap-two-explicit-chen-zero-lower-bound.html>) · 2026-11-25

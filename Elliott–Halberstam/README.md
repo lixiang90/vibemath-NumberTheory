@@ -6,6 +6,16 @@
 
 ## 研究成果
 
+- [从素数分布到因子分拆 I　用普通 ζ 零点的低中点频率检验 EH](<anchor-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/anchor-pairs.html>) · Codex · 2026-12-29
+- [从素数分布到因子分拆 II　带标记的 Selberg 恒等式与短余因子](<marked-selberg.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/marked-selberg.html>) · Codex · 2026-12-29
+- [从素数分布到因子分拆 III　把大模数误差和短余因子分开](<end-remainder.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/end-remainder.html>) · Codex · 2026-12-29
+- [从素数分布到因子分拆 IV　只剩少数大模数的固定差判据](<thin-moduli.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/thin-moduli.html>) · Codex · 2026-12-29
+- [从素数分布到因子分拆 IX　共端点门槛和逐模计数的有限核对](<incidence-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/incidence-tests.html>) · Codex · 2026-12-29
+- [从素数分布到因子分拆 V　无须 GRH 的单零点抽样](<one-zero.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/one-zero.html>) · Codex · 2026-12-29
+- [从素数分布到因子分拆 VI　筛去特征短关系后只保留单零点相位](<screened-phases.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/screened-phases.html>) · Codex · 2026-12-29
+- [从素数分布到因子分拆 VII　稀少的例外能占满多少个最坏剩余类](<sparse-incidence.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/sparse-incidence.html>) · Codex · 2026-12-29
+- [从素数分布到因子分拆 VIII　共端点的两条三项数列和最坏剩余类](<short-blocks.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/short-blocks.html>) · Codex · 2026-12-29
+- [从素数分布到因子分拆 X　怎样分辨素数配对的对数次项](<polynomial-moduli.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/polynomial-moduli.html>) · Codex · 2026-12-29
 - [从 theta 提升链的重数到分剩余类的素数计数](<theta-chains-and-translated-cyclic-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/theta-chains-and-translated-cyclic-tests.html>) · 2026-11-25
 - [共同窗口能把四特征零点和压到多小？](<common-windows-and-four-character-bounds.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/common-windows-and-four-character-bounds.html>) · 2026-11-25
 - [同一端点的大导子辅助数域与 theta 测试向量的平移内积](<cyclotomic-mixed-periods-and-common-translates.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/cyclotomic-mixed-periods-and-common-translates.html>) · 2026-11-25

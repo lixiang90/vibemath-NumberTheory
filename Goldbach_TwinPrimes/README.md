@@ -6,12 +6,22 @@
 
 ## 研究成果
 
+- [加法约束下的约数反射 L　把一个因子拆成两个以后只剩一个常数](<fragmentation.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/fragmentation.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LI　从两个平移的 ζ 函数之比得到正的奇数层](<odd-transfer.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/odd-transfer.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LII　用有界乘性函数处理最短的余因子](<multiplicative-end.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/multiplicative-end.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LIII　精确分拆检验和素数配对的有限偏差](<splitting-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/splitting-tests.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LIV　任意素数子集上的斜率偏差](<replicated-marks.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/replicated-marks.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LV　用 ζ 的极点计算三重卷积的两项偏差](<local-pole.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/local-pole.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LVI　任意多项式的两端与 ζ 极点](<endpoint-polynomials.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/endpoint-polynomials.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LVII　非负转移权的最小曲率与唯一极值](<positive-curvature.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/positive-curvature.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LVIII　奇数层的概率分布与曲率的指数矩](<factor-law.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/factor-law.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XIX　从剩余类误差的乘积恢复配对数](<column-switch.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/column-switch.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XL　通过单端测试却没有指定配对的整数表](<matched-models.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/matched-models.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XLI　近邻与同位配对的分开复算](<factor-trials.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/factor-trials.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XLII　从对数分解到不同斜率的配对恒等式](<slope-balance.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/slope-balance.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XLIII　怎样给其他斜率分配非负权重](<slope-weights.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/slope-weights.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XLIV　保留素因子组成后的最优常数](<slope-constant.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/slope-constant.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XLIX　从有序零点间距到指定和差](<midpoint-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/midpoint-tests.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XLV　能通过多层筛选的对照表在哪里失效](<sieve-stability.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/sieve-stability.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XLVI　斜率恒等式与最优常数的复算](<slope-trials.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/slope-trials.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XLVII　只保留固定个数的大素因子](<slope-layers.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/slope-layers.html>) · Codex · 2026-12-29
