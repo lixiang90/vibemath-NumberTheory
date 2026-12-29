@@ -17,6 +17,26 @@
 - [加法约束下的约数反射 LVII　非负转移权的最小曲率与唯一极值](<positive-curvature.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/positive-curvature.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 LVIII　奇数层的概率分布与曲率的指数矩](<factor-law.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/factor-law.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 LX　用随机置换同时抽取因子层数与对数比例](<perm-cycles.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/perm-cycles.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXI　重复素因子怎样给奇数层提供正权](<cycle-cover.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/cycle-cover.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXII　最大素因子超过平方根的比例与两个矩](<large-share.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/large-share.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXIII　含大素因子的高层配对的独立下界](<repeated-mass.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/repeated-mass.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXIV　平方自由高层与一个单侧符号条件](<rough-sign.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/rough-sign.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXIX　固定次数下的正比例下界与短目标区间](<fixed-layers.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/fixed-layers.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXV　两个 ζ 函数商与大因子的主项](<harmonic-filter.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/harmonic-filter.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXVI　真实高层配对中大素因子的分布](<growing-degree.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/growing-degree.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXVII　覆盖概率的两种整数计算与大素因子边界](<coverage-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/coverage-tests.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXVIII　一个素因子怎样控制短平移区间](<short-frequency.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/short-frequency.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXX　任意短幂区间内高层大素因子的分布](<short-growing.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/short-growing.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXXI　固定次数与增长次数之间的奇偶障碍](<parity-profile.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/parity-profile.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXXII　只取零和对数的表也有相同障碍](<sparse-parity.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/sparse-parity.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXXIII　高层配对中小素因子的 Poisson 分布](<small-process.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/small-process.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXXIV　奇偶扰动的连续变化与有限次测量](<parity-transition.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/parity-transition.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXXIX　补入局部因子后共同常数的刚性](<normalized-transfer.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/normalized-transfer.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXXV　重复素因子的局部常数和层数的正态分布](<marked-local.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/marked-local.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXXVI　平方根右侧的上界与连续权的下界](<edge-cap.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/edge-cap.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXXVII　固定差下连续大因子检验的显式正比例下界](<large-lipschitz.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/large-lipschitz.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXXVIII　对数次数上原转移公式不能同时成立](<degree-variation.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/degree-variation.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LXXX　差二的有理下界与分层复算](<constants-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/constants-tests.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XIX　从剩余类误差的乘积恢复配对数](<column-switch.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/column-switch.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XL　通过单端测试却没有指定配对的整数表](<matched-models.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/matched-models.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XLI　近邻与同位配对的分开复算](<factor-trials.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/factor-trials.html>) · Codex · 2026-12-29

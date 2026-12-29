@@ -15,6 +15,18 @@
 - [近邻 ζ 零点的中点相位 VI　每条等差数列上的例外与窗口宽度下界](<short-windows.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/short-windows.html>) · Codex · 2026-12-29
 - [近邻 ζ 零点的中点相位 VII　把插值权化成有限个正态矩](<gaussian-weights.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/gaussian-weights.html>) · Codex · 2026-12-29
 - [近邻 ζ 零点的中点相位 VIII　一个窗口内的 4096 个位置](<matrix-window.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/matrix-window.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 X　从零点差读出最大傅里叶系数的有限群引理](<cyclic-sampling.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/cyclic-sampling.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 XI　局部距离矩阵怎样确定导子与绝对高度](<local-height.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/local-height.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 XII　从局部零点距离认出特征](<small-prime-labels.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/small-prime-labels.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 XIII　29 张去掉特征名的零点表](<distance-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/distance-tests.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 XIV　保持原有尺度的共同窗口](<two-strip-weight.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/two-strip-weight.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 XIX　共同窗口、移线余项与抽样的复算](<window-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/window-tests.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 XV　两条带约束下窗口宽度的下界](<two-strip-width.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/two-strip-width.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 XVI　单位高度内偏离临界线的指数矩](<local-density.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/local-density.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 XVII　从真实零点的分离取样推出窗口下界](<sampled-width.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/sampled-width.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 XVIII　整个特征群上的多维抽样](<box-sampling.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/box-sampling.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 XX　对筛上界本身求中心矩](<positive-sieve-moments.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/positive-sieve-moments.html>) · Codex · 2026-12-29
+- [近邻 ζ 零点的中点相位 XXI　普通 ζ 的共同窗口半宽降至 X 除以对数距离](<ordinary-window.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/ordinary-window.html>) · Codex · 2026-12-29
 - [陈氏半素数的因子比例与固定差二的三阶零点阈值](<gap-two-chen-factor-ratios.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/gap-two-chen-factor-ratios.html>) · 2026-11-25
 - [从同一导子高度 3 以内的零点恢复哥德巴赫与孪生素数计数](<shared-low-zeros-prime-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/shared-low-zeros-prime-pairs.html>) · 2026-11-25
 - [分端点的三段零点与陈氏候选的显式下界](<gap-two-explicit-chen-zero-lower-bound.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/zeros-exact-distribution/articles/gap-two-explicit-chen-zero-lower-bound.html>) · 2026-11-25
