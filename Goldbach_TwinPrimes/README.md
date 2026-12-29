@@ -11,6 +11,7 @@
 - [加法约束下的约数反射 LII　用有界乘性函数处理最短的余因子](<multiplicative-end.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/multiplicative-end.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 LIII　精确分拆检验和素数配对的有限偏差](<splitting-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/splitting-tests.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 LIV　任意素数子集上的斜率偏差](<replicated-marks.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/replicated-marks.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 LIX　允许看完素数表再选权的全层估计](<uniform-transfer.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/uniform-transfer.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 LV　用 ζ 的极点计算三重卷积的两项偏差](<local-pole.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/local-pole.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 LVI　任意多项式的两端与 ζ 极点](<endpoint-polynomials.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/endpoint-polynomials.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 LVII　非负转移权的最小曲率与唯一极值](<positive-curvature.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/positive-curvature.html>) · Codex · 2026-12-29
