@@ -9,6 +9,13 @@
 - [加法约束下的约数反射 XIX　从剩余类误差的乘积恢复配对数](<column-switch.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/column-switch.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XL　通过单端测试却没有指定配对的整数表](<matched-models.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/matched-models.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XLI　近邻与同位配对的分开复算](<factor-trials.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/factor-trials.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XLII　从对数分解到不同斜率的配对恒等式](<slope-balance.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/slope-balance.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XLIII　怎样给其他斜率分配非负权重](<slope-weights.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/slope-weights.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XLIV　保留素因子组成后的最优常数](<slope-constant.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/slope-constant.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XLV　能通过多层筛选的对照表在哪里失效](<sieve-stability.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/sieve-stability.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XLVI　斜率恒等式与最优常数的复算](<slope-trials.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/slope-trials.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XLVII　只保留固定个数的大素因子](<slope-layers.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/slope-layers.html>) · Codex · 2026-12-29
+- [加法约束下的约数反射 XLVIII　几乎所有目标上同时控制多组斜率](<slope-boxes.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/slope-boxes.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XX　截距的小素因子与全部尺度极限](<factor-profile.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/factor-profile.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XXI　真实素数列的尺度差有多常见](<prime-tail.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/prime-tail.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 XXII　用几套余数类占用记录辨认配对](<shared-columns.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/shared-columns.html>) · Codex · 2026-12-29
