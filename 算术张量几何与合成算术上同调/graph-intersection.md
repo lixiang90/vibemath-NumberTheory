@@ -24,7 +24,7 @@ abstract: "在带平移与反射的整数图上分开水平相等、有限处长
 | 正性和一致性还缺什么 | [VII 四个无限集合](graph-models.md)区分指定直线与最坏剩余类。[IX 格与谱](graph-lattices.md)给出临界尺度的极限，[X 非负反例](graph-critical.md)说明为何不能直接扔掉负部。 |
 | 能否恢复总质量 | [VIII 稀疏素数表](graph-sparse.md)用少量大素数层恢复平方。[XI 素数商](graph-prime-edges.md)只允许商为素数。[XII 立方体](graph-boxes.md)把高阶一致性传给典型的长同余列。 |
 | 和或差偏移后能数到多少真素数 | [指定因子的偶模数](../Goldbach_TwinPrimes/graph-prime-shifts.md)上不删可逆类。[三因子情形](../Goldbach_TwinPrimes/graph-three-primes.md)算出三素数主项。[滑动窗口](../Goldbach_TwinPrimes/graph-typical.md)允许典型的任意两类。 |
-| 能否事先点名辅助素数 | [固定小倍数](../Goldbach_TwinPrimes/graph-fixed-shifts.md)在较高模数上允许直接取二。[对数幂窗口](../Goldbach_TwinPrimes/graph-log-shifts.md)降低模数门槛，给出许多有利的辅助素数。两篇的偏移都非零。 |
+| 能否事先点名辅助素数 | [固定小倍数](../Goldbach_TwinPrimes/graph-fixed-shifts.md)在较高模数上允许直接取二。[对数幂窗口](../Goldbach_TwinPrimes/graph-log-shifts.md)降低模数门槛，给出许多有利的辅助素数。[零点密度与短块](../Goldbach_TwinPrimes/graph-zero-density.md)进一步把所需的总窗口尺度降至 $X^{2/15+\epsilon}$。三篇的偏移都非零。 |
 | EH 还要检验什么 | [剩余函数](../Elliott–Halberstam/graph-pins.md)、[列内配对](../Elliott–Halberstam/graph-dispersion.md)、[零点提升](../Elliott–Halberstam/graph-zero-lifts.md)给出三种检验。[偶模数素数商](../Elliott–Halberstam/graph-prime-test.md)及[少数邻居](../Elliott–Halberstam/graph-neighbours.md)给出同指数等价条件。[短位移](../Elliott–Halberstam/graph-short-tests.md)得到单侧充分条件，保留异常起点。 |
 
 [复算附录及四份程序](graph-checks.md)列出有限恒等式、谱的数值对照和真素数计数，包含出现空类的例子。
