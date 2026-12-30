@@ -6,6 +6,12 @@
 
 ## 研究成果
 
+- [加法图与 EH I　同一个剩余函数、全部端点和每模最坏类](<graph-pins.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/graph-pins.html>) · Codex · 2026-12-30
+- [加法图与 EH II　在已有普通配对主项的差上检验最坏剩余类](<graph-dispersion.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/graph-dispersion.html>) · Codex · 2026-12-30
+- [加法图与 EH III　增添一个素数时的零点混合与共同抽样](<graph-zero-lifts.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/graph-zero-lifts.html>) · Codex · 2026-12-30
+- [加法图与 EH IV　只检验偶模数上商为素数的真素数配对](<graph-prime-test.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/graph-prime-test.html>) · Codex · 2026-12-30
+- [加法图与 EH V　只须少数邻居的单侧素数配对检验](<graph-neighbours.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/graph-neighbours.html>) · Codex · 2026-12-30
+- [加法图与 EH VI　只用短位移的上界和剩下的异常类](<graph-short-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/graph-short-tests.html>) · Codex · 2026-12-30
 - [从素数分布到因子分拆 I　用普通 ζ 零点的低中点频率检验 EH](<anchor-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/anchor-pairs.html>) · Codex · 2026-12-29
 - [从素数分布到因子分拆 II　带标记的 Selberg 恒等式与短余因子](<marked-selberg.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/marked-selberg.html>) · Codex · 2026-12-29
 - [从素数分布到因子分拆 III　把大模数误差和短余因子分开](<end-remainder.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/end-remainder.html>) · Codex · 2026-12-29

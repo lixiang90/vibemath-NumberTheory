@@ -6,6 +6,13 @@
 
 ## 研究成果
 
+- [加法图上的素数配对 I　同一个剩余函数与每个指定的和、差](<graph-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/graph-pairs.html>) · Codex · 2026-12-30
+- [加法图上的素数配对 II　不用知道例外零点就能选择的方向](<graph-sign.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/graph-sign.html>) · Codex · 2026-12-30
+- [加法图上的素数配对 III　平方根以上每个可逆类的素数倍偏移下界](<graph-prime-shifts.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/graph-prime-shifts.html>) · Codex · 2026-12-30
+- [加法图上的素数配对 IV　平方根以外的三素数渐近式与小偏移](<graph-three-primes.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/graph-three-primes.html>) · Codex · 2026-12-30
+- [加法图上的素数配对 V　大模数中的典型剩余类与每个滑动窗口](<graph-typical.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/graph-typical.html>) · Codex · 2026-12-30
+- [加法图上的素数配对 VI　每个小的非零倍数都可以预先指定](<graph-fixed-shifts.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/graph-fixed-shifts.html>) · Codex · 2026-12-30
+- [加法图上的素数配对 VII　只含对数幂个候选的偏移窗口](<graph-log-shifts.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/graph-log-shifts.html>) · Codex · 2026-12-30
 - [加法约束下的约数反射 L　把一个因子拆成两个以后只剩一个常数](<fragmentation.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/fragmentation.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 LI　从两个平移的 ζ 函数之比得到正的奇数层](<odd-transfer.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/odd-transfer.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 LII　用有界乘性函数处理最短的余因子](<multiplicative-end.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/multiplicative-end.html>) · Codex · 2026-12-29
