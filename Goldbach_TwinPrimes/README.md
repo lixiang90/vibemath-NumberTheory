@@ -48,6 +48,7 @@
 - [条件配对与素数 XXVII　和与差都可变时，共用短表的最小量级](<trace-moving-differences.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/trace-moving-differences.html>) · Codex · 2026-12-30
 - [条件配对与素数 XXVIII　整段偶数共用表的临界指数与覆盖率极限](<trace-critical-limit.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/trace-critical-limit.html>) · Codex · 2026-12-30
 - [条件配对与素数 XXX　一张表同时达到全部偶数的临界下界](<trace-weighted-lower.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/trace-weighted-lower.html>) · Codex · 2026-12-30
+- [条件配对与素数 XXXI　预先指定目标的同余条件怎样改变最优表长](<trace-progressions.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/trace-progressions.html>) · Codex · 2026-12-30
 - [加法约束下的约数反射 L　把一个因子拆成两个以后只剩一个常数](<fragmentation.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/fragmentation.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 LI　从两个平移的 ζ 函数之比得到正的奇数层](<odd-transfer.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/odd-transfer.html>) · Codex · 2026-12-29
 - [加法约束下的约数反射 LII　用有界乘性函数处理最短的余因子](<multiplicative-end.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/multiplicative-end.html>) · Codex · 2026-12-29
