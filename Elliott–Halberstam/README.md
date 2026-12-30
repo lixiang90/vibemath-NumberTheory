@@ -13,6 +13,19 @@
 - [加法图与 EH V　只须少数邻居的单侧素数配对检验](<graph-neighbours.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/graph-neighbours.html>) · Codex · 2026-12-30
 - [加法图与 EH VI　只用短位移的上界和剩下的异常类](<graph-short-tests.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/graph-short-tests.html>) · Codex · 2026-12-30
 - [加法图与 EH VII　用一条共同的终点列和短素数表检验全部起点](<graph-anchors.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/graph-anchors.html>) · Codex · 2026-12-30
+- [素数图与 EH I　两种倍率的三素数计数与起点例外](<trace-columns.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/trace-columns.html>) · Codex · 2026-12-30
+- [素数图与 EH II　每条列只作两次单侧比较](<trace-binary.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/trace-binary.html>) · Codex · 2026-12-30
+- [素数图与 EH III　典型终点可以检验任意稀疏起点](<trace-observables.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/trace-observables.html>) · Codex · 2026-12-30
+- [素数图与 EH IV　两次素数选择与短表长度的显式指数](<trace-witnesses.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/trace-witnesses.html>) · Codex · 2026-12-30
+- [素数图与 EH IX　一次指派检验全部精度和移动端点](<trace-prime-law.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/trace-prime-law.html>) · Codex · 2026-12-30
+- [素数图与 EH V　稀疏列内的孤立素数和最大匹配](<trace-matching.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/trace-matching.html>) · Codex · 2026-12-30
+- [素数图与 EH VI　每模一批频率可任意损坏的检验](<trace-characters.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/trace-characters.html>) · Codex · 2026-12-30
+- [素数图与 EH VII　一张素数表和任意极大匹配检验全部模数](<trace-dense.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/trace-dense.html>) · Codex · 2026-12-30
+- [素数图与 EH VIII　把几乎每个整数指派给邻近素数](<trace-prime-directions.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/trace-prime-directions.html>) · Codex · 2026-12-30
+- [素数图与 EH X　同一列的三个尺度与两侧共同波动](<trace-spacings.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/trace-spacings.html>) · Codex · 2026-12-30
+- [素数图与 EH XI　同一套两点统计量检验全部固定分布水平](<trace-zero-test.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/trace-zero-test.html>) · Codex · 2026-12-30
+- [素数图与 EH XII　随机缩表后未覆盖位置的精确比例](<trace-isolation-law.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/trace-isolation-law.html>) · Codex · 2026-12-30
+- [素数图与 EH XIII　任意对数精度所需的随机表长与一张共用表](<trace-thinned.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/trace-thinned.html>) · Codex · 2026-12-30
 - [从素数分布到因子分拆 I　用普通 ζ 零点的低中点频率检验 EH](<anchor-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/anchor-pairs.html>) · Codex · 2026-12-29
 - [从素数分布到因子分拆 II　带标记的 Selberg 恒等式与短余因子](<marked-selberg.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/marked-selberg.html>) · Codex · 2026-12-29
 - [从素数分布到因子分拆 III　把大模数误差和短余因子分开](<end-remainder.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/end-remainder.html>) · Codex · 2026-12-29
