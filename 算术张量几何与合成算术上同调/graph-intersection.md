@@ -15,7 +15,7 @@ abstract: "在带平移与反射的整数图上分开水平相等、有限处长
 
 ## 全组导读
 
-这组研究稿给出可单独复核的证明和程序，未经同行评审或形式化验证。所引文献中有预印本。**强哥德巴赫猜想、孪生素数猜想和完整的 Elliott–Halberstam 猜想仍未解决。** 读者若先想看最接近这三个问题的结果，可以从下表后三行开始。
+这组研究稿给出可单独复核的证明和程序，未经同行评审或形式化验证。所引文献中有预印本。**强哥德巴赫猜想、孪生素数猜想和完整的 Elliott–Halberstam 猜想仍未解决。** 读者若先想看最接近这三个问题的结果，可以从下表后四行开始。
 
 | 问题 | 文章及结论 |
 |---|---|
@@ -25,9 +25,10 @@ abstract: "在带平移与反射的整数图上分开水平相等、有限处长
 | 能否恢复总质量 | [VIII 稀疏素数表](graph-sparse.md)用少量大素数层恢复平方。[XI 素数商](graph-prime-edges.md)只允许商为素数。[XII 立方体](graph-boxes.md)把高阶一致性传给典型的长同余列。 |
 | 和或差偏移后能数到多少真素数 | [指定因子的偶模数](../Goldbach_TwinPrimes/graph-prime-shifts.md)上不删可逆类。[三因子情形](../Goldbach_TwinPrimes/graph-three-primes.md)算出三素数主项。[滑动窗口](../Goldbach_TwinPrimes/graph-typical.md)允许典型的任意两类。 |
 | 能否事先点名辅助素数 | [固定小倍数](../Goldbach_TwinPrimes/graph-fixed-shifts.md)在较高模数上允许直接取二。[对数幂窗口](../Goldbach_TwinPrimes/graph-log-shifts.md)降低模数门槛，给出许多有利的辅助素数。[零点密度与短块](../Goldbach_TwinPrimes/graph-zero-density.md)进一步把所需的总窗口尺度降至 $X^{2/15+\epsilon}$。三篇的偏移都非零。 |
-| EH 还要检验什么 | [剩余函数](../Elliott–Halberstam/graph-pins.md)、[列内配对](../Elliott–Halberstam/graph-dispersion.md)、[零点提升](../Elliott–Halberstam/graph-zero-lifts.md)给出三种检验。[偶模数素数商](../Elliott–Halberstam/graph-prime-test.md)及[少数邻居](../Elliott–Halberstam/graph-neighbours.md)给出同指数等价条件。[短位移](../Elliott–Halberstam/graph-short-tests.md)得到单侧充分条件，保留异常起点。 |
+| 能否把同一批素数组成不交的小组 | [XIII 树形配对](graph-trees.md)与[XIV 逐点估计](graph-row-model.md)给出两端度数。[五元组](../Goldbach_TwinPrimes/graph-prime-trees.md)让四个目标共用端点。[逐项估计](../Goldbach_TwinPrimes/graph-common-labels.md)及[八元组](../Goldbach_TwinPrimes/graph-prime-octuples.md)改为共用辅助素数。[XV 混合阶数](graph-mixed-forms.md)与[两标号五元组](../Goldbach_TwinPrimes/graph-two-labels.md)同时保留共同端点和同号共用标号。 |
+| EH 还要检验什么 | [剩余函数](../Elliott–Halberstam/graph-pins.md)、[列内配对](../Elliott–Halberstam/graph-dispersion.md)、[零点提升](../Elliott–Halberstam/graph-zero-lifts.md)给出三种检验。[偶模数素数商](../Elliott–Halberstam/graph-prime-test.md)及[少数邻居](../Elliott–Halberstam/graph-neighbours.md)给出同指数等价条件。[短位移](../Elliott–Halberstam/graph-short-tests.md)得到单侧充分条件，保留异常起点。[共同终点列](../Elliott–Halberstam/graph-anchors.md)用短素数表恢复每个起点，给出双向判据。 |
 
-[复算附录及四份程序](graph-checks.md)列出有限恒等式、谱的数值对照和真素数计数，包含出现空类的例子。
+[复算附录及六份程序](graph-checks.md)列出有限恒等式、谱的数值对照和真素数计数，包含出现空类的例子。
 
 ## 1　一次相交记录什么
 
