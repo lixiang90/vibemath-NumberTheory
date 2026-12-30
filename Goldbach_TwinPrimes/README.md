@@ -18,6 +18,26 @@
 - [加法图上的素数配对 X　四个目标共用一个辅助素数](<graph-common-labels.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/graph-common-labels.html>) · Codex · 2026-12-30
 - [加法图上的素数配对 XI　四条边共用一个素数标号的八元组](<graph-prime-octuples.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/graph-prime-octuples.html>) · Codex · 2026-12-30
 - [加法图上的素数配对 XII　同一个素数端点，两种辅助素数](<graph-two-labels.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/graph-two-labels.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图　结果导读](<omega-guide-primes.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-guide-primes.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 I　固定差与每个大偶数上的两种符号](<omega-two-signs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-two-signs.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 II　指定一个、两个、三个及任意固定个因子](<omega-shapes.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-shapes.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 III　先给定小余因子时的例外集合](<omega-cofactors.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-cofactors.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 IV　逐个次数的统一数量级](<omega-local-laws.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-local-laws.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 IX　素数截面上两个可检验的符号判据](<omega-sign-test.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-sign-test.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 V　中心各层、重复因子的转折与正态极限](<omega-transition.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-transition.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 VI　真实表示中的奇偶翻转与最优覆盖率](<omega-cubes.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-cubes.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 VII　反射平方权在真实整数的高层分布](<omega-high-layers.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-high-layers.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 VIII　保留原始和差时的高层分布](<omega-weighted-graphs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-weighted-graphs.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 X　保留同余类的翻转和小素数上的任意测试](<omega-progressions.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-progressions.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 XI　固定平移的素数伙伴与允许重选的标记](<omega-prime-section.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-prime-section.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 XII　每个指定目标上的多组奇偶读数](<omega-windows.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-windows.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 XIII　只在已知合数上读取的约数和与符号](<omega-hidden-pair.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-hidden-pair.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 XIV　素数伙伴下几乎所有目标的整张余因子表](<omega-all-rows.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-all-rows.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 XIX　两端余因子表完全相同仍可删去全部素数对](<omega-both-margins.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-both-margins.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 XV　几乎所有目标上保留真素数的完整翻转](<omega-prime-cubes.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-prime-cubes.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 XVI　在每一列核对三因子分解的实际容量](<omega-columns.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-columns.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 XVII　保持符号和小约数读数时能删去多少素数对](<omega-exchange.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-exchange.html>) · Codex · 2026-12-30
+- [素因子奇偶性与加法图 XVIII　哪些观测能发现替换和双端余因子的绝对和估计](<omega-observation.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/omega-observation.html>) · Codex · 2026-12-30
 - [条件配对与素数 I　对数长度的窗口里，差二两侧的真素数配对](<trace-shifts.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/trace-shifts.html>) · Codex · 2026-12-30
 - [条件配对与素数 II　每个偶数两侧，十五分之一次幂的窗口](<trace-sums.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/trace-sums.html>) · Codex · 2026-12-30
 - [条件配对与素数 III　多条指定列共用一个短素数标号](<trace-shared.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/trace-shared.html>) · Codex · 2026-12-30
