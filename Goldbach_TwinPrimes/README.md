@@ -6,6 +6,10 @@
 
 ## 研究成果
 
+- [加法图上的次数分离 I　原窄带中三、四、五因子的联合计数](<degree-original.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/degree-original.html>) · Codex · 2026-12-31
+- [加法图上的次数分离 II　六种素因子安排共用同一条直线](<degree-six.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/degree-six.html>) · Codex · 2026-12-31
+- [加法图上的次数分离 III　逐个目标排除五因子项与一个奇偶性判据](<degree-fixed.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/degree-fixed.html>) · Codex · 2026-12-31
+- [加法图上的次数分离 IV　只检验双端合数的素数对判据](<degree-transfer.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/degree-transfer.html>) · Codex · 2026-12-31
 - [双端合数联合交数的应用 I　要观察多少个双合数角](<joint-strip.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/joint-strip.html>) · Codex · 2026-12-31
 - [双端合数联合交数的应用 II　指定目标上三个与三至五个素因子的配对](<joint-fixed.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/joint-fixed.html>) · Codex · 2026-12-31
 - [双端合数联合交数的应用 III　从阻止删尽到发现每一次替换](<joint-endpoint.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/joint-endpoint.html>) · Codex · 2026-12-31
