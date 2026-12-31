@@ -6,6 +6,11 @@
 
 ## 研究成果
 
+- [合数次数的稀疏检验 I　因子单纯形的复参数公式](<sparse-kernel.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/sparse-kernel.html>) · Codex · 2026-12-31
+- [合数次数的稀疏检验 II　等比筛限上的奇偶性判别](<sparse-sampling.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/sparse-sampling.html>) · Codex · 2026-12-31
+- [合数次数的稀疏检验 III　漏掉的振荡与临界误差](<sparse-edge.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/sparse-edge.html>) · Codex · 2026-12-31
+- [合数次数的稀疏检验 IV　逐个目标上的条件次数分布](<sparse-marks.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/sparse-marks.html>) · Codex · 2026-12-31
+- [合数次数的稀疏检验 V　十五条边的整数界与四张实际计数表](<sparse-checks.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/sparse-checks.html>) · Codex · 2026-12-31
 - [双端合数的次数分离 I　从同一格的两个表示到两条素数差](<degree-correlation.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/degree-correlation.html>) · Codex · 2026-12-31
 - [双端合数的次数分离 II　两端标记同时固定的联合表二阶矩](<degree-moment.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/degree-moment.html>) · Codex · 2026-12-31
 - [双端合数的次数分离 III　联合表何时能逐格预测](<degree-transition.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/degree-transition.html>) · Codex · 2026-12-31
