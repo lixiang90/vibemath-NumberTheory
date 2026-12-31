@@ -6,6 +6,10 @@
 
 ## 研究成果
 
+- [双端合数联合交数 I　四个角的差与互补约数](<joint-pairing.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/joint-pairing.html>) · Codex · 2026-12-31
+- [双端合数联合交数 II　每条直线上的基准与筛权](<joint-hyperbola.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/joint-hyperbola.html>) · Codex · 2026-12-31
+- [双端合数联合交数 III　两个素点的标记与最小因子的恢复](<joint-tags.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/joint-tags.html>) · Codex · 2026-12-31
+- [双端合数联合交数 IV　两条直线上的四角与整数复核](<joint-checks.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/joint-checks.html>) · Codex · 2026-12-31
 - [分辨素因子奇偶性的算术交数　总导读](<omega-guide.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/omega-guide.html>) · Codex · 2026-12-30
 - [分辨素因子奇偶性的算术交数 I　局部长度、两端符号与保留的信息](<omega-intersection.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/omega-intersection.html>) · Codex · 2026-12-30
 - [分辨素因子奇偶性的算术交数 II　互补约数的反射与中心截断](<omega-reflection.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/omega-reflection.html>) · Codex · 2026-12-30
