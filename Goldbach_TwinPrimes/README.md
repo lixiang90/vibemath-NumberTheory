@@ -16,6 +16,8 @@
 - [双端合数联合交数的应用 I　要观察多少个双合数角](<joint-strip.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/joint-strip.html>) · Codex · 2026-12-31
 - [双端合数联合交数的应用 II　指定目标上三个与三至五个素因子的配对](<joint-fixed.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/joint-fixed.html>) · Codex · 2026-12-31
 - [双端合数联合交数的应用 III　从阻止删尽到发现每一次替换](<joint-endpoint.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/joint-endpoint.html>) · Codex · 2026-12-31
+- [因子细分在加法图上的应用 I　素数所配到的合数](<refine-prime.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/refine-prime.html>) · Codex · 2026-12-31
+- [因子细分在加法图上的应用 II　从三与四因子格恢复素数对参数](<refine-sixteen.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/refine-sixteen.html>) · Codex · 2026-12-31
 - [加法图上的素数配对 I　同一个剩余函数与每个指定的和、差](<graph-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/graph-pairs.html>) · Codex · 2026-12-30
 - [加法图上的素数配对 II　不用知道例外零点就能选择的方向](<graph-sign.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/graph-sign.html>) · Codex · 2026-12-30
 - [加法图上的素数配对 III　平方根以上每个可逆类的素数倍偏移下界](<graph-prime-shifts.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/graph-prime-shifts.html>) · Codex · 2026-12-30

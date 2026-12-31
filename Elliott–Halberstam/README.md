@@ -6,6 +6,8 @@
 
 ## 研究成果
 
+- [从等差数列分布到因子细分　需要哪些 EH 型输入](<refine-distribution.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/refine-distribution.html>) · Codex · 2026-12-31
+- [四点替换的逆向判据　哪些模数必须出现分布误差](<refine-obstruction.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/refine-obstruction.html>) · Codex · 2026-12-31
 - [加法图与 EH I　同一个剩余函数、全部端点和每模最坏类](<graph-pins.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/graph-pins.html>) · Codex · 2026-12-30
 - [加法图与 EH II　在已有普通配对主项的差上检验最坏剩余类](<graph-dispersion.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/graph-dispersion.html>) · Codex · 2026-12-30
 - [加法图与 EH III　增添一个素数时的零点混合与共同抽样](<graph-zero-lifts.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/graph-zero-lifts.html>) · Codex · 2026-12-30
