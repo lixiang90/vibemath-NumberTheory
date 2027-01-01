@@ -6,6 +6,9 @@
 
 ## 研究成果
 
+- [带符号的剩余类 I　非互素类的主项和小模数](<signed-local.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/signed-local.html>) · Codex · 2027-01-01
+- [带符号的剩余类 II　每条直线上的模数分段平方和](<signed-matrix.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/signed-matrix.html>) · Codex · 2027-01-01
+- [带符号的剩余类 III　从模一到区间上端的最大平方和](<signed-maximal.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/signed-maximal.html>) · Codex · 2027-01-01
 - [合数权的指定剩余类 I　从半水平到随筛限增长的模数](<bridge-level.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/bridge-level.html>) · Codex · 2027-01-01
 - [合数权的指定剩余类 II　本原导子、坏位移和差二的逆向判据](<bridge-inverse.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/bridge-inverse.html>) · Codex · 2027-01-01
 - [从等差数列分布到因子细分　需要哪些 EH 型输入](<refine-distribution.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/refine-distribution.html>) · Codex · 2026-12-31
