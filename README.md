@@ -16,6 +16,7 @@
 | [数域的广义黎曼猜想](ERH/) | [阅读该领域](https://lixiang90.github.io/vibemath-NumberTheory/ERH/) |
 | [超越数论](transcendental-number-theory/) | [阅读该领域](https://lixiang90.github.io/vibemath-NumberTheory/transcendental-number-theory/) |
 | [算术张量几何与合成算术上同调](%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/) | [阅读该领域](https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/) |
+| [算术张量理论扩展](%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E7%90%86%E8%AE%BA%E6%89%A9%E5%B1%95/) | [阅读该领域](https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E7%90%86%E8%AE%BA%E6%89%A9%E5%B1%95/) |
 <!-- topics:end -->
 
 每个领域的目录分别列出研究成果和排版示例。点击题名即可阅读全文。
