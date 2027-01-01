@@ -124,4 +124,4 @@ $$
 
 还要区别三件事。第一，谱投影在迹闭包中，未必是紧时间平均。第二，若有多个独立谱方向同时开放，式 (2) 经常失败，甚至两条相邻边各用不同正交谱块便失败。这排除了**指定交数度量**的局部对称性，未排除另外的度量或参数化。第三，[第 XXVIII 篇](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XXVIII/README.md)从给定的纯 Shimura 数据出发研究塔的上同调和 Hecke 作用。本文从交数筛选可作输入的域。即使给它输入 (3)，也还缺一张比较映射，把所得塔上同调与出发时的算术张量曲线谱块对上。
 
-[研究导读](overview.md) · [计算和边界](checks.md)
+[标准阿贝尔簇上的外幂](abelian-periods.md) · [研究导读](overview.md) · [计算和边界](checks.md)

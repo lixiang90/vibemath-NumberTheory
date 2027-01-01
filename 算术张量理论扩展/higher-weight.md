@@ -202,4 +202,4 @@ $$
 
 不能将任意切片上的高权实现都视为最小秩实现。下一篇用四点图给出可从两条长度二的路径直接算出的障碍，并证明一个例子的真实最小秩。
 
-[代数底空间](algebraic-bases.md) · [四点的秩缺口](hodge-gap.md) · [权一实现](period-maps.md) · [对称域与 Shimura 数据](shimura.md) · [研究导读](overview.md)
+[通用阿贝尔簇](abelian-periods.md) · [代数底空间](algebraic-bases.md) · [四点的秩缺口](hodge-gap.md) · [权一实现](period-maps.md) · [对称域与 Shimura 数据](shimura.md) · [研究导读](overview.md)

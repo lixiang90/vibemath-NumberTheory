@@ -1,5 +1,5 @@
 """Exact tests for determinants.md, period-maps.md, spectral-periods.md,
-and rational-forms.md. Python 3.11+ and SymPy. No network or inputs.
+rational-forms.md and abelian-periods.md. Python 3.11+ and SymPy.
 """
 from itertools import combinations, permutations, product
 from random import Random
@@ -157,9 +157,65 @@ def other_frames():
     print("K5 rank two: scaled five-cycle real parts {0:12, 2:12}, required 1")
 
 
+def standard_abelian():
+    # Complex representation of H. The opposite eigenspace of a right
+    # quadratic action has the transposed graph variable in dual bases.
+    i, j = diag(I, -I), Matrix([[0, 1], [-1, 0]])
+    k = i*j
+    rng = Random(37)
+
+    def random_block():
+        return sum((rng.randint(-2, 2)*v for v in (eye(2), i, j, k)), zeros(2))
+
+    for _ in range(12):
+        blocks = [random_block() for _ in range(3)]
+        A, B, C = blocks
+        x, y, z = [rng.randint(1, 6) for _ in range(3)]
+        # Edges oriented as 1->2, 2->3, 3->1.
+        X = Matrix.vstack(Matrix.hstack(x*eye(2), A.H, C),
+                          Matrix.hstack(A, y*eye(2), B.H),
+                          Matrix.hstack(C.H, B, z*eye(2)))
+        moore = x*y*z - x*B.det() - y*C.det() - z*A.det() + (C*B*A).trace()
+        assert expand(X.det()-moore**2) == 0
+        S = diag(i, i, i) + 2*eye(6)
+        Z, T = S, S + X
+        # -psi pairs two opposite graph frames.
+        psi = zeros(12)
+        psi[:6, 6:], psi[6:, :6] = -eye(6), eye(6)
+        frame = lambda M: Matrix.vstack(M, eye(6))
+        plus = (frame(Z).T*psi*frame(T.T)).det()
+        minus = (frame(Z.T).T*psi*frame(T)).det()
+        assert expand(plus+minus - 2*moore**2) == 0
+
+    # Over the first quaternionic coordinate the outer conjugation
+    # exchanges the two idempotents and inverts the circle parameter.
+    u = symbols("u", nonzero=True)
+    E = (eye(2)+I*i)/2
+    assert E*E == E and j*E.T*j.inv() == eye(2)-E
+    singular = eye(2)+(u-1)*E
+    opposite = eye(2)+(1/u-1)*(eye(2)-E)
+    assert (opposite*singular.inv()-eye(2)/u).applyfunc(simplify) == zeros(2)
+    # Commutators of upper and lower Hermitian translations give all
+    # 36 real quaternion-matrix coordinates, already after complexification.
+    hs = []
+    for a in range(3):
+        H = zeros(6)
+        H[2*a:2*a+2, 2*a:2*a+2] = eye(2)
+        hs.append(H)
+    for a, b in combinations(range(3), 2):
+        for v in (eye(2), i, j, k):
+            H = zeros(6)
+            H[2*a:2*a+2, 2*b:2*b+2] = v
+            H[2*b:2*b+2, 2*a:2*a+2] = v.H
+            hs.append(H)
+    assert Matrix([list(A*B) for A, B in product(hs, repeat=2)]).to_DM().rank() == 36
+    print("Abelian exterior powers: 12 pairings, circle weight -1, Lie bracket span 36")
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run with assertions enabled")
     symbolic()
     rational_examples()
     other_frames()
+    standard_abelian()
