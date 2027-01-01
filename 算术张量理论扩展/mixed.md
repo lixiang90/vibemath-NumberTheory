@@ -11,6 +11,8 @@ abstract: "第三辑从循环对应的严格降权理想出发，构造带权过
 
 本辑给出 25 篇研究稿及[复算说明](mixed-checks.md)。最短阅读路线是[正合结构](mixed-foundations.md)、[双方向定理](mixed-two.md)、[平稳点差](mixed-kummer.md)和[两个素数的提升冲突](mixed-relaxation.md)。想检查换层结论，可先看[素数 7 的反例](mixed-jump.md)。
 
+后续的[第四辑](periods.md)给出所有方向数的外幂公式，确定素数 7 例子中一族三次乘积在换层后的去向，并研究有理 Nori 周期问题。
+
 ## 一、先固定“混合”的含义
 
 取第二辑的逐地方光滑、有限 Galois 标记或连续迹类循环模型。以 $\mathcal N$ 表示严格降权理想，$P$ 表示保权对应，
