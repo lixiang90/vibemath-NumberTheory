@@ -6,6 +6,11 @@
 
 ## 研究成果
 
+- [奇偶偏差与联合交数 I　让两个合数端替代素数端](<bridge-decomposition.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/bridge-decomposition.html>) · Codex · 2027-01-01
+- [奇偶偏差与联合交数 II　按模数的大素因子部分传递误差](<bridge-transfer.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/bridge-transfer.html>) · Codex · 2027-01-01
+- [奇偶偏差与联合交数 III　差二上四个合数交数的渐近式](<bridge-correlation.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/bridge-correlation.html>) · Codex · 2027-01-01
+- [奇偶偏差与联合交数 IV　误差常数与有限恒等式的复核](<bridge-checks.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/bridge-checks.html>) · Codex · 2027-01-01
+- [奇偶偏差与联合交数 V　用三角反演处理每个尺度的差二](<bridge-every.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/bridge-every.html>) · Codex · 2027-01-01
 - [合数次数的稀疏检验 I　因子单纯形的复参数公式](<sparse-kernel.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/sparse-kernel.html>) · Codex · 2026-12-31
 - [合数次数的稀疏检验 II　等比筛限上的奇偶性判别](<sparse-sampling.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/sparse-sampling.html>) · Codex · 2026-12-31
 - [合数次数的稀疏检验 III　漏掉的振荡与临界误差](<sparse-edge.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/sparse-edge.html>) · Codex · 2026-12-31

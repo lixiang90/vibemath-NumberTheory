@@ -6,6 +6,8 @@
 
 ## 研究成果
 
+- [合数交数在加法图上的应用 I　差二及指定三与四因子格](<bridge-twins.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/bridge-twins.html>) · Codex · 2027-01-01
+- [合数交数在加法图上的应用 II　每个短区间里的偶数和](<bridge-goldbach.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/bridge-goldbach.html>) · Codex · 2027-01-01
 - [加法图上的次数分离 I　原窄带中三、四、五因子的联合计数](<degree-original.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/degree-original.html>) · Codex · 2026-12-31
 - [加法图上的次数分离 II　六种素因子安排共用同一条直线](<degree-six.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/degree-six.html>) · Codex · 2026-12-31
 - [加法图上的次数分离 III　逐个目标排除五因子项与一个奇偶性判据](<degree-fixed.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/degree-fixed.html>) · Codex · 2026-12-31
