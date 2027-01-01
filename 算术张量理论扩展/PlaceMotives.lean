@@ -318,4 +318,65 @@ theorem samePartition (b : I → B) (c : I → C)
 
 end Partition
 
+section Marked
+
+/-- Finite reconstruction on one line after crossing the boundary of the support. -/
+theorem differenceInverse {A : Type*} [AddCommGroup A] (f : ℕ → A) (N : ℕ)
+    (outside : f N = 0) :
+    (∑ j ∈ Finset.range N, (f j - f (j + 1))) = f 0 := by
+  have h (n : ℕ) :
+      (∑ j ∈ Finset.range n, (f j - f (j + 1))) = f 0 - f n := by
+    induction n with
+    | zero => simp
+    | succ n ih => rw [Finset.sum_range_succ, ih, sub_add_sub_cancel]
+  rw [h, outside, sub_zero]
+
+/-- A product of commuting differences kills a competitor as soon as one shift
+fixes it. The other factors are allowed to be arbitrary commuting operators. -/
+theorem killCompetitor {R : Type*} [Ring R] (z S : R)
+    (ops : List R) (fix : S * z = z) (member : 1 - S ∈ ops)
+    (comm : ∀ x ∈ ops, x * S = S * x) : ops.prod * z = 0 := by
+  induction ops with
+  | nil => simp at member
+  | cons x xs ih =>
+    rw [List.prod_cons, mul_assoc]
+    rcases List.mem_cons.mp member with h | h
+    · have stable (L : List R) (c : ∀ y ∈ L, y * S = S * y) :
+          S * (L.prod * z) = L.prod * z := by
+        induction L with
+        | nil => simpa using fix
+        | cons y ys hy =>
+          rw [List.prod_cons, mul_assoc, ← mul_assoc S y,
+              ← c y (by simp), mul_assoc, hy (fun u hu => c u (by simp [hu]))]
+      rw [← h, sub_mul, one_mul, stable xs (fun y hy => comm y (by simp [hy])),
+          sub_self]
+    · rw [ih h (fun y hy => comm y (by simp [hy])), mul_zero]
+
+/-- Each pair records the positive weight drop and the number of directly
+transmitted coordinates of that layer. -/
+theorem groupBudget (layers : List (ℕ × ℕ)) (horizontal vertical : ℕ)
+    (bound : ∀ p ∈ layers, 1 ≤ p.1 ∧ p.2 ≤ p.1)
+    (total : (layers.map Prod.fst).sum = horizontal + vertical) :
+    layers.length + (layers.map (fun p => p.2 - 1)).sum ≤ horizontal + vertical := by
+  rw [← total]
+  clear total
+  induction layers with
+  | nil => simp
+  | cons x xs ih =>
+    have hx := bound x (by simp)
+    have h := ih (fun y hy => bound y (by simp [hy]))
+    simp only [List.length_cons, List.map_cons, List.sum_cons]
+    omega
+
+/-- Degree accounting forces a connected full horizontal output to be a tree.
+A vertical leg costs +1 in weight despite contributing -1 to degree minus two. -/
+theorem treeBalance (edges vertices external vertical cycles drop : ℕ)
+    (euler : edges + 1 = vertices + cycles)
+    (degrees : drop + 2 * vertices = 2 * edges + external + 2 * vertical)
+    (budget : drop + 2 ≤ external) :
+    cycles = 0 ∧ vertical = 0 ∧ drop + 2 = external := by
+  omega
+
+end Marked
+
 end PlaceMotives
