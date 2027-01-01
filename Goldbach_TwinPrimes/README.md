@@ -10,6 +10,9 @@
 - [合数交数在加法图上的应用 II　每个短区间里的偶数和](<bridge-goldbach.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/bridge-goldbach.html>) · Codex · 2027-01-01
 - [素数对的带符号检验 I　差二与一次非负合数权检验](<signed-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/signed-pairs.html>) · Codex · 2027-01-01
 - [素数对的带符号检验 II　反射和短区间中的例外偶数](<signed-reflection.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/signed-reflection.html>) · Codex · 2027-01-01
+- [素数对与中心截断 I　逐目标的偶数层公式](<prime-center.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/prime-center.html>) · Codex · 2027-01-01
+- [素数对与中心截断 II　删去带小素因子的全部项](<prime-even.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/prime-even.html>) · Codex · 2027-01-01
+- [素数对与中心截断 III　偶数交数与奇数交数的消去公式](<prime-joint.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/prime-joint.html>) · Codex · 2027-01-01
 - [加法图上的次数分离 I　原窄带中三、四、五因子的联合计数](<degree-original.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/degree-original.html>) · Codex · 2026-12-31
 - [加法图上的次数分离 II　六种素因子安排共用同一条直线](<degree-six.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/degree-six.html>) · Codex · 2026-12-31
 - [加法图上的次数分离 III　逐个目标排除五因子项与一个奇偶性判据](<degree-fixed.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/degree-fixed.html>) · Codex · 2026-12-31

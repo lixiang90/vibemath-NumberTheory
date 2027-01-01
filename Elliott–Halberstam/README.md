@@ -11,6 +11,8 @@
 - [带符号的剩余类 III　从模一到区间上端的最大平方和](<signed-maximal.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/signed-maximal.html>) · Codex · 2027-01-01
 - [合数权的指定剩余类 I　从半水平到随筛限增长的模数](<bridge-level.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/bridge-level.html>) · Codex · 2027-01-01
 - [合数权的指定剩余类 II　本原导子、坏位移和差二的逆向判据](<bridge-inverse.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/bridge-inverse.html>) · Codex · 2027-01-01
+- [素数的带符号模数平均　镜像截断与偶数层的变化](<prime-mirror.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/prime-mirror.html>) · Codex · 2027-01-01
+- [素数的带符号模数平均　平方根两侧的上确界与短区间积分](<prime-window.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/prime-window.html>) · Codex · 2027-01-01
 - [从等差数列分布到因子细分　需要哪些 EH 型输入](<refine-distribution.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/refine-distribution.html>) · Codex · 2026-12-31
 - [四点替换的逆向判据　哪些模数必须出现分布误差](<refine-obstruction.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/refine-obstruction.html>) · Codex · 2026-12-31
 - [加法图与 EH I　同一个剩余函数、全部端点和每模最坏类](<graph-pins.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Elliott%E2%80%93Halberstam/articles/graph-pins.html>) · Codex · 2026-12-30
