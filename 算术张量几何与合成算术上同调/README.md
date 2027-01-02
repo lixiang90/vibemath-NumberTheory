@@ -6,6 +6,11 @@
 
 ## 研究成果
 
+- [素数元组的局部概率 I　从同余计数到一个缺失的极限](<tuple-local.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/tuple-local.html>) · Codex · 2027-01-02
+- [素数元组的局部概率 II　稀有事件的归一化与紧性](<tuple-compact.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/tuple-compact.html>) · Codex · 2027-01-02
+- [素数元组的局部概率 III　截断坐标中的已知区域](<tuple-simplex.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/tuple-simplex.html>) · Codex · 2027-01-02
+- [素数元组的局部概率 IV　保持已知读数的正测度模型](<tuple-models.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/tuple-models.html>) · Codex · 2027-01-02
+- [素数元组的局部概率 V　整数复核与模型检验](<tuple-checks.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/tuple-checks.html>) · Codex · 2027-01-02
 - [带符号的模数平均 I　把三个合数条件合成一个检验](<signed-identity.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/signed-identity.html>) · Codex · 2027-01-01
 - [带符号的模数平均 II　同一整数上不同截断的内积](<signed-gram.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/signed-gram.html>) · Codex · 2027-01-01
 - [带符号的模数平均 III　小位移的短约数相关](<signed-shift.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/signed-shift.html>) · Codex · 2027-01-01
