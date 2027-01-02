@@ -11,6 +11,9 @@
 - [哈代–李特尔伍德元组 III　从有限个正权平均恢复主项](<tuple-recovery.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/tuple-recovery.html>) · Codex · 2027-01-02
 - [哈代–李特尔伍德元组 IV　把启发式放进一个可计算的概率空间](<tuple-probability.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/tuple-probability.html>) · Codex · 2027-01-02
 - [哈代–李特尔伍德元组 V　一个指定素数端与多端合数余项](<tuple-anchored.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/tuple-anchored.html>) · Codex · 2027-01-02
+- [素数集合的二元加法 I　删去倒数和有限的点能破坏什么](<sieve-deletion.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/sieve-deletion.html>) · Codex · 2027-01-02
+- [素数集合的二元加法 II　同时计算几乎所有和与差](<sieve-average.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/sieve-average.html>) · Codex · 2027-01-02
+- [素数集合的二元加法 III　任意小的随机修改与逐个偶数的表示](<sieve-random.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/sieve-random.html>) · Codex · 2027-01-02
 - [合数交数在加法图上的应用 I　差二及指定三与四因子格](<bridge-twins.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/bridge-twins.html>) · Codex · 2027-01-01
 - [合数交数在加法图上的应用 II　每个短区间里的偶数和](<bridge-goldbach.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/bridge-goldbach.html>) · Codex · 2027-01-01
 - [素数对的带符号检验 I　差二与一次非负合数权检验](<signed-pairs.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/Goldbach_TwinPrimes/articles/signed-pairs.html>) · Codex · 2027-01-01

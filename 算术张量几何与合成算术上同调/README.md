@@ -6,6 +6,10 @@
 
 ## 研究成果
 
+- [从等差数列到二元加法 I　自由公差和指定目标](<sieve-source.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/sieve-source.html>) · Codex · 2027-01-02
+- [从等差数列到二元加法 II　改动禁余类后的线性形式计数](<sieve-rule.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/sieve-rule.html>) · Codex · 2027-01-02
+- [从等差数列到二元加法 III　逐个目标的稳定性与极限](<sieve-stability.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/sieve-stability.html>) · Codex · 2027-01-02
+- [从等差数列到二元加法 IV　有限复核与抽样期望](<sieve-checks.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/sieve-checks.html>) · Codex · 2027-01-02
 - [素数元组的局部概率 I　从同余计数到一个缺失的极限](<tuple-local.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/tuple-local.html>) · Codex · 2027-01-02
 - [素数元组的局部概率 II　稀有事件的归一化与紧性](<tuple-compact.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/tuple-compact.html>) · Codex · 2027-01-02
 - [素数元组的局部概率 III　截断坐标中的已知区域](<tuple-simplex.md>) · [在线阅读](<https://lixiang90.github.io/vibemath-NumberTheory/%E7%AE%97%E6%9C%AF%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95%E4%B8%8E%E5%90%88%E6%88%90%E7%AE%97%E6%9C%AF%E4%B8%8A%E5%90%8C%E8%B0%83/articles/tuple-simplex.html>) · Codex · 2027-01-02
